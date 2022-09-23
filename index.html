@@ -1,3 +1,7 @@
+---
+layout: none
+title: Home
+---
 <!DOCTYPE html>
 <html>
   <head>
@@ -58,6 +62,73 @@
     <script type="text/javascript" src="js/app/fishwatcher.js?20211011_2133"></script>
     <script type="text/javascript" src="js/app/sorters.js?20211011_2133"></script>
 
+    {% if site.data.adjustments.size > 0 %}
+      <script type="text/javascript">
+        {% for e in site.data.adjustments %}
+          // Apply updates to: {{ e.name }}
+          (function () {
+            let item_entry = _.findWhere(DATA.ITEMS, {name_en: "{{ e.name }}"});
+            if (item_entry === undefined) {
+              console.error("FISH NOT FOUND: {{ e.name }}");
+              return;
+            }
+            console.info("Applying inline adjustments for: {{ e.name }}");
+            let fish_entry = _.findWhere(Fishes, {id: item_entry._id});
+            {% if e.tug %}
+              fish_entry.tug = "{{ e.tug }}";
+            {%- endif -%}
+            {% if e.hookset %}
+              fish_entry.hookset = "{{ e.hookset }}";
+            {%- endif -%}
+            {% if e.bait %}
+              fish_entry.bestCatchPath = [];
+              {% for bait in e.bait %}
+                fish_entry.bestCatchPath.push(_.findWhere(DATA.ITEMS, {name_en: "{{ bait }}"})._id);
+              {% endfor %}
+              fish_entry.bait.path = _(fish_entry.bestCatchPath).map((x) => DATA.ITEMS[x]);
+            {%- endif -%}
+            {% if e.weatherSet %}
+              fish_entry.weatherSet = [];
+              {% for weather in e.weatherSet %}
+                fish_entry.weatherSet.push(Number(
+                  _(DATA.WEATHER_TYPES).chain().pairs().find((x) => x[1]['name_en'] == "{{ weather }}").value()[0]));
+              {% endfor %}
+              fish_entry.conditions.weatherSet =
+                _(fish_entry.weatherSet).map((w) => DATA.WEATHER_TYPES[w]);
+            {%- endif -%}
+            {% if e.previousWeatherSet %}
+              fish_entry.previousWeatherSet = [];
+              {% for weather in e.previousWeatherSet %}
+                fish_entry.previousWeatherSet.push(Number(
+                  _(DATA.WEATHER_TYPES).chain().pairs().find((x) => x[1]['name_en'] == "{{ weather }}").value()[0]));
+              {% endfor %}
+              fish_entry.conditions.previousWeatherSet =
+                _(fish_entry.previousWeatherSet).map((w) => DATA.WEATHER_TYPES[w]);
+            {%- endif -%}
+            {% if e.startHour %}
+              fish_entry.startHour = {{ e.startHour }};
+            {%- endif -%}
+            {% if e.endHour %}
+              fish_entry.endHour = {{ e.endHour }};
+            {%- endif -%}
+            {% if e.startHour or e.endHour %}
+              {
+                var diff = Math.abs(fish_entry.endHour - fish_entry.startHour);
+                fish_entry.dailyDuration = dateFns.normalizeDuration({
+                  hours: fish_entry.endHour < fish_entry.startHour ? 24 - diff : diff });
+              }
+            {%- endif -%}
+            {% if e.snagging %}
+              fish_entry.snagging = {{ e.snagging }};
+            {% endif %}
+            // Reset the "alwaysAvailable" flag.
+            fish_entry.alwaysAvailable =
+              fish_entry.weatherSet.length == 0 && fish_entry.startHour == 0 && fish_entry.endHour == 24;
+          })();
+        {% endfor %}
+      </script>
+    {% endif %}
+
     <!--
       - SUPER IMPORTANT!!!!!!
       - The remaining scripts are for view and layout logic. Due to document load
@@ -72,6 +143,7 @@
       - prevent excessive load requests, the templates are stored in individual
       - <script> elements. This is where the bulk of the HTML lives.
       -->
+    {% raw %}
     <script id="fish-table-template" type="text/html;x-dot-template">
       <table id="fishes" class="ui selectable striped very basic very compact unstackable table">
         <thead>
@@ -444,6 +516,7 @@
         </div>
       </div>
     </script>
+    {% endraw %}
 
     <!-- At last, we can load the layout and view model code. -->
     <script type="text/javascript" src="js/app/layout.js?20111013_2022"></script>
@@ -588,6 +661,23 @@
             You may change this setting in the site settings (click the <i class="cogs icon"></i> icon in the upper right).
           </p>
         </div>
+      </div>
+
+      <!-- ANNOUNCEMENT MESSAGES -->
+      <div class="announcements">
+        {% for post in site.posts %}
+          {%- assign expires = post.date | date: "%s" | plus: 1209600 | date: "%s" -%}
+          {%- assign current = site.time | date: "%s" -%}
+          {%- if expires > current -%}
+            <div class="ui message announcement">
+              <span class="ui blue label" style="float: right;">{{ post.date | date: "%F" }}</span>
+              <div class="content">
+                <div class="header">{{ post.title }}</div>
+                {{ post.content }}
+              </div>
+            </div>
+          {%- endif -%}
+        {% endfor %}
       </div>
 
       <div class="ui longer modal" id="tips-and-tricks-modal">
@@ -857,7 +947,11 @@
       </div>
     </div>
     <div class="ui bottom fixed menu">
-      <div id="site-last-update" class="item"><b>Last Update: &ZeroWidthSpace;</b> <span id="site-version"></span></div>
+      {% assign git_repo = site.github.public_repositories | where: "full_name", site.github.repository_nwo %}
+      <div id="site-last-update" class="item"><b>Last Update: &ZeroWidthSpace;</b> <span id="site-version">{{ git_repo[0].updated_at }}</span></div>
+      <script>
+        ViewModel.checkForUpdates("{{ site.github.build_revision }}");
+      </script>
       <div class="right menu">
         <a class="icon item" href="https://discord.gg/AnFaDpN" data-tooltip="Fisherman's Horizon Discord" data-position="top right" target="_blank">
           <i class="discord icon"></i>

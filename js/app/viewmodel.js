@@ -1459,7 +1459,7 @@ let ViewModel = new class {
     console.log("Setting current deployment to %s", current_sha);
     // Obtain the last modified time information (this can be done asyncly)
     octokit.repos.getDeployments({
-      owner: "icykoneko",
+      owner: "15x15g",
       repo: "ff14-fish-tracker-app",
       sha: current_sha
     }).then(result => {
@@ -1481,7 +1481,7 @@ let ViewModel = new class {
 
   onCheckForUpdates(current_sha=null) {
     octokit.repos.getDeployments({
-      owner: "icykoneko",
+      owner: "15x15g",
       repo: "ff14-fish-tracker-app",
       per_page: 1
     }).then(result => {
