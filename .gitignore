@@ -15,7 +15,7 @@ dist/
 
 # Other stuff
 .deploy/
-public/
+
 uploaded/
 *.log
 
