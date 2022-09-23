@@ -30,16 +30,12 @@ def _init_saintcoinach(args):
 
     global LANGUAGES
 
-    LANGUAGES = [Language.english,
-                 Language.japanese,
-                 Language.german,
-                 Language.french,
-                 Language.korean]
+    LANGUAGES = [Language.chinese_simplified]
 
     _string_decoder = text.XivStringDecoder.default()
 
     # Load up the game data
-    XIV = ARealmReversed(args.game_path, Language.english)
+    XIV = ARealmReversed(args.game_path, Language.chinese_simplified)
     # Override the tag decoder for emphasis so it doesn't produce tags in string...
     def omit_tag_decoder(i, t, l):
         text.XivStringDecoder.get_integer(i)

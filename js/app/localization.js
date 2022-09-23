@@ -1,4 +1,5 @@
 const LANGUAGES = {
+  Chinese: "_zh",
   English: "_en",
   Japanese: "_ja",
   German: "_de",
