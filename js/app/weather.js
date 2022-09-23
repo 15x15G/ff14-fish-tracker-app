@@ -1,7 +1,8 @@
 function weatherForArea(area, target) {
   if (area in DATA.WEATHER_RATES){
     var rate = _(DATA.WEATHER_RATES[area].weather_rates).find((r) => { return target < r[1]; });
-    return rate[0];
+    if (rate) return rate[0];
+    else return DATA.WEATHER_RATES[area].weather_rates[DATA.WEATHER_RATES[area].weather_rates.length- 1][0];
   }else{
     return 0;
   }
