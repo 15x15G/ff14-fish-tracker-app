@@ -11,7 +11,7 @@ class LocalizationHelper {
 
   constructor() {
     // Default to English (_en).
-    this.language_suffix = LANGUAGES.English;
+    this.language_suffix = LANGUAGES.Chinese;
     // Unless... the URL has a "lang" defined...
     let url = new URL(window.location);
     if (url.searchParams.has('lang')) {
