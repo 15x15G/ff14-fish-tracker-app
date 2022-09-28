@@ -20,7 +20,7 @@
     "preinstall": "npx npm-force-resolutions"
   },
   "dependencies": {
-    "date-fns": "^2.25.0",
+    "date-fns": "^2.29.3",
     "express": "^4.15.3"
   },
   "devDependencies": {

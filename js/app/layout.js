@@ -178,9 +178,8 @@ class FishTableLayout {
       // Set the "current availability" time. Remember, we've cached the other
       // date in the data `val`.
       $currentAvail.text(
-        ($fishEntry.hasClass('fish-active') ? 'closes ' : '') + 'in ' +
         dateFns.formatDistanceStrict(fishEntry.availability.current.date,
-          baseTime, { roundingMethod: 'floor' })
+          baseTime, { roundingMethod: 'floor' }) + ' 后' + ($fishEntry.hasClass('fish-active') ? '结束 ' : '开始')
       );
     }
 

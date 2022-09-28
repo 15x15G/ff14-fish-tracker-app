@@ -205,13 +205,13 @@ title: Home
             {{?it.data.dataMissing.timeRestricted || it.data.dataMissing.weatherRestricted}}
               <i class="question circle outline icon"></i> Unknown
             {{??}}
-              Always
+              全天
             {{?}}
           {{??it.data.alwaysAvailable && it.data.dataMissing === false}}
-            Always
+            全天
           {{??!it.data.alwaysAvailable}}
             {{?it.data.dataMissing !== false}}
-              <i class="exclamation triangle icon" title="Unknown/Incomplete"></i>
+              <i class="exclamation triangle icon" title="缺少数据"></i>
             {{?}}
             <span class="fish-availability-current" data-val="{{=it.availability.current.date}}" data-tooltip="{{var d = it.availability.current.date; if (d) { out += dateFns.formatRelative(d, Date.now()); } }}">
               {{=it.availability.current.duration}}
@@ -219,10 +219,10 @@ title: Home
             <span style="font-size: smaller">
               <i class="upcoming-windows-button calendar icon"></i>
               <span style="white-space: nowrap !important">
-                <b>Uptime:</b>&nbsp;<span class="fish-availability-uptime">{{=(it.uptime * 100.0).toFixed(1)}}</span>%
+                <b>窗口期:</b>&nbsp;<span class="fish-availability-uptime">{{=(it.uptime * 100.0).toFixed(1)}}</span>%
               </span>
               <span style="white-space: nowrap !important">
-                <b>Next:</b>&nbsp;<span class="fish-availability-upcoming" data-val="{{=it.availability.upcoming.date}}" data-prevclose="{{=it.availability.upcoming.prevdate}}" data-tooltip="{{var d = it.availability.upcoming.date; if (d) { out += dateFns.formatRelative(d, Date.now()); } }}">{{=it.availability.upcoming.downtime}}</span>
+                <b>下轮:</b>&nbsp;<span class="fish-availability-upcoming" data-val="{{=it.availability.upcoming.date}}" data-prevclose="{{=it.availability.upcoming.prevdate}}" data-tooltip="{{var d = it.availability.upcoming.date; if (d) { out += dateFns.formatRelative(d, Date.now()); } }}">{{=it.availability.upcoming.downtime}}</span>
               </span>
             </span>
             <div class="ui longer flushed modal upcoming-windows"></div>
@@ -241,7 +241,7 @@ title: Home
             {{?it.data.dataMissing.weatherRestricted}}
               <i class="cloud icon"></i> Weather Restricted
               {{?it.data.conditions.weatherSet.length > 0}}
-                <i class="exclamation triangle icon" title="Unknown/Incomplete"></i>
+                <i class="exclamation triangle icon" title="缺少数据"></i>
               {{?}}
             {{?}}
           {{?}}
@@ -263,7 +263,7 @@ title: Home
             {{?it.data.dataMissing.timeRestricted}}
               <i class="clock icon"></i> Time Restricted
               {{? it.data.startHour !== 0 || it.data.endHour !== 24 }}
-                <i class="exclamation triangle icon" title="Unknown/Incomplete"></i>
+                <i class="exclamation triangle icon" title="缺少数据"></i>
                 <span class="catchtime-hour">{{=Math.floor(it.data.startHour)}}</span>{{?it.data.startHour % 1 !== 0}}<span class="catchtime-minute">{{=(it.data.startHour % 1) * 60}}</span>{{?}}
                 -
                 <span class="catchtime-hour">{{=Math.floor(it.data.endHour)}}</span>{{?it.data.endHour % 1 !== 0}}<span class="catchtime-minute">{{=(it.data.endHour % 1) * 60}}</span>{{?}}
@@ -272,7 +272,7 @@ title: Home
           {{??}}
             <i class="alarm-cmd-button wait icon"></i>&nbsp;
             {{? it.data.startHour === 0 && it.data.endHour === 24}}
-              All Day
+              全天
             {{??}}
               <span class="catchtime-hour">{{=Math.floor(it.data.startHour)}}</span>{{?it.data.startHour % 1 !== 0}}<span class="catchtime-minute">{{=(it.data.startHour % 1) * 60}}</span>{{?}}
               -
@@ -283,24 +283,24 @@ title: Home
         <!-- Requirements and Bait -->
         <td>
           {{?it.data.dataMissing !== false || it.data.gig === "UNKNOWN"}}
-            <i class="question circle outline icon" title="Unknown/Incomplete"></i>
+            <i class="question circle outline icon" title="缺少数据"></i>
           {{?}}
           <!-- Put Fishers intuition if fish has at least 1 predetor -->
           {{?it.data.bait.hasPredators}}
-            <div class="ui middle aligned status-icon sprite-icon sprite-icon-status-intuition{{?it.data.intuitionLength}} has-duration{{?}}" title="Fisher's Intuition">
+            <div class="ui middle aligned status-icon sprite-icon sprite-icon-status-intuition{{?it.data.intuitionLength}} has-duration{{?}}" title="捕鱼人之识">
               {{?it.data.intuitionLength}}
                 <span>{{var d = it.data.intuitionLength; if (d) { out += Math.floor(d/60) + 'm' + (d % 60); }}}s</span>
               {{?}}
             </div>
           {{?}}
           {{?it.data.snagging}}
-            <div class="ui middle aligned status-icon sprite-icon sprite-icon-status-snagging" title="Snagging"></div>
+            <div class="ui middle aligned status-icon sprite-icon sprite-icon-status-snagging" title="钓组"></div>
           {{?}}
           {{?it.data.gig}}
             {{?it.data.gig === "UNKNOWN"}}
-              <span>Spearfishing</span>
+              <span>刺鱼</span>
             {{??}}
-              <div class="ui middle aligned bait-icon sprite-icon sprite-icon-action-{{=it.data.gig.toLowerCase()}}_gig" title="{{=it.data.gig}} Gig"></div>
+              <div class="ui middle aligned bait-icon sprite-icon sprite-icon-action-{{=it.data.gig.toLowerCase()}}_gig" title="{{={'Small': 'Small', 'Normal': 'Normal', 'Large': 'Large'}[it.data.gig]}}Gig"></div>
             {{?}}
           {{?}}
           <span class="bait-span">
@@ -311,10 +311,10 @@ title: Home
                 <div class="bait-badge-container">
                   {{?item.hookset}}
                     <div class="ui middle aligned bait-icon hookset-modifier-icon sprite-icon sprite-icon-action-{{=item.hookset.toLowerCase()}}_hookset"
-                         title="{{=item.hookset}} Hookset"></div>
+                         title="{{={'Precision': '精准', 'Powerful': '强力'}[item.hookset]}}提勾"></div>
                   {{?}}
                   {{?item.tug}}
-                    <div class="tug-indicator {{=item.tug}}-tug-indicator" title="{{=item.tug}} tug">
+                    <div class="tug-indicator {{=item.tug}}-tug-indicator" title="{{={'light': '轻', 'medium': '中', 'heavy': '鱼王'}[item.tug]}}杆">
                       {{={'light': '!', 'medium': '!!', 'heavy': '!!!'}[item.tug]}}
                     </div>
                   {{?}}
@@ -330,10 +330,10 @@ title: Home
             {{~}}
             <div class="bait-badge-container">
               {{?it.data.hookset}}
-                <div class="ui middle aligned bait-icon hookset-modifier-icon sprite-icon sprite-icon-action-{{=it.data.hookset.toLowerCase()}}_hookset" title="{{=it.data.hookset}} Hookset"></div>
+                <div class="ui middle aligned bait-icon hookset-modifier-icon sprite-icon sprite-icon-action-{{=it.data.hookset.toLowerCase()}}_hookset" title="{{={'Precision': '精准', 'Powerful': '强力'}[it.data.hookset]}}提勾"></div>
               {{?}}
               {{?it.data.tug}}
-                <div class="tug-indicator {{=it.data.tug}}-tug-indicator" title="{{=it.data.tug}} tug">
+                <div class="tug-indicator {{=it.data.tug}}-tug-indicator" title="{{={'light': '轻', 'medium': '中', 'heavy': '鱼王'}[it.data.tug]}}杆">
                   {{={'light': '!', 'medium': '!!', 'heavy': '!!!'}[it.data.tug]}}
                 </div>
               {{?}}
@@ -358,13 +358,13 @@ title: Home
             {{?it.data.dataMissing.timeRestricted || it.data.dataMissing.weatherRestricted}}
               <i class="question circle outline icon"></i> Unknown
             {{??}}
-              Always
+              全天
             {{?}}
           {{??it.data.alwaysAvailable && it.data.dataMissing === false}}
-            Always
+            全天
           {{??!it.data.alwaysAvailable}}
             {{?it.data.dataMissing !== false}}
-              <i class="exclamation triangle icon" title="Unknown/Incomplete"></i>
+              <i class="exclamation triangle icon" title="缺少数据"></i>
             {{?}}
             <span class="fish-availability-current" data-val="{{=it.availability.current.date}}" data-tooltip="{{var d = it.availability.current.date; if (d) { out += dateFns.formatRelative(d, Date.now()); } }}">
               {{=it.availability.current.duration}}
@@ -388,7 +388,7 @@ title: Home
             {{?it.data.dataMissing.weatherRestricted}}
               <i class="cloud icon"></i> Weather Restricted
               {{?it.data.conditions.weatherSet.length > 0}}
-                <i class="exclamation triangle icon" title="Unknown/Incomplete"></i>
+                <i class="exclamation triangle icon" title="缺少数据"></i>
               {{?}}
             {{?}}
           {{?}}
@@ -410,7 +410,7 @@ title: Home
             {{?it.data.dataMissing.timeRestricted}}
               <i class="clock icon"></i> Time Restricted
               {{? it.data.startHour !== 0 || it.data.endHour !== 24 }}
-                <i class="exclamation triangle icon" title="Unknown/Incomplete"></i>
+                <i class="exclamation triangle icon" title="缺少数据"></i>
                 <span class="catchtime-hour">{{=Math.floor(it.data.startHour)}}</span>{{?it.data.startHour % 1 !== 0}}<span class="catchtime-minute">{{=(it.data.startHour % 1) * 60}}</span>{{?}}
                 -
                 <span class="catchtime-hour">{{=Math.floor(it.data.endHour)}}</span>{{?it.data.endHour % 1 !== 0}}<span class="catchtime-minute">{{=(it.data.endHour % 1) * 60}}</span>{{?}}
@@ -419,7 +419,7 @@ title: Home
           {{??}}
             <i class="alarm-cmd-button wait icon"></i>&nbsp;
             {{? it.data.startHour === 0 && it.data.endHour === 24}}
-              All Day
+              全天
             {{??}}
               <span class="catchtime-hour">{{=Math.floor(it.data.startHour)}}</span>{{?it.data.startHour % 1 !== 0}}<span class="catchtime-minute">{{=(it.data.startHour % 1) * 60}}</span>{{?}}
               -
@@ -430,13 +430,13 @@ title: Home
         <!-- Bait -->
         <td>
           {{?it.data.dataMissing !== false}}
-            <i class="question circle outline icon" title="Unknown/Incomplete"></i>
+            <i class="question circle outline icon" title="缺少数据"></i>
           {{?}}
           {{?it.data.snagging}}
-            <div class="ui middle aligned status-icon sprite-icon sprite-icon-status-snagging" title="Snagging"></div>
+            <div class="ui middle aligned status-icon sprite-icon sprite-icon-status-snagging" title="钓组"></div>
           {{?}}
           {{?it.data.gig}}
-            <div class="ui middle aligned bait-icon sprite-icon sprite-icon-action-{{=it.data.gig.toLowerCase()}}_gig" title="{{=it.data.gig}} Gig"></div>
+            <div class="ui middle aligned bait-icon sprite-icon sprite-icon-action-{{=it.data.gig.toLowerCase()}}_gig" title="{{={'Small': 'Small', 'Normal': 'Normal', 'Large': 'Large'}[it.data.gig]}}Gig"></div>
           {{?}}
           <span class="bait-span">
             {{~it.bait :item:idx}}
@@ -446,10 +446,10 @@ title: Home
                 <div class="bait-badge-container">
                   {{?item.hookset}}
                     <div class="ui middle aligned bait-icon hookset-modifier-icon sprite-icon sprite-icon-action-{{=item.hookset.toLowerCase()}}_hookset"
-                         title="{{=item.hookset}} Hookset"></div>
+                         title="{{={'Precision': '精准', 'Powerful': '强力'}[item.hookset]}}提勾{{={'Precision': '精准', 'Powerful': '强力'}[item.hookset]}}提勾"></div>
                   {{?}}
                   {{?item.tug}}
-                    <div class="tug-indicator {{=item.tug}}-tug-indicator" title="{{=item.tug}} tug">
+                    <div class="tug-indicator {{=item.tug}}-tug-indicator" title="{{={'light': '轻', 'medium': '中', 'heavy': '鱼王'}[item.tug]}}杆">
                       {{={'light': '!', 'medium': '!!', 'heavy': '!!!'}[item.tug]}}
                     </div>
                   {{?}}
@@ -465,10 +465,10 @@ title: Home
             {{~}}
             <div class="bait-badge-container">
               {{?it.data.hookset}}
-                <div class="ui middle aligned bait-icon hookset-modifier-icon sprite-icon sprite-icon-action-{{=it.data.hookset.toLowerCase()}}_hookset" title="{{=it.data.hookset}} Hookset"></div>
+                <div class="ui middle aligned bait-icon hookset-modifier-icon sprite-icon sprite-icon-action-{{=it.data.hookset.toLowerCase()}}_hookset" title="{{={'Precision': '精准', 'Powerful': '强力'}[it.data.hookset]}}提勾"></div>
               {{?}}
               {{?it.data.tug}}
-                <div class="tug-indicator {{=it.data.tug}}-tug-indicator" title="{{=it.data.tug}} tug">
+                <div class="tug-indicator {{=it.data.tug}}-tug-indicator" title="{{={'light': '轻', 'medium': '中', 'heavy': '鱼王'}[it.data.tug]}}杆">
                   {{={'light': '!', 'medium': '!!', 'heavy': '!!!'}[it.data.tug]}}
                 </div>
               {{?}}
@@ -488,19 +488,19 @@ title: Home
       <div class="header">
         <div style="vertical-align: middle;" class="fish-icon sprite-icon sprite-icon-fish_n_tackle-{{=it.data.icon}}"></div>
         <div style="vertical-align: middle; display: inline-block;">
-          <span style="font-size: 66.7%; font-weight: normal;">Upcoming Windows for</span><br/><span class="fish-name">{{=it.data.name}}</span>
+          <span style="font-size: 66.7%; font-weight: normal;">窗口期详情</span><br/><span class="fish-name">{{=it.data.name}}</span>
         </div>
       </div>
       <div class="scrolling content">
         <div class="upcoming-windows-grid">
           <div class="header">
-            <b>Next Start</b>
+            <b>下轮开始</b>
           </div>
           <div class="header">
-            <b>Duration</b>
+            <b>持续</b>
           </div>
           <div class="header">
-            <b>Downtime</b>
+            <b>冷却</b>
           </div>
           {{~it.availability.upcomingWindows :nextWindow:idx}}
             <div class="window-start">
@@ -580,18 +580,22 @@ title: Home
         </div>
         <div class="header item">FFX|V Fish Tracker App</div>
         <div class="ui right borderless menu">
+          <!-- Local Time (realtime updated) -->
+          <div class="item">LT</div>
+          <div class="item" id="LocalClock" title="本地时间">##:##</div>
           <!-- Eorzea Time (realtime updated) -->
-          <div class="item" id="eorzeaClock" title="Eorzea Time">##:##</div>
+          <div class="item">ET</div>
+          <div class="item" id="eorzeaClock" title="艾欧泽亚时间">##:##</div>
           <!-- Fish Eyes toggle -->
-          <div class="link item" id="fish-eyes-button" title="Toggle Fish Eyes">
+          <div class="link item" id="fish-eyes-button" title="切换鱼眼">
             <div class="ui middle aligned status-icon sprite-icon sprite-icon-status-fish_eyes"></div>
           </div>
           <!-- Settings Popup Button -->
-          <div class="link icon item" id="settings-button" title="Advanced Settings">
+          <div class="link icon item" id="settings-button" title="高级设置">
             <i class="cogs icon"></i>
           </div>
           <!-- Light/Dark Mode Toggle (sun/moon) -->
-          <div class="item" id="theme-toggle" title="Toggle theme">
+          <div class="item" id="theme-toggle" title="切换主题色">
             <span class="toggle dark-mode-toggle" data-theme="dark">🌙</span>
             <span class="toggle light-mode-toggle" data-theme="light">☀️</span>
           </div>
@@ -599,7 +603,7 @@ title: Home
           <div class="ui dropdown item" id="languageChoice">
             <input type="hidden" name="language">
             <!-- <i class="dropdown icon"></i> -->
-            <div class="default text" title="Switch language"><i class="flag icon"></i></div>
+            <div class="default text" title="语言选择"><i class="flag icon"></i></div>
             <div class="ui left mini menu">
               <div class="item" data-value="zh"><i class="cn flag"></i><span class="text">简体中文</span></div>
               <div class="item" data-value="en"><i class="us flag"></i><span class="text">English</span></div>
@@ -748,10 +752,10 @@ title: Home
 
       <!-- Modal for copying alarm command -->
       <div id="alarm-cmd-modal" class="ui tiny modal">
-        <div class="header">In-game Alarm command</div>
+        <div class="header">游戏内闹钟宏</div>
         <div class="content">
           <div class="ui form">
-            <p>Copy the command below and execute in-game.</p>
+            <p>复制下面的宏命令并在游戏中执行。</p>
             <div class="field">
               <textarea rows="8" id="alarm-cmd-data" style="font-family: monospace;"></textarea>
             </div>
@@ -760,7 +764,7 @@ title: Home
         <div class="actions">
           <div id="alarm-cmd-copy" class="ui labeled icon button" data-clipboard-target="#alarm-cmd-data">
             <i class="copy icon"></i>
-            Copy
+            复制
           </div>
         </div>
       </div>
@@ -791,13 +795,13 @@ title: Home
       </div>
 
       <div id="advanced-settings-modal" class="ui small longer modal">
-        <div class="header">Advanced Settings</div>
+        <div class="header">高级设置</div>
         <div class="content">
           <div class="ui grid">
             <div class="centered row">
               <div class="column" id="filterPatch" style="width: unset;">
                 <div class="row" style="padding-bottom: 0.5rem;">
-                  Filter by Expansion or Patch:
+                  按版本筛选：
                 </div>
                 <div class="row">
                   <div class="ui mini very compact buttons">
@@ -856,44 +860,44 @@ title: Home
                 </div>
               </div><!-- column -->
               <div class="column" style="width: unset;">
-                <div class="row" style="padding-bottom: 0.5rem;">Display:</div>
+                <div class="row" style="padding-bottom: 0.5rem;">显示：</div>
                 <div class="row">
                   <div class="ui mini compact buttons" id="filterCompletion">
-                    <div class="ui active button" data-filter="all">All</div>
-                    <div class="ui button" data-filter="caught">Caught</div>
-                    <div class="ui button" data-filter="uncaught">Uncaught</div>
+                    <div class="ui active button" data-filter="all">全部</div>
+                    <div class="ui button" data-filter="caught">已记录</div>
+                    <div class="ui button" data-filter="uncaught">未记录</div>
                   </div>
                 </div>
                 <div class="row" style="padding-top: 6px; padding-bottom: 0.5rem;">
                   <div class="ui mini compact buttons" id="filterExtra">
-                    <div class="ui active button" data-filter="all">All</div>
-                    <div class="ui button" data-filter="big">Big</div>
-                    <div class="ui button" data-filter="collectable">Collectable</div>
-                    <div class="ui button" data-filter="aquarium">Aquarium</div>
+                    <div class="ui active button" data-filter="all">全部</div>
+                    <div class="ui button" data-filter="big">鱼王</div>
+                    <div class="ui button" data-filter="collectable">收藏品</div>
+                    <div class="ui button" data-filter="aquarium">水族箱</div>
                   </div>
                 </div>
                 <div class="row" style="padding-top: 6px; padding-bottom: 0.5rem;">
                   <div class="field">
                     <div id="filterHideAlwaysAvailable" class="ui checked checkbox">
                       <input type="checkbox" name="hideAlwaysAvailable" checked="checked" class="hidden" value="hideAlwaysAvailable"/>
-                      <label>Hide Always Available</label>
+                      <label>隐藏全天可钓的鱼</label>
                     </div>
                   </div>
                 </div>
                 <div class="row" style="padding-top: 0.5rem; padding-bottom: 0.5rem;">
-                  Sorting Options:
+                  排序选项：
                 </div>
                 <div class="row" id="sortingType">
                   <div class="field">
                     <div class="ui radio checked checkbox">
                       <input type="radio" name="sortingType" checked="checked" class="hidden" value="windowPeriods"/>
-                      <label>Window Periods</label>
+                      <label>窗口期</label>
                     </div>
                   </div>
                   <div class="field">
                     <div class="ui radio checkbox">
                       <input type="radio" name="sortingType" class="hidden" value="overallRarity"/>
-                      <label>Overall Rarity</label>
+                      <label>稀有度</label>
                     </div>
                   </div>
                 </div>
@@ -901,8 +905,8 @@ title: Home
             </div><!-- row -->
             <div class="centered row">
               <div class="ui mini very compact buttons" id="checklist">
-                <div class="ui labeled icon button" data-action="import"><i class="upload icon"></i>Import Settings</div>
-                <div class="ui right labeled icon button" data-action="export"><i class="download icon"></i>Export Settings</div>
+                <div class="ui labeled icon button" data-action="import"><i class="upload icon"></i>导入设置</div>
+                <div class="ui right labeled icon button" data-action="export"><i class="download icon"></i>导出设置</div>
               </div>
             </div>
           </div>
