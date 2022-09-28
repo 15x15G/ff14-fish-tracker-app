@@ -1,4 +1,6 @@
-import { add, areIntervalsOverlapping, sub, toDate } from 'date-fns';
+import { add, areIntervalsOverlapping, sub, toDate, setDefaultOptions } from "date-fns";
+import { zhCN } from "date-fns/locale";
+setDefaultOptions({ locale: zhCN });
 
 export {
     add,
