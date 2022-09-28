@@ -1,17 +1,24 @@
 var dateFns = (function (exports) {
   'use strict';
 
+  function _typeof(o) {
+    "@babel/helpers - typeof";
+
+    return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) {
+      return typeof o;
+    } : function (o) {
+      return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o;
+    }, _typeof(o);
+  }
+
   function toInteger$2(dirtyNumber) {
     if (dirtyNumber === null || dirtyNumber === true || dirtyNumber === false) {
       return NaN;
     }
-
     var number = Number(dirtyNumber);
-
     if (isNaN(number)) {
       return number;
     }
-
     return number < 0 ? Math.ceil(number) : Math.floor(number);
   }
 
@@ -51,12 +58,12 @@ var dateFns = (function (exports) {
    * const result = toDate(1392098430000)
    * //=> Tue Feb 11 2014 11:30:30
    */
-
   function toDate(argument) {
     requiredArgs$2(1, arguments);
-    var argStr = Object.prototype.toString.call(argument); // Clone the date
+    var argStr = Object.prototype.toString.call(argument);
 
-    if (argument instanceof Date || typeof argument === 'object' && argStr === '[object Date]') {
+    // Clone the date
+    if (argument instanceof Date || _typeof(argument) === 'object' && argStr === '[object Date]') {
       // Prevent the date to lose the milliseconds when passed to new Date() in IE10
       return new Date(argument.getTime());
     } else if (typeof argument === 'number' || argStr === '[object Number]') {
@@ -64,11 +71,10 @@ var dateFns = (function (exports) {
     } else {
       if ((typeof argument === 'string' || argStr === '[object String]') && typeof console !== 'undefined') {
         // eslint-disable-next-line no-console
-        console.warn("Starting with v2.0.0-beta.1 date-fns doesn't accept strings as date arguments. Please use `parseISO` to parse strings. See: https://git.io/fjule"); // eslint-disable-next-line no-console
-
+        console.warn("Starting with v2.0.0-beta.1 date-fns doesn't accept strings as date arguments. Please use `parseISO` to parse strings. See: https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#string-arguments");
+        // eslint-disable-next-line no-console
         console.warn(new Error().stack);
       }
-
       return new Date(NaN);
     }
   }
@@ -81,10 +87,6 @@ var dateFns = (function (exports) {
    * @description
    * Add the specified number of days to the given date.
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} date - the date to be changed
    * @param {Number} amount - the amount of days to be added. Positive decimals will be rounded using `Math.floor`, decimals less than zero will be rounded using `Math.ceil`.
    * @returns {Date} - the new date with the days added
@@ -95,21 +97,17 @@ var dateFns = (function (exports) {
    * const result = addDays(new Date(2014, 8, 1), 10)
    * //=> Thu Sep 11 2014 00:00:00
    */
-
   function addDays$1(dirtyDate, dirtyAmount) {
     requiredArgs$2(2, arguments);
     var date = toDate(dirtyDate);
     var amount = toInteger$2(dirtyAmount);
-
     if (isNaN(amount)) {
       return new Date(NaN);
     }
-
     if (!amount) {
       // If 0 days, no-op to avoid changing times in the hour before end of DST
       return date;
     }
-
     date.setDate(date.getDate() + amount);
     return date;
   }
@@ -122,10 +120,6 @@ var dateFns = (function (exports) {
    * @description
    * Add the specified number of months to the given date.
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} date - the date to be changed
    * @param {Number} amount - the amount of months to be added. Positive decimals will be rounded using `Math.floor`, decimals less than zero will be rounded using `Math.ceil`.
    * @returns {Date} the new date with the months added
@@ -136,22 +130,20 @@ var dateFns = (function (exports) {
    * const result = addMonths(new Date(2014, 8, 1), 5)
    * //=> Sun Feb 01 2015 00:00:00
    */
-
   function addMonths(dirtyDate, dirtyAmount) {
     requiredArgs$2(2, arguments);
     var date = toDate(dirtyDate);
     var amount = toInteger$2(dirtyAmount);
-
     if (isNaN(amount)) {
       return new Date(NaN);
     }
-
     if (!amount) {
       // If 0 months, no-op to avoid changing times in the hour before end of DST
       return date;
     }
+    var dayOfMonth = date.getDate();
 
-    var dayOfMonth = date.getDate(); // The JS Date object supports date math by accepting out-of-bounds values for
+    // The JS Date object supports date math by accepting out-of-bounds values for
     // month, day, etc. For example, new Date(2020, 0, 0) returns 31 Dec 2019 and
     // new Date(2020, 13, 1) returns 1 Feb 2021.  This is *almost* the behavior we
     // want except that dates will wrap around the end of a month, meaning that
@@ -159,11 +151,9 @@ var dateFns = (function (exports) {
     // we'll default to the end of the desired month by adding 1 to the desired
     // month and using a date of 0 to back up one day to the end of the desired
     // month.
-
     var endOfDesiredMonth = new Date(date.getTime());
     endOfDesiredMonth.setMonth(date.getMonth() + amount + 1, 0);
     var daysInMonth = endOfDesiredMonth.getDate();
-
     if (dayOfMonth >= daysInMonth) {
       // If we're already at the end of the month, then this is the correct date
       // and we're done.
@@ -222,20 +212,23 @@ var dateFns = (function (exports) {
    */
   function add(dirtyDate, duration) {
     requiredArgs$2(2, arguments);
-    if (!duration || typeof duration !== 'object') return new Date(NaN);
+    if (!duration || _typeof(duration) !== 'object') return new Date(NaN);
     var years = duration.years ? toInteger$2(duration.years) : 0;
     var months = duration.months ? toInteger$2(duration.months) : 0;
     var weeks = duration.weeks ? toInteger$2(duration.weeks) : 0;
     var days = duration.days ? toInteger$2(duration.days) : 0;
     var hours = duration.hours ? toInteger$2(duration.hours) : 0;
     var minutes = duration.minutes ? toInteger$2(duration.minutes) : 0;
-    var seconds = duration.seconds ? toInteger$2(duration.seconds) : 0; // Add years and months
+    var seconds = duration.seconds ? toInteger$2(duration.seconds) : 0;
 
+    // Add years and months
     var date = toDate(dirtyDate);
-    var dateWithMonths = months || years ? addMonths(date, months + years * 12) : date; // Add weeks and days
+    var dateWithMonths = months || years ? addMonths(date, months + years * 12) : date;
 
-    var dateWithDays = days || weeks ? addDays$1(dateWithMonths, days + weeks * 7) : dateWithMonths; // Add days, hours, minutes and seconds
+    // Add weeks and days
+    var dateWithDays = days || weeks ? addDays$1(dateWithMonths, days + weeks * 7) : dateWithMonths;
 
+    // Add days, hours, minutes and seconds
     var minutesToAdd = minutes + hours * 60;
     var secondsToAdd = seconds + minutesToAdd * 60;
     var msToAdd = secondsToAdd * 1000;
@@ -251,10 +244,6 @@ var dateFns = (function (exports) {
    * @description
    * Add the specified number of milliseconds to the given date.
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} date - the date to be changed
    * @param {Number} amount - the amount of milliseconds to be added. Positive decimals will be rounded using `Math.floor`, decimals less than zero will be rounded using `Math.ceil`.
    * @returns {Date} the new date with the milliseconds added
@@ -265,7 +254,6 @@ var dateFns = (function (exports) {
    * const result = addMilliseconds(new Date(2014, 6, 10, 12, 45, 30, 0), 750)
    * //=> Thu Jul 10 2014 12:45:30.750
    */
-
   function addMilliseconds$1(dirtyDate, dirtyAmount) {
     requiredArgs$2(2, arguments);
     var timestamp = toDate(dirtyDate).getTime();
@@ -274,6 +262,7 @@ var dateFns = (function (exports) {
   }
 
   var MILLISECONDS_IN_HOUR = 3600000;
+
   /**
    * @name addHours
    * @category Hour Helpers
@@ -281,10 +270,6 @@ var dateFns = (function (exports) {
    *
    * @description
    * Add the specified number of hours to the given date.
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
    *
    * @param {Date|Number} date - the date to be changed
    * @param {Number} amount - the amount of hours to be added. Positive decimals will be rounded using `Math.floor`, decimals less than zero will be rounded using `Math.ceil`.
@@ -296,11 +281,15 @@ var dateFns = (function (exports) {
    * const result = addHours(new Date(2014, 6, 10, 23, 0), 2)
    * //=> Fri Jul 11 2014 01:00:00
    */
-
   function addHours$1(dirtyDate, dirtyAmount) {
     requiredArgs$2(2, arguments);
     var amount = toInteger$2(dirtyAmount);
     return addMilliseconds$1(dirtyDate, amount * MILLISECONDS_IN_HOUR);
+  }
+
+  var defaultOptions = {};
+  function getDefaultOptions() {
+    return defaultOptions;
   }
 
   /**
@@ -329,10 +318,6 @@ var dateFns = (function (exports) {
    * Return the start of a day for the given date.
    * The result will be in the local timezone.
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} date - the original date
    * @returns {Date} the start of a day
    * @throws {TypeError} 1 argument required
@@ -342,7 +327,6 @@ var dateFns = (function (exports) {
    * const result = startOfDay(new Date(2014, 8, 2, 11, 55, 0))
    * //=> Tue Sep 02 2014 00:00:00
    */
-
   function startOfDay$1(dirtyDate) {
     requiredArgs$2(1, arguments);
     var date = toDate(dirtyDate);
@@ -351,6 +335,7 @@ var dateFns = (function (exports) {
   }
 
   var MILLISECONDS_IN_DAY$1 = 86400000;
+
   /**
    * @name differenceInCalendarDays
    * @category Day Helpers
@@ -359,10 +344,6 @@ var dateFns = (function (exports) {
    * @description
    * Get the number of calendar days between the given dates. This means that the times are removed
    * from the dates and then the difference in days is calculated.
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
    *
    * @param {Date|Number} dateLeft - the later date
    * @param {Date|Number} dateRight - the earlier date
@@ -385,20 +366,21 @@ var dateFns = (function (exports) {
    * )
    * //=> 1
    */
-
   function differenceInCalendarDays(dirtyDateLeft, dirtyDateRight) {
     requiredArgs$2(2, arguments);
     var startOfDayLeft = startOfDay$1(dirtyDateLeft);
     var startOfDayRight = startOfDay$1(dirtyDateRight);
     var timestampLeft = startOfDayLeft.getTime() - getTimezoneOffsetInMilliseconds$2(startOfDayLeft);
-    var timestampRight = startOfDayRight.getTime() - getTimezoneOffsetInMilliseconds$2(startOfDayRight); // Round the number of days to the nearest integer
+    var timestampRight = startOfDayRight.getTime() - getTimezoneOffsetInMilliseconds$2(startOfDayRight);
+
+    // Round the number of days to the nearest integer
     // because the number of milliseconds in a day is not constant
     // (e.g. it's different in the day of the daylight saving time clock shift)
-
     return Math.round((timestampLeft - timestampRight) / MILLISECONDS_IN_DAY$1);
   }
 
   var MILLISECONDS_IN_MINUTE$1 = 60000;
+
   /**
    * @name addMinutes
    * @category Minute Helpers
@@ -406,10 +388,6 @@ var dateFns = (function (exports) {
    *
    * @description
    * Add the specified number of minutes to the given date.
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
    *
    * @param {Date|Number} date - the date to be changed
    * @param {Number} amount - the amount of minutes to be added. Positive decimals will be rounded using `Math.floor`, decimals less than zero will be rounded using `Math.ceil`.
@@ -421,7 +399,6 @@ var dateFns = (function (exports) {
    * const result = addMinutes(new Date(2014, 6, 10, 12, 0), 30)
    * //=> Thu Jul 10 2014 12:30:00
    */
-
   function addMinutes$1(dirtyDate, dirtyAmount) {
     requiredArgs$2(2, arguments);
     var amount = toInteger$2(dirtyAmount);
@@ -436,10 +413,6 @@ var dateFns = (function (exports) {
    * @description
    * Add the specified number of seconds to the given date.
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} date - the date to be changed
    * @param {Number} amount - the amount of seconds to be added. Positive decimals will be rounded using `Math.floor`, decimals less than zero will be rounded using `Math.ceil`.
    * @returns {Date} the new date with the seconds added
@@ -450,7 +423,6 @@ var dateFns = (function (exports) {
    * const result = addSeconds(new Date(2014, 6, 10, 12, 45, 0), 30)
    * //=> Thu Jul 10 2014 12:45:30
    */
-
   function addSeconds$1(dirtyDate, dirtyAmount) {
     requiredArgs$2(2, arguments);
     var amount = toInteger$2(dirtyAmount);
@@ -464,40 +436,6 @@ var dateFns = (function (exports) {
    *
    * @description
    * Is the given time interval overlapping with another time interval? Adjacent intervals do not count as overlapping.
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
-   * - The function was renamed from `areRangesOverlapping` to `areIntervalsOverlapping`.
-   *   This change was made to mirror the use of the word "interval" in standard ISO 8601:2004 terminology:
-   *
-   *   ```
-   *   2.1.3
-   *   time interval
-   *   part of the time axis limited by two instants
-   *   ```
-   *
-   *   Also, this function now accepts an object with `start` and `end` properties
-   *   instead of two arguments as an interval.
-   *   This function now throws `RangeError` if the start of the interval is after its end
-   *   or if any date in the interval is `Invalid Date`.
-   *
-   *   ```javascript
-   *   // Before v2.0.0
-   *
-   *   areRangesOverlapping(
-   *     new Date(2014, 0, 10), new Date(2014, 0, 20),
-   *     new Date(2014, 0, 17), new Date(2014, 0, 21)
-   *   )
-   *
-   *   // v2.0.0 onward
-   *
-   *   areIntervalsOverlapping(
-   *     { start: new Date(2014, 0, 10), end: new Date(2014, 0, 20) },
-   *     { start: new Date(2014, 0, 17), end: new Date(2014, 0, 21) }
-   *   )
-   *   ```
    *
    * @param {Interval} intervalLeft - the first interval to compare. See [Interval]{@link https://date-fns.org/docs/Interval}
    * @param {Interval} intervalRight - the second interval to compare. See [Interval]{@link https://date-fns.org/docs/Interval}
@@ -546,27 +484,20 @@ var dateFns = (function (exports) {
    * )
    * //=> true
    */
-
-  function areIntervalsOverlapping(dirtyIntervalLeft, dirtyIntervalRight) {
-    var options = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : {
-      inclusive: false
-    };
+  function areIntervalsOverlapping(intervalLeft, intervalRight, options) {
     requiredArgs$2(2, arguments);
-    var intervalLeft = dirtyIntervalLeft || {};
-    var intervalRight = dirtyIntervalRight || {};
-    var leftStartTime = toDate(intervalLeft.start).getTime();
-    var leftEndTime = toDate(intervalLeft.end).getTime();
-    var rightStartTime = toDate(intervalRight.start).getTime();
-    var rightEndTime = toDate(intervalRight.end).getTime(); // Throw an exception if start date is after end date or if any date is `Invalid Date`
+    var leftStartTime = toDate(intervalLeft === null || intervalLeft === void 0 ? void 0 : intervalLeft.start).getTime();
+    var leftEndTime = toDate(intervalLeft === null || intervalLeft === void 0 ? void 0 : intervalLeft.end).getTime();
+    var rightStartTime = toDate(intervalRight === null || intervalRight === void 0 ? void 0 : intervalRight.start).getTime();
+    var rightEndTime = toDate(intervalRight === null || intervalRight === void 0 ? void 0 : intervalRight.end).getTime();
 
+    // Throw an exception if start date is after end date or if any date is `Invalid Date`
     if (!(leftStartTime <= leftEndTime && rightStartTime <= rightEndTime)) {
       throw new RangeError('Invalid interval');
     }
-
-    if (options.inclusive) {
+    if (options !== null && options !== void 0 && options.inclusive) {
       return leftStartTime <= rightEndTime && rightStartTime <= leftEndTime;
     }
-
     return leftStartTime < rightEndTime && rightStartTime < leftEndTime;
   }
 
@@ -578,10 +509,6 @@ var dateFns = (function (exports) {
    * @description
    * Compare the two dates and return 1 if the first date is after the second,
    * -1 if the first date is before the second or 0 if dates are equal.
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
    *
    * @param {Date|Number} dateLeft - the first date to compare
    * @param {Date|Number} dateRight - the second date to compare
@@ -606,17 +533,16 @@ var dateFns = (function (exports) {
    * //   Sun Jul 02 1995 00:00:00
    * // ]
    */
-
   function compareAsc(dirtyDateLeft, dirtyDateRight) {
     requiredArgs$2(2, arguments);
     var dateLeft = toDate(dirtyDateLeft);
     var dateRight = toDate(dirtyDateRight);
     var diff = dateLeft.getTime() - dateRight.getTime();
-
     if (diff < 0) {
       return -1;
     } else if (diff > 0) {
-      return 1; // Return 0 if diff is 0; return NaN if diff is NaN
+      return 1;
+      // Return 0 if diff is 0; return NaN if diff is NaN
     } else {
       return diff;
     }
@@ -630,6 +556,7 @@ var dateFns = (function (exports) {
    * @type {number}
    * @default
    */
+
   /**
    * Milliseconds in 1 minute
    *
@@ -638,8 +565,8 @@ var dateFns = (function (exports) {
    * @type {number}
    * @default
    */
-
   var millisecondsInMinute = 60000;
+
   /**
    * Milliseconds in 1 hour
    *
@@ -648,7 +575,6 @@ var dateFns = (function (exports) {
    * @type {number}
    * @default
    */
-
   var millisecondsInHour = 3600000;
 
   /**
@@ -658,10 +584,6 @@ var dateFns = (function (exports) {
    *
    * @description
    * Returns true if the given value is an instance of Date. The function works for dates transferred across iframes.
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
    *
    * @param {*} value - the value to check
    * @returns {boolean} true if the given value is a date
@@ -687,10 +609,9 @@ var dateFns = (function (exports) {
    * const result = isDate({})
    * //=> false
    */
-
   function isDate(value) {
     requiredArgs$2(1, arguments);
-    return value instanceof Date || typeof value === 'object' && Object.prototype.toString.call(value) === '[object Date]';
+    return value instanceof Date || _typeof(value) === 'object' && Object.prototype.toString.call(value) === '[object Date]';
   }
 
   /**
@@ -704,32 +625,6 @@ var dateFns = (function (exports) {
    * Invalid Date is a Date, whose time value is NaN.
    *
    * Time value of Date: http://es5.github.io/#x15.9.1.1
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
-   * - Now `isValid` doesn't throw an exception
-   *   if the first argument is not an instance of Date.
-   *   Instead, argument is converted beforehand using `toDate`.
-   *
-   *   Examples:
-   *
-   *   | `isValid` argument        | Before v2.0.0 | v2.0.0 onward |
-   *   |---------------------------|---------------|---------------|
-   *   | `new Date()`              | `true`        | `true`        |
-   *   | `new Date('2016-01-01')`  | `true`        | `true`        |
-   *   | `new Date('')`            | `false`       | `false`       |
-   *   | `new Date(1488370835081)` | `true`        | `true`        |
-   *   | `new Date(NaN)`           | `false`       | `false`       |
-   *   | `'2016-01-01'`            | `TypeError`   | `false`       |
-   *   | `''`                      | `TypeError`   | `false`       |
-   *   | `1488370835081`           | `TypeError`   | `true`        |
-   *   | `NaN`                     | `TypeError`   | `false`       |
-   *
-   *   We introduce this change to make *date-fns* consistent with ECMAScript behavior
-   *   that try to coerce arguments to the expected type
-   *   (which is also the case with other *date-fns* functions).
    *
    * @param {*} date - the date to check
    * @returns {Boolean} the date is valid
@@ -750,14 +645,11 @@ var dateFns = (function (exports) {
    * const result = isValid(new Date(''))
    * //=> false
    */
-
   function isValid(dirtyDate) {
     requiredArgs$2(1, arguments);
-
     if (!isDate(dirtyDate) && typeof dirtyDate !== 'number') {
       return false;
     }
-
     var date = toDate(dirtyDate);
     return !isNaN(Number(date));
   }
@@ -770,10 +662,6 @@ var dateFns = (function (exports) {
    * @description
    * Get the number of calendar months between the given dates.
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} dateLeft - the later date
    * @param {Date|Number} dateRight - the earlier date
    * @returns {Number} the number of calendar months
@@ -781,13 +669,12 @@ var dateFns = (function (exports) {
    *
    * @example
    * // How many calendar months are between 31 January 2014 and 1 September 2014?
-   * var result = differenceInCalendarMonths(
+   * const result = differenceInCalendarMonths(
    *   new Date(2014, 8, 1),
    *   new Date(2014, 0, 31)
    * )
    * //=> 8
    */
-
   function differenceInCalendarMonths(dirtyDateLeft, dirtyDateRight) {
     requiredArgs$2(2, arguments);
     var dateLeft = toDate(dirtyDateLeft);
@@ -805,10 +692,6 @@ var dateFns = (function (exports) {
    * @description
    * Get the number of calendar years between the given dates.
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} dateLeft - the later date
    * @param {Date|Number} dateRight - the earlier date
    * @returns {Number} the number of calendar years
@@ -822,7 +705,6 @@ var dateFns = (function (exports) {
    * )
    * //=> 2
    */
-
   function differenceInCalendarYears(dirtyDateLeft, dirtyDateRight) {
     requiredArgs$2(2, arguments);
     var dateLeft = toDate(dirtyDateLeft);
@@ -833,18 +715,18 @@ var dateFns = (function (exports) {
   // for accurate equality comparisons of UTC timestamps that end up
   // having the same representation in local time, e.g. one hour before
   // DST ends vs. the instant that DST ends.
-
   function compareLocalAsc(dateLeft, dateRight) {
     var diff = dateLeft.getFullYear() - dateRight.getFullYear() || dateLeft.getMonth() - dateRight.getMonth() || dateLeft.getDate() - dateRight.getDate() || dateLeft.getHours() - dateRight.getHours() || dateLeft.getMinutes() - dateRight.getMinutes() || dateLeft.getSeconds() - dateRight.getSeconds() || dateLeft.getMilliseconds() - dateRight.getMilliseconds();
-
     if (diff < 0) {
       return -1;
     } else if (diff > 0) {
-      return 1; // Return 0 if diff is 0; return NaN if diff is NaN
+      return 1;
+      // Return 0 if diff is 0; return NaN if diff is NaN
     } else {
       return diff;
     }
   }
+
   /**
    * @name differenceInDays
    * @category Day Helpers
@@ -861,10 +743,6 @@ var dateFns = (function (exports) {
    * To ignore DST and only measure exact 24-hour periods, use this instead:
    * `Math.floor(differenceInHours(dateLeft, dateRight)/24)|0`.
    *
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
    *
    * @param {Date|Number} dateLeft - the later date
    * @param {Date|Number} dateRight - the earlier date
@@ -898,20 +776,19 @@ var dateFns = (function (exports) {
    * )
   //=> 92
    */
-
-
   function differenceInDays(dirtyDateLeft, dirtyDateRight) {
     requiredArgs$2(2, arguments);
     var dateLeft = toDate(dirtyDateLeft);
     var dateRight = toDate(dirtyDateRight);
     var sign = compareLocalAsc(dateLeft, dateRight);
     var difference = Math.abs(differenceInCalendarDays(dateLeft, dateRight));
-    dateLeft.setDate(dateLeft.getDate() - sign * difference); // Math.abs(diff in full days - diff in calendar days) === 1 if last calendar day is not full
+    dateLeft.setDate(dateLeft.getDate() - sign * difference);
+
+    // Math.abs(diff in full days - diff in calendar days) === 1 if last calendar day is not full
     // If so, result must be decreased by 1 in absolute value
-
     var isLastDayNotFull = Number(compareLocalAsc(dateLeft, dateRight) === -sign);
-    var result = sign * (difference - isLastDayNotFull); // Prevent negative zero
-
+    var result = sign * (difference - isLastDayNotFull);
+    // Prevent negative zero
     return result === 0 ? 0 : result;
   }
 
@@ -922,10 +799,6 @@ var dateFns = (function (exports) {
    *
    * @description
    * Get the number of milliseconds between the given dates.
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
    *
    * @param {Date|Number} dateLeft - the later date
    * @param {Date|Number} dateRight - the earlier date
@@ -941,7 +814,6 @@ var dateFns = (function (exports) {
    * )
    * //=> 1100
    */
-
   function differenceInMilliseconds(dateLeft, dateRight) {
     requiredArgs$2(2, arguments);
     return toDate(dateLeft).getTime() - toDate(dateRight).getTime();
@@ -951,11 +823,11 @@ var dateFns = (function (exports) {
     ceil: Math.ceil,
     round: Math.round,
     floor: Math.floor,
-    trunc: function (value) {
+    trunc: function trunc(value) {
       return value < 0 ? Math.ceil(value) : Math.floor(value);
     } // Math.trunc is not supported by IE
-
   };
+
   var defaultRoundingMethod = 'trunc';
   function getRoundingMethod(method) {
     return method ? roundingMap[method] : roundingMap[defaultRoundingMethod];
@@ -968,10 +840,6 @@ var dateFns = (function (exports) {
    *
    * @description
    * Get the number of hours between the given dates.
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
    *
    * @param {Date|Number} dateLeft - the later date
    * @param {Date|Number} dateRight - the earlier date
@@ -988,7 +856,6 @@ var dateFns = (function (exports) {
    * )
    * //=> 12
    */
-
   function differenceInHours(dateLeft, dateRight, options) {
     requiredArgs$2(2, arguments);
     var diff = differenceInMilliseconds(dateLeft, dateRight) / millisecondsInHour;
@@ -1002,10 +869,6 @@ var dateFns = (function (exports) {
    *
    * @description
    * Get the signed number of full (rounded towards 0) minutes between the given dates.
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
    *
    * @param {Date|Number} dateLeft - the later date
    * @param {Date|Number} dateRight - the earlier date
@@ -1030,7 +893,6 @@ var dateFns = (function (exports) {
    * )
    * //=> -1
    */
-
   function differenceInMinutes(dateLeft, dateRight, options) {
     requiredArgs$2(2, arguments);
     var diff = differenceInMilliseconds(dateLeft, dateRight) / millisecondsInMinute;
@@ -1046,10 +908,6 @@ var dateFns = (function (exports) {
    * Return the end of a day for the given date.
    * The result will be in the local timezone.
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} date - the original date
    * @returns {Date} the end of a day
    * @throws {TypeError} 1 argument required
@@ -1059,7 +917,6 @@ var dateFns = (function (exports) {
    * const result = endOfDay(new Date(2014, 8, 2, 11, 55, 0))
    * //=> Tue Sep 02 2014 23:59:59.999
    */
-
   function endOfDay$1(dirtyDate) {
     requiredArgs$2(1, arguments);
     var date = toDate(dirtyDate);
@@ -1076,10 +933,6 @@ var dateFns = (function (exports) {
    * Return the end of a month for the given date.
    * The result will be in the local timezone.
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} date - the original date
    * @returns {Date} the end of a month
    * @throws {TypeError} 1 argument required
@@ -1089,7 +942,6 @@ var dateFns = (function (exports) {
    * const result = endOfMonth(new Date(2014, 8, 2, 11, 55, 0))
    * //=> Tue Sep 30 2014 23:59:59.999
    */
-
   function endOfMonth(dirtyDate) {
     requiredArgs$2(1, arguments);
     var date = toDate(dirtyDate);
@@ -1107,20 +959,15 @@ var dateFns = (function (exports) {
    * @description
    * Is the given date the last day of a month?
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} date - the date to check
    * @returns {Boolean} the date is the last day of a month
    * @throws {TypeError} 1 argument required
    *
    * @example
    * // Is 28 February 2014 the last day of a month?
-   * var result = isLastDayOfMonth(new Date(2014, 1, 28))
+   * const result = isLastDayOfMonth(new Date(2014, 1, 28))
    * //=> true
    */
-
   function isLastDayOfMonth(dirtyDate) {
     requiredArgs$2(1, arguments);
     var date = toDate(dirtyDate);
@@ -1135,10 +982,6 @@ var dateFns = (function (exports) {
    * @description
    * Get the number of full months between the given dates using trunc as a default rounding method.
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} dateLeft - the later date
    * @param {Date|Number} dateRight - the earlier date
    * @returns {Number} the number of full months
@@ -1149,15 +992,15 @@ var dateFns = (function (exports) {
    * const result = differenceInMonths(new Date(2014, 8, 1), new Date(2014, 0, 31))
    * //=> 7
    */
-
   function differenceInMonths(dirtyDateLeft, dirtyDateRight) {
     requiredArgs$2(2, arguments);
     var dateLeft = toDate(dirtyDateLeft);
     var dateRight = toDate(dirtyDateRight);
     var sign = compareAsc(dateLeft, dateRight);
     var difference = Math.abs(differenceInCalendarMonths(dateLeft, dateRight));
-    var result; // Check for the difference of less than month
+    var result;
 
+    // Check for the difference of less than month
     if (difference < 1) {
       result = 0;
     } else {
@@ -1166,20 +1009,20 @@ var dateFns = (function (exports) {
         // to compare it with Jan
         dateLeft.setDate(30);
       }
+      dateLeft.setMonth(dateLeft.getMonth() - sign * difference);
 
-      dateLeft.setMonth(dateLeft.getMonth() - sign * difference); // Math.abs(diff in full months - diff in calendar months) === 1 if last calendar month is not full
+      // Math.abs(diff in full months - diff in calendar months) === 1 if last calendar month is not full
       // If so, result must be decreased by 1 in absolute value
+      var isLastMonthNotFull = compareAsc(dateLeft, dateRight) === -sign;
 
-      var isLastMonthNotFull = compareAsc(dateLeft, dateRight) === -sign; // Check for cases of one full calendar month
-
+      // Check for cases of one full calendar month
       if (isLastDayOfMonth(toDate(dirtyDateLeft)) && difference === 1 && compareAsc(dirtyDateLeft, dateRight) === 1) {
         isLastMonthNotFull = false;
       }
-
       result = sign * (difference - Number(isLastMonthNotFull));
-    } // Prevent negative zero
+    }
 
-
+    // Prevent negative zero
     return result === 0 ? 0 : result;
   }
 
@@ -1190,10 +1033,6 @@ var dateFns = (function (exports) {
    *
    * @description
    * Get the number of seconds between the given dates.
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
    *
    * @param {Date|Number} dateLeft - the later date
    * @param {Date|Number} dateRight - the earlier date
@@ -1211,7 +1050,6 @@ var dateFns = (function (exports) {
    * )
    * //=> 12
    */
-
   function differenceInSeconds(dateLeft, dateRight, options) {
     requiredArgs$2(2, arguments);
     var diff = differenceInMilliseconds(dateLeft, dateRight) / 1000;
@@ -1226,10 +1064,6 @@ var dateFns = (function (exports) {
    * @description
    * Get the number of full years between the given dates.
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} dateLeft - the later date
    * @param {Date|Number} dateRight - the earlier date
    * @returns {Number} the number of full years
@@ -1240,23 +1074,100 @@ var dateFns = (function (exports) {
    * const result = differenceInYears(new Date(2015, 1, 11), new Date(2013, 11, 31))
    * //=> 1
    */
-
   function differenceInYears(dirtyDateLeft, dirtyDateRight) {
     requiredArgs$2(2, arguments);
     var dateLeft = toDate(dirtyDateLeft);
     var dateRight = toDate(dirtyDateRight);
     var sign = compareAsc(dateLeft, dateRight);
-    var difference = Math.abs(differenceInCalendarYears(dateLeft, dateRight)); // Set both dates to a valid leap year for accurate comparison when dealing
+    var difference = Math.abs(differenceInCalendarYears(dateLeft, dateRight));
+
+    // Set both dates to a valid leap year for accurate comparison when dealing
     // with leap days
-
     dateLeft.setFullYear(1584);
-    dateRight.setFullYear(1584); // Math.abs(diff in full years - diff in calendar years) === 1 if last calendar year is not full
+    dateRight.setFullYear(1584);
+
+    // Math.abs(diff in full years - diff in calendar years) === 1 if last calendar year is not full
     // If so, result must be decreased by 1 in absolute value
-
     var isLastYearNotFull = compareAsc(dateLeft, dateRight) === -sign;
-    var result = sign * (difference - Number(isLastYearNotFull)); // Prevent negative zero
-
+    var result = sign * (difference - Number(isLastYearNotFull));
+    // Prevent negative zero
     return result === 0 ? 0 : result;
+  }
+
+  /**
+   * @name startOfMinute
+   * @category Minute Helpers
+   * @summary Return the start of a minute for the given date.
+   *
+   * @description
+   * Return the start of a minute for the given date.
+   * The result will be in the local timezone.
+   *
+   * @param {Date|Number} date - the original date
+   * @returns {Date} the start of a minute
+   * @throws {TypeError} 1 argument required
+   *
+   * @example
+   * // The start of a minute for 1 December 2014 22:15:45.400:
+   * const result = startOfMinute(new Date(2014, 11, 1, 22, 15, 45, 400))
+   * //=> Mon Dec 01 2014 22:15:00
+   */
+  function startOfMinute$1(dirtyDate) {
+    requiredArgs$2(1, arguments);
+    var date = toDate(dirtyDate);
+    date.setSeconds(0, 0);
+    return date;
+  }
+
+  /**
+   * @name eachMinuteOfInterval
+   * @category Interval Helpers
+   * @summary Return the array of minutes within the specified time interval.
+   *
+   * @description
+   * Returns the array of minutes within the specified time interval.
+   *
+   * @param {Interval} interval - the interval. See [Interval]{@link https://date-fns.org/docs/Interval}
+   * @param {Object} [options] - an object with options.
+   * @param {Number} [options.step=1] - the step to increment by. The step must be equal to or greater than 1
+   * @throws {TypeError} 1 argument required
+   * @returns {Date[]} the array with starts of minutes from the minute of the interval start to the minute of the interval end
+   * @throws {RangeError} `options.step` must be a number equal to or greater than 1
+   * @throws {RangeError} The start of an interval cannot be after its end
+   * @throws {RangeError} Date in interval cannot be `Invalid Date`
+   *
+   * @example
+   * // Each minute between 14 October 2020, 13:00 and 14 October 2020, 13:03
+   * const result = eachMinuteOfInterval({
+   *   start: new Date(2014, 9, 14, 13),
+   *   end: new Date(2014, 9, 14, 13, 3)
+   * })
+   * //=> [
+   * //   Wed Oct 14 2014 13:00:00,
+   * //   Wed Oct 14 2014 13:01:00,
+   * //   Wed Oct 14 2014 13:02:00,
+   * //   Wed Oct 14 2014 13:03:00
+   * // ]
+   */
+  function eachMinuteOfInterval(interval, options) {
+    var _options$step;
+    requiredArgs$2(1, arguments);
+    var startDate = startOfMinute$1(toDate(interval.start));
+    var endDate = toDate(interval.end);
+    var startTime = startDate.getTime();
+    var endTime = endDate.getTime();
+    if (startTime >= endTime) {
+      throw new RangeError('Invalid interval');
+    }
+    var dates = [];
+    var currentDate = startDate;
+    var step = Number((_options$step = options === null || options === void 0 ? void 0 : options.step) !== null && _options$step !== void 0 ? _options$step : 1);
+    if (step < 1 || isNaN(step)) throw new RangeError('`options.step` must be a number equal to or greater than 1');
+    while (currentDate.getTime() <= endTime) {
+      dates.push(toDate(currentDate));
+      currentDate = addMinutes$1(currentDate, step);
+    }
+    return dates;
   }
 
   /**
@@ -1268,10 +1179,6 @@ var dateFns = (function (exports) {
    * Return the start of a year for the given date.
    * The result will be in the local timezone.
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} date - the original date
    * @returns {Date} the start of a year
    * @throws {TypeError} 1 argument required
@@ -1281,7 +1188,6 @@ var dateFns = (function (exports) {
    * const result = startOfYear(new Date(2014, 8, 2, 11, 55, 00))
    * //=> Wed Jan 01 2014 00:00:00
    */
-
   function startOfYear(dirtyDate) {
     requiredArgs$2(1, arguments);
     var cleanDate = toDate(dirtyDate);
@@ -1291,7 +1197,1125 @@ var dateFns = (function (exports) {
     return date;
   }
 
-  var formatDistanceLocale = {
+  /**
+   * @name subMilliseconds
+   * @category Millisecond Helpers
+   * @summary Subtract the specified number of milliseconds from the given date.
+   *
+   * @description
+   * Subtract the specified number of milliseconds from the given date.
+   *
+   * @param {Date|Number} date - the date to be changed
+   * @param {Number} amount - the amount of milliseconds to be subtracted. Positive decimals will be rounded using `Math.floor`, decimals less than zero will be rounded using `Math.ceil`.
+   * @returns {Date} the new date with the milliseconds subtracted
+   * @throws {TypeError} 2 arguments required
+   *
+   * @example
+   * // Subtract 750 milliseconds from 10 July 2014 12:45:30.000:
+   * const result = subMilliseconds(new Date(2014, 6, 10, 12, 45, 30, 0), 750)
+   * //=> Thu Jul 10 2014 12:45:29.250
+   */
+  function subMilliseconds$1(dirtyDate, dirtyAmount) {
+    requiredArgs$2(2, arguments);
+    var amount = toInteger$2(dirtyAmount);
+    return addMilliseconds$1(dirtyDate, -amount);
+  }
+
+  var MILLISECONDS_IN_DAY = 86400000;
+  function getUTCDayOfYear(dirtyDate) {
+    requiredArgs$2(1, arguments);
+    var date = toDate(dirtyDate);
+    var timestamp = date.getTime();
+    date.setUTCMonth(0, 1);
+    date.setUTCHours(0, 0, 0, 0);
+    var startOfYearTimestamp = date.getTime();
+    var difference = timestamp - startOfYearTimestamp;
+    return Math.floor(difference / MILLISECONDS_IN_DAY) + 1;
+  }
+
+  function startOfUTCISOWeek(dirtyDate) {
+    requiredArgs$2(1, arguments);
+    var weekStartsOn = 1;
+    var date = toDate(dirtyDate);
+    var day = date.getUTCDay();
+    var diff = (day < weekStartsOn ? 7 : 0) + day - weekStartsOn;
+    date.setUTCDate(date.getUTCDate() - diff);
+    date.setUTCHours(0, 0, 0, 0);
+    return date;
+  }
+
+  function getUTCISOWeekYear(dirtyDate) {
+    requiredArgs$2(1, arguments);
+    var date = toDate(dirtyDate);
+    var year = date.getUTCFullYear();
+    var fourthOfJanuaryOfNextYear = new Date(0);
+    fourthOfJanuaryOfNextYear.setUTCFullYear(year + 1, 0, 4);
+    fourthOfJanuaryOfNextYear.setUTCHours(0, 0, 0, 0);
+    var startOfNextYear = startOfUTCISOWeek(fourthOfJanuaryOfNextYear);
+    var fourthOfJanuaryOfThisYear = new Date(0);
+    fourthOfJanuaryOfThisYear.setUTCFullYear(year, 0, 4);
+    fourthOfJanuaryOfThisYear.setUTCHours(0, 0, 0, 0);
+    var startOfThisYear = startOfUTCISOWeek(fourthOfJanuaryOfThisYear);
+    if (date.getTime() >= startOfNextYear.getTime()) {
+      return year + 1;
+    } else if (date.getTime() >= startOfThisYear.getTime()) {
+      return year;
+    } else {
+      return year - 1;
+    }
+  }
+
+  function startOfUTCISOWeekYear(dirtyDate) {
+    requiredArgs$2(1, arguments);
+    var year = getUTCISOWeekYear(dirtyDate);
+    var fourthOfJanuary = new Date(0);
+    fourthOfJanuary.setUTCFullYear(year, 0, 4);
+    fourthOfJanuary.setUTCHours(0, 0, 0, 0);
+    var date = startOfUTCISOWeek(fourthOfJanuary);
+    return date;
+  }
+
+  var MILLISECONDS_IN_WEEK$1 = 604800000;
+  function getUTCISOWeek(dirtyDate) {
+    requiredArgs$2(1, arguments);
+    var date = toDate(dirtyDate);
+    var diff = startOfUTCISOWeek(date).getTime() - startOfUTCISOWeekYear(date).getTime();
+
+    // Round the number of days to the nearest integer
+    // because the number of milliseconds in a week is not constant
+    // (e.g. it's different in the week of the daylight saving time clock shift)
+    return Math.round(diff / MILLISECONDS_IN_WEEK$1) + 1;
+  }
+
+  function startOfUTCWeek(dirtyDate, options) {
+    var _ref, _ref2, _ref3, _options$weekStartsOn, _options$locale, _options$locale$optio, _defaultOptions$local, _defaultOptions$local2;
+    requiredArgs$2(1, arguments);
+    var defaultOptions = getDefaultOptions();
+    var weekStartsOn = toInteger$2((_ref = (_ref2 = (_ref3 = (_options$weekStartsOn = options === null || options === void 0 ? void 0 : options.weekStartsOn) !== null && _options$weekStartsOn !== void 0 ? _options$weekStartsOn : options === null || options === void 0 ? void 0 : (_options$locale = options.locale) === null || _options$locale === void 0 ? void 0 : (_options$locale$optio = _options$locale.options) === null || _options$locale$optio === void 0 ? void 0 : _options$locale$optio.weekStartsOn) !== null && _ref3 !== void 0 ? _ref3 : defaultOptions.weekStartsOn) !== null && _ref2 !== void 0 ? _ref2 : (_defaultOptions$local = defaultOptions.locale) === null || _defaultOptions$local === void 0 ? void 0 : (_defaultOptions$local2 = _defaultOptions$local.options) === null || _defaultOptions$local2 === void 0 ? void 0 : _defaultOptions$local2.weekStartsOn) !== null && _ref !== void 0 ? _ref : 0);
+
+    // Test if weekStartsOn is between 0 and 6 _and_ is not NaN
+    if (!(weekStartsOn >= 0 && weekStartsOn <= 6)) {
+      throw new RangeError('weekStartsOn must be between 0 and 6 inclusively');
+    }
+    var date = toDate(dirtyDate);
+    var day = date.getUTCDay();
+    var diff = (day < weekStartsOn ? 7 : 0) + day - weekStartsOn;
+    date.setUTCDate(date.getUTCDate() - diff);
+    date.setUTCHours(0, 0, 0, 0);
+    return date;
+  }
+
+  function getUTCWeekYear(dirtyDate, options) {
+    var _ref, _ref2, _ref3, _options$firstWeekCon, _options$locale, _options$locale$optio, _defaultOptions$local, _defaultOptions$local2;
+    requiredArgs$2(1, arguments);
+    var date = toDate(dirtyDate);
+    var year = date.getUTCFullYear();
+    var defaultOptions = getDefaultOptions();
+    var firstWeekContainsDate = toInteger$2((_ref = (_ref2 = (_ref3 = (_options$firstWeekCon = options === null || options === void 0 ? void 0 : options.firstWeekContainsDate) !== null && _options$firstWeekCon !== void 0 ? _options$firstWeekCon : options === null || options === void 0 ? void 0 : (_options$locale = options.locale) === null || _options$locale === void 0 ? void 0 : (_options$locale$optio = _options$locale.options) === null || _options$locale$optio === void 0 ? void 0 : _options$locale$optio.firstWeekContainsDate) !== null && _ref3 !== void 0 ? _ref3 : defaultOptions.firstWeekContainsDate) !== null && _ref2 !== void 0 ? _ref2 : (_defaultOptions$local = defaultOptions.locale) === null || _defaultOptions$local === void 0 ? void 0 : (_defaultOptions$local2 = _defaultOptions$local.options) === null || _defaultOptions$local2 === void 0 ? void 0 : _defaultOptions$local2.firstWeekContainsDate) !== null && _ref !== void 0 ? _ref : 1);
+
+    // Test if weekStartsOn is between 1 and 7 _and_ is not NaN
+    if (!(firstWeekContainsDate >= 1 && firstWeekContainsDate <= 7)) {
+      throw new RangeError('firstWeekContainsDate must be between 1 and 7 inclusively');
+    }
+    var firstWeekOfNextYear = new Date(0);
+    firstWeekOfNextYear.setUTCFullYear(year + 1, 0, firstWeekContainsDate);
+    firstWeekOfNextYear.setUTCHours(0, 0, 0, 0);
+    var startOfNextYear = startOfUTCWeek(firstWeekOfNextYear, options);
+    var firstWeekOfThisYear = new Date(0);
+    firstWeekOfThisYear.setUTCFullYear(year, 0, firstWeekContainsDate);
+    firstWeekOfThisYear.setUTCHours(0, 0, 0, 0);
+    var startOfThisYear = startOfUTCWeek(firstWeekOfThisYear, options);
+    if (date.getTime() >= startOfNextYear.getTime()) {
+      return year + 1;
+    } else if (date.getTime() >= startOfThisYear.getTime()) {
+      return year;
+    } else {
+      return year - 1;
+    }
+  }
+
+  function startOfUTCWeekYear(dirtyDate, options) {
+    var _ref, _ref2, _ref3, _options$firstWeekCon, _options$locale, _options$locale$optio, _defaultOptions$local, _defaultOptions$local2;
+    requiredArgs$2(1, arguments);
+    var defaultOptions = getDefaultOptions();
+    var firstWeekContainsDate = toInteger$2((_ref = (_ref2 = (_ref3 = (_options$firstWeekCon = options === null || options === void 0 ? void 0 : options.firstWeekContainsDate) !== null && _options$firstWeekCon !== void 0 ? _options$firstWeekCon : options === null || options === void 0 ? void 0 : (_options$locale = options.locale) === null || _options$locale === void 0 ? void 0 : (_options$locale$optio = _options$locale.options) === null || _options$locale$optio === void 0 ? void 0 : _options$locale$optio.firstWeekContainsDate) !== null && _ref3 !== void 0 ? _ref3 : defaultOptions.firstWeekContainsDate) !== null && _ref2 !== void 0 ? _ref2 : (_defaultOptions$local = defaultOptions.locale) === null || _defaultOptions$local === void 0 ? void 0 : (_defaultOptions$local2 = _defaultOptions$local.options) === null || _defaultOptions$local2 === void 0 ? void 0 : _defaultOptions$local2.firstWeekContainsDate) !== null && _ref !== void 0 ? _ref : 1);
+    var year = getUTCWeekYear(dirtyDate, options);
+    var firstWeek = new Date(0);
+    firstWeek.setUTCFullYear(year, 0, firstWeekContainsDate);
+    firstWeek.setUTCHours(0, 0, 0, 0);
+    var date = startOfUTCWeek(firstWeek, options);
+    return date;
+  }
+
+  var MILLISECONDS_IN_WEEK = 604800000;
+  function getUTCWeek(dirtyDate, options) {
+    requiredArgs$2(1, arguments);
+    var date = toDate(dirtyDate);
+    var diff = startOfUTCWeek(date, options).getTime() - startOfUTCWeekYear(date, options).getTime();
+
+    // Round the number of days to the nearest integer
+    // because the number of milliseconds in a week is not constant
+    // (e.g. it's different in the week of the daylight saving time clock shift)
+    return Math.round(diff / MILLISECONDS_IN_WEEK) + 1;
+  }
+
+  function addLeadingZeros(number, targetLength) {
+    var sign = number < 0 ? '-' : '';
+    var output = Math.abs(number).toString();
+    while (output.length < targetLength) {
+      output = '0' + output;
+    }
+    return sign + output;
+  }
+
+  /*
+   * |     | Unit                           |     | Unit                           |
+   * |-----|--------------------------------|-----|--------------------------------|
+   * |  a  | AM, PM                         |  A* |                                |
+   * |  d  | Day of month                   |  D  |                                |
+   * |  h  | Hour [1-12]                    |  H  | Hour [0-23]                    |
+   * |  m  | Minute                         |  M  | Month                          |
+   * |  s  | Second                         |  S  | Fraction of second             |
+   * |  y  | Year (abs)                     |  Y  |                                |
+   *
+   * Letters marked by * are not implemented but reserved by Unicode standard.
+   */
+  var formatters$2 = {
+    // Year
+    y: function y(date, token) {
+      // From http://www.unicode.org/reports/tr35/tr35-31/tr35-dates.html#Date_Format_tokens
+      // | Year     |     y | yy |   yyy |  yyyy | yyyyy |
+      // |----------|-------|----|-------|-------|-------|
+      // | AD 1     |     1 | 01 |   001 |  0001 | 00001 |
+      // | AD 12    |    12 | 12 |   012 |  0012 | 00012 |
+      // | AD 123   |   123 | 23 |   123 |  0123 | 00123 |
+      // | AD 1234  |  1234 | 34 |  1234 |  1234 | 01234 |
+      // | AD 12345 | 12345 | 45 | 12345 | 12345 | 12345 |
+
+      var signedYear = date.getUTCFullYear();
+      // Returns 1 for 1 BC (which is year 0 in JavaScript)
+      var year = signedYear > 0 ? signedYear : 1 - signedYear;
+      return addLeadingZeros(token === 'yy' ? year % 100 : year, token.length);
+    },
+    // Month
+    M: function M(date, token) {
+      var month = date.getUTCMonth();
+      return token === 'M' ? String(month + 1) : addLeadingZeros(month + 1, 2);
+    },
+    // Day of the month
+    d: function d(date, token) {
+      return addLeadingZeros(date.getUTCDate(), token.length);
+    },
+    // AM or PM
+    a: function a(date, token) {
+      var dayPeriodEnumValue = date.getUTCHours() / 12 >= 1 ? 'pm' : 'am';
+      switch (token) {
+        case 'a':
+        case 'aa':
+          return dayPeriodEnumValue.toUpperCase();
+        case 'aaa':
+          return dayPeriodEnumValue;
+        case 'aaaaa':
+          return dayPeriodEnumValue[0];
+        case 'aaaa':
+        default:
+          return dayPeriodEnumValue === 'am' ? 'a.m.' : 'p.m.';
+      }
+    },
+    // Hour [1-12]
+    h: function h(date, token) {
+      return addLeadingZeros(date.getUTCHours() % 12 || 12, token.length);
+    },
+    // Hour [0-23]
+    H: function H(date, token) {
+      return addLeadingZeros(date.getUTCHours(), token.length);
+    },
+    // Minute
+    m: function m(date, token) {
+      return addLeadingZeros(date.getUTCMinutes(), token.length);
+    },
+    // Second
+    s: function s(date, token) {
+      return addLeadingZeros(date.getUTCSeconds(), token.length);
+    },
+    // Fraction of second
+    S: function S(date, token) {
+      var numberOfDigits = token.length;
+      var milliseconds = date.getUTCMilliseconds();
+      var fractionalSeconds = Math.floor(milliseconds * Math.pow(10, numberOfDigits - 3));
+      return addLeadingZeros(fractionalSeconds, token.length);
+    }
+  };
+  var formatters$3 = formatters$2;
+
+  var dayPeriodEnum = {
+    am: 'am',
+    pm: 'pm',
+    midnight: 'midnight',
+    noon: 'noon',
+    morning: 'morning',
+    afternoon: 'afternoon',
+    evening: 'evening',
+    night: 'night'
+  };
+  /*
+   * |     | Unit                           |     | Unit                           |
+   * |-----|--------------------------------|-----|--------------------------------|
+   * |  a  | AM, PM                         |  A* | Milliseconds in day            |
+   * |  b  | AM, PM, noon, midnight         |  B  | Flexible day period            |
+   * |  c  | Stand-alone local day of week  |  C* | Localized hour w/ day period   |
+   * |  d  | Day of month                   |  D  | Day of year                    |
+   * |  e  | Local day of week              |  E  | Day of week                    |
+   * |  f  |                                |  F* | Day of week in month           |
+   * |  g* | Modified Julian day            |  G  | Era                            |
+   * |  h  | Hour [1-12]                    |  H  | Hour [0-23]                    |
+   * |  i! | ISO day of week                |  I! | ISO week of year               |
+   * |  j* | Localized hour w/ day period   |  J* | Localized hour w/o day period  |
+   * |  k  | Hour [1-24]                    |  K  | Hour [0-11]                    |
+   * |  l* | (deprecated)                   |  L  | Stand-alone month              |
+   * |  m  | Minute                         |  M  | Month                          |
+   * |  n  |                                |  N  |                                |
+   * |  o! | Ordinal number modifier        |  O  | Timezone (GMT)                 |
+   * |  p! | Long localized time            |  P! | Long localized date            |
+   * |  q  | Stand-alone quarter            |  Q  | Quarter                        |
+   * |  r* | Related Gregorian year         |  R! | ISO week-numbering year        |
+   * |  s  | Second                         |  S  | Fraction of second             |
+   * |  t! | Seconds timestamp              |  T! | Milliseconds timestamp         |
+   * |  u  | Extended year                  |  U* | Cyclic year                    |
+   * |  v* | Timezone (generic non-locat.)  |  V* | Timezone (location)            |
+   * |  w  | Local week of year             |  W* | Week of month                  |
+   * |  x  | Timezone (ISO-8601 w/o Z)      |  X  | Timezone (ISO-8601)            |
+   * |  y  | Year (abs)                     |  Y  | Local week-numbering year      |
+   * |  z  | Timezone (specific non-locat.) |  Z* | Timezone (aliases)             |
+   *
+   * Letters marked by * are not implemented but reserved by Unicode standard.
+   *
+   * Letters marked by ! are non-standard, but implemented by date-fns:
+   * - `o` modifies the previous token to turn it into an ordinal (see `format` docs)
+   * - `i` is ISO day of week. For `i` and `ii` is returns numeric ISO week days,
+   *   i.e. 7 for Sunday, 1 for Monday, etc.
+   * - `I` is ISO week of year, as opposed to `w` which is local week of year.
+   * - `R` is ISO week-numbering year, as opposed to `Y` which is local week-numbering year.
+   *   `R` is supposed to be used in conjunction with `I` and `i`
+   *   for universal ISO week-numbering date, whereas
+   *   `Y` is supposed to be used in conjunction with `w` and `e`
+   *   for week-numbering date specific to the locale.
+   * - `P` is long localized date format
+   * - `p` is long localized time format
+   */
+
+  var formatters = {
+    // Era
+    G: function G(date, token, localize) {
+      var era = date.getUTCFullYear() > 0 ? 1 : 0;
+      switch (token) {
+        // AD, BC
+        case 'G':
+        case 'GG':
+        case 'GGG':
+          return localize.era(era, {
+            width: 'abbreviated'
+          });
+        // A, B
+        case 'GGGGG':
+          return localize.era(era, {
+            width: 'narrow'
+          });
+        // Anno Domini, Before Christ
+        case 'GGGG':
+        default:
+          return localize.era(era, {
+            width: 'wide'
+          });
+      }
+    },
+    // Year
+    y: function y(date, token, localize) {
+      // Ordinal number
+      if (token === 'yo') {
+        var signedYear = date.getUTCFullYear();
+        // Returns 1 for 1 BC (which is year 0 in JavaScript)
+        var year = signedYear > 0 ? signedYear : 1 - signedYear;
+        return localize.ordinalNumber(year, {
+          unit: 'year'
+        });
+      }
+      return formatters$3.y(date, token);
+    },
+    // Local week-numbering year
+    Y: function Y(date, token, localize, options) {
+      var signedWeekYear = getUTCWeekYear(date, options);
+      // Returns 1 for 1 BC (which is year 0 in JavaScript)
+      var weekYear = signedWeekYear > 0 ? signedWeekYear : 1 - signedWeekYear;
+
+      // Two digit year
+      if (token === 'YY') {
+        var twoDigitYear = weekYear % 100;
+        return addLeadingZeros(twoDigitYear, 2);
+      }
+
+      // Ordinal number
+      if (token === 'Yo') {
+        return localize.ordinalNumber(weekYear, {
+          unit: 'year'
+        });
+      }
+
+      // Padding
+      return addLeadingZeros(weekYear, token.length);
+    },
+    // ISO week-numbering year
+    R: function R(date, token) {
+      var isoWeekYear = getUTCISOWeekYear(date);
+
+      // Padding
+      return addLeadingZeros(isoWeekYear, token.length);
+    },
+    // Extended year. This is a single number designating the year of this calendar system.
+    // The main difference between `y` and `u` localizers are B.C. years:
+    // | Year | `y` | `u` |
+    // |------|-----|-----|
+    // | AC 1 |   1 |   1 |
+    // | BC 1 |   1 |   0 |
+    // | BC 2 |   2 |  -1 |
+    // Also `yy` always returns the last two digits of a year,
+    // while `uu` pads single digit years to 2 characters and returns other years unchanged.
+    u: function u(date, token) {
+      var year = date.getUTCFullYear();
+      return addLeadingZeros(year, token.length);
+    },
+    // Quarter
+    Q: function Q(date, token, localize) {
+      var quarter = Math.ceil((date.getUTCMonth() + 1) / 3);
+      switch (token) {
+        // 1, 2, 3, 4
+        case 'Q':
+          return String(quarter);
+        // 01, 02, 03, 04
+        case 'QQ':
+          return addLeadingZeros(quarter, 2);
+        // 1st, 2nd, 3rd, 4th
+        case 'Qo':
+          return localize.ordinalNumber(quarter, {
+            unit: 'quarter'
+          });
+        // Q1, Q2, Q3, Q4
+        case 'QQQ':
+          return localize.quarter(quarter, {
+            width: 'abbreviated',
+            context: 'formatting'
+          });
+        // 1, 2, 3, 4 (narrow quarter; could be not numerical)
+        case 'QQQQQ':
+          return localize.quarter(quarter, {
+            width: 'narrow',
+            context: 'formatting'
+          });
+        // 1st quarter, 2nd quarter, ...
+        case 'QQQQ':
+        default:
+          return localize.quarter(quarter, {
+            width: 'wide',
+            context: 'formatting'
+          });
+      }
+    },
+    // Stand-alone quarter
+    q: function q(date, token, localize) {
+      var quarter = Math.ceil((date.getUTCMonth() + 1) / 3);
+      switch (token) {
+        // 1, 2, 3, 4
+        case 'q':
+          return String(quarter);
+        // 01, 02, 03, 04
+        case 'qq':
+          return addLeadingZeros(quarter, 2);
+        // 1st, 2nd, 3rd, 4th
+        case 'qo':
+          return localize.ordinalNumber(quarter, {
+            unit: 'quarter'
+          });
+        // Q1, Q2, Q3, Q4
+        case 'qqq':
+          return localize.quarter(quarter, {
+            width: 'abbreviated',
+            context: 'standalone'
+          });
+        // 1, 2, 3, 4 (narrow quarter; could be not numerical)
+        case 'qqqqq':
+          return localize.quarter(quarter, {
+            width: 'narrow',
+            context: 'standalone'
+          });
+        // 1st quarter, 2nd quarter, ...
+        case 'qqqq':
+        default:
+          return localize.quarter(quarter, {
+            width: 'wide',
+            context: 'standalone'
+          });
+      }
+    },
+    // Month
+    M: function M(date, token, localize) {
+      var month = date.getUTCMonth();
+      switch (token) {
+        case 'M':
+        case 'MM':
+          return formatters$3.M(date, token);
+        // 1st, 2nd, ..., 12th
+        case 'Mo':
+          return localize.ordinalNumber(month + 1, {
+            unit: 'month'
+          });
+        // Jan, Feb, ..., Dec
+        case 'MMM':
+          return localize.month(month, {
+            width: 'abbreviated',
+            context: 'formatting'
+          });
+        // J, F, ..., D
+        case 'MMMMM':
+          return localize.month(month, {
+            width: 'narrow',
+            context: 'formatting'
+          });
+        // January, February, ..., December
+        case 'MMMM':
+        default:
+          return localize.month(month, {
+            width: 'wide',
+            context: 'formatting'
+          });
+      }
+    },
+    // Stand-alone month
+    L: function L(date, token, localize) {
+      var month = date.getUTCMonth();
+      switch (token) {
+        // 1, 2, ..., 12
+        case 'L':
+          return String(month + 1);
+        // 01, 02, ..., 12
+        case 'LL':
+          return addLeadingZeros(month + 1, 2);
+        // 1st, 2nd, ..., 12th
+        case 'Lo':
+          return localize.ordinalNumber(month + 1, {
+            unit: 'month'
+          });
+        // Jan, Feb, ..., Dec
+        case 'LLL':
+          return localize.month(month, {
+            width: 'abbreviated',
+            context: 'standalone'
+          });
+        // J, F, ..., D
+        case 'LLLLL':
+          return localize.month(month, {
+            width: 'narrow',
+            context: 'standalone'
+          });
+        // January, February, ..., December
+        case 'LLLL':
+        default:
+          return localize.month(month, {
+            width: 'wide',
+            context: 'standalone'
+          });
+      }
+    },
+    // Local week of year
+    w: function w(date, token, localize, options) {
+      var week = getUTCWeek(date, options);
+      if (token === 'wo') {
+        return localize.ordinalNumber(week, {
+          unit: 'week'
+        });
+      }
+      return addLeadingZeros(week, token.length);
+    },
+    // ISO week of year
+    I: function I(date, token, localize) {
+      var isoWeek = getUTCISOWeek(date);
+      if (token === 'Io') {
+        return localize.ordinalNumber(isoWeek, {
+          unit: 'week'
+        });
+      }
+      return addLeadingZeros(isoWeek, token.length);
+    },
+    // Day of the month
+    d: function d(date, token, localize) {
+      if (token === 'do') {
+        return localize.ordinalNumber(date.getUTCDate(), {
+          unit: 'date'
+        });
+      }
+      return formatters$3.d(date, token);
+    },
+    // Day of year
+    D: function D(date, token, localize) {
+      var dayOfYear = getUTCDayOfYear(date);
+      if (token === 'Do') {
+        return localize.ordinalNumber(dayOfYear, {
+          unit: 'dayOfYear'
+        });
+      }
+      return addLeadingZeros(dayOfYear, token.length);
+    },
+    // Day of week
+    E: function E(date, token, localize) {
+      var dayOfWeek = date.getUTCDay();
+      switch (token) {
+        // Tue
+        case 'E':
+        case 'EE':
+        case 'EEE':
+          return localize.day(dayOfWeek, {
+            width: 'abbreviated',
+            context: 'formatting'
+          });
+        // T
+        case 'EEEEE':
+          return localize.day(dayOfWeek, {
+            width: 'narrow',
+            context: 'formatting'
+          });
+        // Tu
+        case 'EEEEEE':
+          return localize.day(dayOfWeek, {
+            width: 'short',
+            context: 'formatting'
+          });
+        // Tuesday
+        case 'EEEE':
+        default:
+          return localize.day(dayOfWeek, {
+            width: 'wide',
+            context: 'formatting'
+          });
+      }
+    },
+    // Local day of week
+    e: function e(date, token, localize, options) {
+      var dayOfWeek = date.getUTCDay();
+      var localDayOfWeek = (dayOfWeek - options.weekStartsOn + 8) % 7 || 7;
+      switch (token) {
+        // Numerical value (Nth day of week with current locale or weekStartsOn)
+        case 'e':
+          return String(localDayOfWeek);
+        // Padded numerical value
+        case 'ee':
+          return addLeadingZeros(localDayOfWeek, 2);
+        // 1st, 2nd, ..., 7th
+        case 'eo':
+          return localize.ordinalNumber(localDayOfWeek, {
+            unit: 'day'
+          });
+        case 'eee':
+          return localize.day(dayOfWeek, {
+            width: 'abbreviated',
+            context: 'formatting'
+          });
+        // T
+        case 'eeeee':
+          return localize.day(dayOfWeek, {
+            width: 'narrow',
+            context: 'formatting'
+          });
+        // Tu
+        case 'eeeeee':
+          return localize.day(dayOfWeek, {
+            width: 'short',
+            context: 'formatting'
+          });
+        // Tuesday
+        case 'eeee':
+        default:
+          return localize.day(dayOfWeek, {
+            width: 'wide',
+            context: 'formatting'
+          });
+      }
+    },
+    // Stand-alone local day of week
+    c: function c(date, token, localize, options) {
+      var dayOfWeek = date.getUTCDay();
+      var localDayOfWeek = (dayOfWeek - options.weekStartsOn + 8) % 7 || 7;
+      switch (token) {
+        // Numerical value (same as in `e`)
+        case 'c':
+          return String(localDayOfWeek);
+        // Padded numerical value
+        case 'cc':
+          return addLeadingZeros(localDayOfWeek, token.length);
+        // 1st, 2nd, ..., 7th
+        case 'co':
+          return localize.ordinalNumber(localDayOfWeek, {
+            unit: 'day'
+          });
+        case 'ccc':
+          return localize.day(dayOfWeek, {
+            width: 'abbreviated',
+            context: 'standalone'
+          });
+        // T
+        case 'ccccc':
+          return localize.day(dayOfWeek, {
+            width: 'narrow',
+            context: 'standalone'
+          });
+        // Tu
+        case 'cccccc':
+          return localize.day(dayOfWeek, {
+            width: 'short',
+            context: 'standalone'
+          });
+        // Tuesday
+        case 'cccc':
+        default:
+          return localize.day(dayOfWeek, {
+            width: 'wide',
+            context: 'standalone'
+          });
+      }
+    },
+    // ISO day of week
+    i: function i(date, token, localize) {
+      var dayOfWeek = date.getUTCDay();
+      var isoDayOfWeek = dayOfWeek === 0 ? 7 : dayOfWeek;
+      switch (token) {
+        // 2
+        case 'i':
+          return String(isoDayOfWeek);
+        // 02
+        case 'ii':
+          return addLeadingZeros(isoDayOfWeek, token.length);
+        // 2nd
+        case 'io':
+          return localize.ordinalNumber(isoDayOfWeek, {
+            unit: 'day'
+          });
+        // Tue
+        case 'iii':
+          return localize.day(dayOfWeek, {
+            width: 'abbreviated',
+            context: 'formatting'
+          });
+        // T
+        case 'iiiii':
+          return localize.day(dayOfWeek, {
+            width: 'narrow',
+            context: 'formatting'
+          });
+        // Tu
+        case 'iiiiii':
+          return localize.day(dayOfWeek, {
+            width: 'short',
+            context: 'formatting'
+          });
+        // Tuesday
+        case 'iiii':
+        default:
+          return localize.day(dayOfWeek, {
+            width: 'wide',
+            context: 'formatting'
+          });
+      }
+    },
+    // AM or PM
+    a: function a(date, token, localize) {
+      var hours = date.getUTCHours();
+      var dayPeriodEnumValue = hours / 12 >= 1 ? 'pm' : 'am';
+      switch (token) {
+        case 'a':
+        case 'aa':
+          return localize.dayPeriod(dayPeriodEnumValue, {
+            width: 'abbreviated',
+            context: 'formatting'
+          });
+        case 'aaa':
+          return localize.dayPeriod(dayPeriodEnumValue, {
+            width: 'abbreviated',
+            context: 'formatting'
+          }).toLowerCase();
+        case 'aaaaa':
+          return localize.dayPeriod(dayPeriodEnumValue, {
+            width: 'narrow',
+            context: 'formatting'
+          });
+        case 'aaaa':
+        default:
+          return localize.dayPeriod(dayPeriodEnumValue, {
+            width: 'wide',
+            context: 'formatting'
+          });
+      }
+    },
+    // AM, PM, midnight, noon
+    b: function b(date, token, localize) {
+      var hours = date.getUTCHours();
+      var dayPeriodEnumValue;
+      if (hours === 12) {
+        dayPeriodEnumValue = dayPeriodEnum.noon;
+      } else if (hours === 0) {
+        dayPeriodEnumValue = dayPeriodEnum.midnight;
+      } else {
+        dayPeriodEnumValue = hours / 12 >= 1 ? 'pm' : 'am';
+      }
+      switch (token) {
+        case 'b':
+        case 'bb':
+          return localize.dayPeriod(dayPeriodEnumValue, {
+            width: 'abbreviated',
+            context: 'formatting'
+          });
+        case 'bbb':
+          return localize.dayPeriod(dayPeriodEnumValue, {
+            width: 'abbreviated',
+            context: 'formatting'
+          }).toLowerCase();
+        case 'bbbbb':
+          return localize.dayPeriod(dayPeriodEnumValue, {
+            width: 'narrow',
+            context: 'formatting'
+          });
+        case 'bbbb':
+        default:
+          return localize.dayPeriod(dayPeriodEnumValue, {
+            width: 'wide',
+            context: 'formatting'
+          });
+      }
+    },
+    // in the morning, in the afternoon, in the evening, at night
+    B: function B(date, token, localize) {
+      var hours = date.getUTCHours();
+      var dayPeriodEnumValue;
+      if (hours >= 17) {
+        dayPeriodEnumValue = dayPeriodEnum.evening;
+      } else if (hours >= 12) {
+        dayPeriodEnumValue = dayPeriodEnum.afternoon;
+      } else if (hours >= 4) {
+        dayPeriodEnumValue = dayPeriodEnum.morning;
+      } else {
+        dayPeriodEnumValue = dayPeriodEnum.night;
+      }
+      switch (token) {
+        case 'B':
+        case 'BB':
+        case 'BBB':
+          return localize.dayPeriod(dayPeriodEnumValue, {
+            width: 'abbreviated',
+            context: 'formatting'
+          });
+        case 'BBBBB':
+          return localize.dayPeriod(dayPeriodEnumValue, {
+            width: 'narrow',
+            context: 'formatting'
+          });
+        case 'BBBB':
+        default:
+          return localize.dayPeriod(dayPeriodEnumValue, {
+            width: 'wide',
+            context: 'formatting'
+          });
+      }
+    },
+    // Hour [1-12]
+    h: function h(date, token, localize) {
+      if (token === 'ho') {
+        var hours = date.getUTCHours() % 12;
+        if (hours === 0) hours = 12;
+        return localize.ordinalNumber(hours, {
+          unit: 'hour'
+        });
+      }
+      return formatters$3.h(date, token);
+    },
+    // Hour [0-23]
+    H: function H(date, token, localize) {
+      if (token === 'Ho') {
+        return localize.ordinalNumber(date.getUTCHours(), {
+          unit: 'hour'
+        });
+      }
+      return formatters$3.H(date, token);
+    },
+    // Hour [0-11]
+    K: function K(date, token, localize) {
+      var hours = date.getUTCHours() % 12;
+      if (token === 'Ko') {
+        return localize.ordinalNumber(hours, {
+          unit: 'hour'
+        });
+      }
+      return addLeadingZeros(hours, token.length);
+    },
+    // Hour [1-24]
+    k: function k(date, token, localize) {
+      var hours = date.getUTCHours();
+      if (hours === 0) hours = 24;
+      if (token === 'ko') {
+        return localize.ordinalNumber(hours, {
+          unit: 'hour'
+        });
+      }
+      return addLeadingZeros(hours, token.length);
+    },
+    // Minute
+    m: function m(date, token, localize) {
+      if (token === 'mo') {
+        return localize.ordinalNumber(date.getUTCMinutes(), {
+          unit: 'minute'
+        });
+      }
+      return formatters$3.m(date, token);
+    },
+    // Second
+    s: function s(date, token, localize) {
+      if (token === 'so') {
+        return localize.ordinalNumber(date.getUTCSeconds(), {
+          unit: 'second'
+        });
+      }
+      return formatters$3.s(date, token);
+    },
+    // Fraction of second
+    S: function S(date, token) {
+      return formatters$3.S(date, token);
+    },
+    // Timezone (ISO-8601. If offset is 0, output is always `'Z'`)
+    X: function X(date, token, _localize, options) {
+      var originalDate = options._originalDate || date;
+      var timezoneOffset = originalDate.getTimezoneOffset();
+      if (timezoneOffset === 0) {
+        return 'Z';
+      }
+      switch (token) {
+        // Hours and optional minutes
+        case 'X':
+          return formatTimezoneWithOptionalMinutes(timezoneOffset);
+
+        // Hours, minutes and optional seconds without `:` delimiter
+        // Note: neither ISO-8601 nor JavaScript supports seconds in timezone offsets
+        // so this token always has the same output as `XX`
+        case 'XXXX':
+        case 'XX':
+          // Hours and minutes without `:` delimiter
+          return formatTimezone(timezoneOffset);
+
+        // Hours, minutes and optional seconds with `:` delimiter
+        // Note: neither ISO-8601 nor JavaScript supports seconds in timezone offsets
+        // so this token always has the same output as `XXX`
+        case 'XXXXX':
+        case 'XXX': // Hours and minutes with `:` delimiter
+        default:
+          return formatTimezone(timezoneOffset, ':');
+      }
+    },
+    // Timezone (ISO-8601. If offset is 0, output is `'+00:00'` or equivalent)
+    x: function x(date, token, _localize, options) {
+      var originalDate = options._originalDate || date;
+      var timezoneOffset = originalDate.getTimezoneOffset();
+      switch (token) {
+        // Hours and optional minutes
+        case 'x':
+          return formatTimezoneWithOptionalMinutes(timezoneOffset);
+
+        // Hours, minutes and optional seconds without `:` delimiter
+        // Note: neither ISO-8601 nor JavaScript supports seconds in timezone offsets
+        // so this token always has the same output as `xx`
+        case 'xxxx':
+        case 'xx':
+          // Hours and minutes without `:` delimiter
+          return formatTimezone(timezoneOffset);
+
+        // Hours, minutes and optional seconds with `:` delimiter
+        // Note: neither ISO-8601 nor JavaScript supports seconds in timezone offsets
+        // so this token always has the same output as `xxx`
+        case 'xxxxx':
+        case 'xxx': // Hours and minutes with `:` delimiter
+        default:
+          return formatTimezone(timezoneOffset, ':');
+      }
+    },
+    // Timezone (GMT)
+    O: function O(date, token, _localize, options) {
+      var originalDate = options._originalDate || date;
+      var timezoneOffset = originalDate.getTimezoneOffset();
+      switch (token) {
+        // Short
+        case 'O':
+        case 'OO':
+        case 'OOO':
+          return 'GMT' + formatTimezoneShort(timezoneOffset, ':');
+        // Long
+        case 'OOOO':
+        default:
+          return 'GMT' + formatTimezone(timezoneOffset, ':');
+      }
+    },
+    // Timezone (specific non-location)
+    z: function z(date, token, _localize, options) {
+      var originalDate = options._originalDate || date;
+      var timezoneOffset = originalDate.getTimezoneOffset();
+      switch (token) {
+        // Short
+        case 'z':
+        case 'zz':
+        case 'zzz':
+          return 'GMT' + formatTimezoneShort(timezoneOffset, ':');
+        // Long
+        case 'zzzz':
+        default:
+          return 'GMT' + formatTimezone(timezoneOffset, ':');
+      }
+    },
+    // Seconds timestamp
+    t: function t(date, token, _localize, options) {
+      var originalDate = options._originalDate || date;
+      var timestamp = Math.floor(originalDate.getTime() / 1000);
+      return addLeadingZeros(timestamp, token.length);
+    },
+    // Milliseconds timestamp
+    T: function T(date, token, _localize, options) {
+      var originalDate = options._originalDate || date;
+      var timestamp = originalDate.getTime();
+      return addLeadingZeros(timestamp, token.length);
+    }
+  };
+  function formatTimezoneShort(offset, dirtyDelimiter) {
+    var sign = offset > 0 ? '-' : '+';
+    var absOffset = Math.abs(offset);
+    var hours = Math.floor(absOffset / 60);
+    var minutes = absOffset % 60;
+    if (minutes === 0) {
+      return sign + String(hours);
+    }
+    var delimiter = dirtyDelimiter || '';
+    return sign + String(hours) + delimiter + addLeadingZeros(minutes, 2);
+  }
+  function formatTimezoneWithOptionalMinutes(offset, dirtyDelimiter) {
+    if (offset % 60 === 0) {
+      var sign = offset > 0 ? '-' : '+';
+      return sign + addLeadingZeros(Math.abs(offset) / 60, 2);
+    }
+    return formatTimezone(offset, dirtyDelimiter);
+  }
+  function formatTimezone(offset, dirtyDelimiter) {
+    var delimiter = dirtyDelimiter || '';
+    var sign = offset > 0 ? '-' : '+';
+    var absOffset = Math.abs(offset);
+    var hours = addLeadingZeros(Math.floor(absOffset / 60), 2);
+    var minutes = addLeadingZeros(absOffset % 60, 2);
+    return sign + hours + delimiter + minutes;
+  }
+  var formatters$1 = formatters;
+
+  var dateLongFormatter = function dateLongFormatter(pattern, formatLong) {
+    switch (pattern) {
+      case 'P':
+        return formatLong.date({
+          width: 'short'
+        });
+      case 'PP':
+        return formatLong.date({
+          width: 'medium'
+        });
+      case 'PPP':
+        return formatLong.date({
+          width: 'long'
+        });
+      case 'PPPP':
+      default:
+        return formatLong.date({
+          width: 'full'
+        });
+    }
+  };
+  var timeLongFormatter = function timeLongFormatter(pattern, formatLong) {
+    switch (pattern) {
+      case 'p':
+        return formatLong.time({
+          width: 'short'
+        });
+      case 'pp':
+        return formatLong.time({
+          width: 'medium'
+        });
+      case 'ppp':
+        return formatLong.time({
+          width: 'long'
+        });
+      case 'pppp':
+      default:
+        return formatLong.time({
+          width: 'full'
+        });
+    }
+  };
+  var dateTimeLongFormatter = function dateTimeLongFormatter(pattern, formatLong) {
+    var matchResult = pattern.match(/(P+)(p+)?/) || [];
+    var datePattern = matchResult[1];
+    var timePattern = matchResult[2];
+    if (!timePattern) {
+      return dateLongFormatter(pattern, formatLong);
+    }
+    var dateTimeFormat;
+    switch (datePattern) {
+      case 'P':
+        dateTimeFormat = formatLong.dateTime({
+          width: 'short'
+        });
+        break;
+      case 'PP':
+        dateTimeFormat = formatLong.dateTime({
+          width: 'medium'
+        });
+        break;
+      case 'PPP':
+        dateTimeFormat = formatLong.dateTime({
+          width: 'long'
+        });
+        break;
+      case 'PPPP':
+      default:
+        dateTimeFormat = formatLong.dateTime({
+          width: 'full'
+        });
+        break;
+    }
+    return dateTimeFormat.replace('{{date}}', dateLongFormatter(datePattern, formatLong)).replace('{{time}}', timeLongFormatter(timePattern, formatLong));
+  };
+  var longFormatters = {
+    p: timeLongFormatter,
+    P: dateTimeLongFormatter
+  };
+  var longFormatters$1 = longFormatters;
+
+  var protectedDayOfYearTokens = ['D', 'DD'];
+  var protectedWeekYearTokens = ['YY', 'YYYY'];
+  function isProtectedDayOfYearToken(token) {
+    return protectedDayOfYearTokens.indexOf(token) !== -1;
+  }
+  function isProtectedWeekYearToken(token) {
+    return protectedWeekYearTokens.indexOf(token) !== -1;
+  }
+  function throwProtectedError(token, format, input) {
+    if (token === 'YYYY') {
+      throw new RangeError("Use `yyyy` instead of `YYYY` (in `".concat(format, "`) for formatting years to the input `").concat(input, "`; see: https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md"));
+    } else if (token === 'YY') {
+      throw new RangeError("Use `yy` instead of `YY` (in `".concat(format, "`) for formatting years to the input `").concat(input, "`; see: https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md"));
+    } else if (token === 'D') {
+      throw new RangeError("Use `d` instead of `D` (in `".concat(format, "`) for formatting days of the month to the input `").concat(input, "`; see: https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md"));
+    } else if (token === 'DD') {
+      throw new RangeError("Use `dd` instead of `DD` (in `".concat(format, "`) for formatting days of the month to the input `").concat(input, "`; see: https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md"));
+    }
+  }
+
+  var formatDistanceLocale$1 = {
     lessThanXSeconds: {
       one: 'less than a second',
       other: 'less than {{count}} seconds'
@@ -1354,11 +2378,9 @@ var dateFns = (function (exports) {
       other: 'almost {{count}} years'
     }
   };
-
-  var formatDistance = function (token, count, options) {
+  var formatDistance$3 = function formatDistance(token, count, options) {
     var result;
-    var tokenValue = formatDistanceLocale[token];
-
+    var tokenValue = formatDistanceLocale$1[token];
     if (typeof tokenValue === 'string') {
       result = tokenValue;
     } else if (count === 1) {
@@ -1366,7 +2388,6 @@ var dateFns = (function (exports) {
     } else {
       result = tokenValue.other.replace('{{count}}', count.toString());
     }
-
     if (options !== null && options !== void 0 && options.addSuffix) {
       if (options.comparison && options.comparison > 0) {
         return 'in ' + result;
@@ -1374,11 +2395,9 @@ var dateFns = (function (exports) {
         return result + ' ago';
       }
     }
-
     return result;
   };
-
-  var formatDistance$1 = formatDistance;
+  var formatDistance$4 = formatDistance$3;
 
   function buildFormatLongFn(args) {
     return function () {
@@ -1390,41 +2409,41 @@ var dateFns = (function (exports) {
     };
   }
 
-  var dateFormats = {
+  var dateFormats$1 = {
     full: 'EEEE, MMMM do, y',
     long: 'MMMM do, y',
     medium: 'MMM d, y',
     short: 'MM/dd/yyyy'
   };
-  var timeFormats = {
+  var timeFormats$1 = {
     full: 'h:mm:ss a zzzz',
     long: 'h:mm:ss a z',
     medium: 'h:mm:ss a',
     short: 'h:mm a'
   };
-  var dateTimeFormats = {
+  var dateTimeFormats$1 = {
     full: "{{date}} 'at' {{time}}",
     long: "{{date}} 'at' {{time}}",
     medium: '{{date}}, {{time}}',
     short: '{{date}}, {{time}}'
   };
-  var formatLong = {
+  var formatLong$2 = {
     date: buildFormatLongFn({
-      formats: dateFormats,
+      formats: dateFormats$1,
       defaultWidth: 'full'
     }),
     time: buildFormatLongFn({
-      formats: timeFormats,
+      formats: timeFormats$1,
       defaultWidth: 'full'
     }),
     dateTime: buildFormatLongFn({
-      formats: dateTimeFormats,
+      formats: dateTimeFormats$1,
       defaultWidth: 'full'
     })
   };
-  var formatLong$1 = formatLong;
+  var formatLong$3 = formatLong$2;
 
-  var formatRelativeLocale = {
+  var formatRelativeLocale$1 = {
     lastWeek: "'last' eeee 'at' p",
     yesterday: "'yesterday at' p",
     today: "'today at' p",
@@ -1432,63 +2451,57 @@ var dateFns = (function (exports) {
     nextWeek: "eeee 'at' p",
     other: 'P'
   };
-
-  var formatRelative$1 = function (token, _date, _baseDate, _options) {
-    return formatRelativeLocale[token];
+  var formatRelative$3 = function formatRelative(token, _date, _baseDate, _options) {
+    return formatRelativeLocale$1[token];
   };
-
-  var formatRelative$2 = formatRelative$1;
+  var formatRelative$4 = formatRelative$3;
 
   function buildLocalizeFn(args) {
-    return function (dirtyIndex, dirtyOptions) {
-      var options = dirtyOptions || {};
-      var context = options.context ? String(options.context) : 'standalone';
+    return function (dirtyIndex, options) {
+      var context = options !== null && options !== void 0 && options.context ? String(options.context) : 'standalone';
       var valuesArray;
-
       if (context === 'formatting' && args.formattingValues) {
         var defaultWidth = args.defaultFormattingWidth || args.defaultWidth;
-        var width = options.width ? String(options.width) : defaultWidth;
+        var width = options !== null && options !== void 0 && options.width ? String(options.width) : defaultWidth;
         valuesArray = args.formattingValues[width] || args.formattingValues[defaultWidth];
       } else {
         var _defaultWidth = args.defaultWidth;
-
-        var _width = options.width ? String(options.width) : args.defaultWidth;
-
+        var _width = options !== null && options !== void 0 && options.width ? String(options.width) : args.defaultWidth;
         valuesArray = args.values[_width] || args.values[_defaultWidth];
       }
-
-      var index = args.argumentCallback ? args.argumentCallback(dirtyIndex) : dirtyIndex; // @ts-ignore: For some reason TypeScript just don't want to match it, no matter how hard we try. I challange you to try to remove it!
-
+      var index = args.argumentCallback ? args.argumentCallback(dirtyIndex) : dirtyIndex;
+      // @ts-ignore: For some reason TypeScript just don't want to match it, no matter how hard we try. I challenge you to try to remove it!
       return valuesArray[index];
     };
   }
 
-  var eraValues = {
+  var eraValues$1 = {
     narrow: ['B', 'A'],
     abbreviated: ['BC', 'AD'],
     wide: ['Before Christ', 'Anno Domini']
   };
-  var quarterValues = {
+  var quarterValues$1 = {
     narrow: ['1', '2', '3', '4'],
     abbreviated: ['Q1', 'Q2', 'Q3', 'Q4'],
     wide: ['1st quarter', '2nd quarter', '3rd quarter', '4th quarter']
-  }; // Note: in English, the names of days of the week and months are capitalized.
+  };
+
+  // Note: in English, the names of days of the week and months are capitalized.
   // If you are making a new locale based on this one, check if the same is true for the language you're working on.
   // Generally, formatted dates should look like they are in the middle of a sentence,
   // e.g. in Spanish language the weekdays and months should be in the lowercase.
-
-  var monthValues = {
+  var monthValues$1 = {
     narrow: ['J', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D'],
     abbreviated: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
     wide: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
   };
-  var dayValues = {
+  var dayValues$1 = {
     narrow: ['S', 'M', 'T', 'W', 'T', 'F', 'S'],
     short: ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'],
     abbreviated: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
     wide: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
   };
-  var dayPeriodValues = {
+  var dayPeriodValues$1 = {
     narrow: {
       am: 'a',
       pm: 'p',
@@ -1520,7 +2533,7 @@ var dateFns = (function (exports) {
       night: 'night'
     }
   };
-  var formattingDayPeriodValues = {
+  var formattingDayPeriodValues$1 = {
     narrow: {
       am: 'a',
       pm: 'p',
@@ -1552,9 +2565,10 @@ var dateFns = (function (exports) {
       night: 'at night'
     }
   };
+  var ordinalNumber$1 = function ordinalNumber(dirtyNumber, _options) {
+    var number = Number(dirtyNumber);
 
-  var ordinalNumber = function (dirtyNumber, _options) {
-    var number = Number(dirtyNumber); // If ordinal numbers depend on context, for example,
+    // If ordinal numbers depend on context, for example,
     // if they are different for different grammatical genders,
     // use `options.unit`.
     //
@@ -1562,52 +2576,47 @@ var dateFns = (function (exports) {
     // 'day', 'hour', 'minute', 'second'.
 
     var rem100 = number % 100;
-
     if (rem100 > 20 || rem100 < 10) {
       switch (rem100 % 10) {
         case 1:
           return number + 'st';
-
         case 2:
           return number + 'nd';
-
         case 3:
           return number + 'rd';
       }
     }
-
     return number + 'th';
   };
-
-  var localize = {
-    ordinalNumber: ordinalNumber,
+  var localize$2 = {
+    ordinalNumber: ordinalNumber$1,
     era: buildLocalizeFn({
-      values: eraValues,
+      values: eraValues$1,
       defaultWidth: 'wide'
     }),
     quarter: buildLocalizeFn({
-      values: quarterValues,
+      values: quarterValues$1,
       defaultWidth: 'wide',
-      argumentCallback: function (quarter) {
+      argumentCallback: function argumentCallback(quarter) {
         return quarter - 1;
       }
     }),
     month: buildLocalizeFn({
-      values: monthValues,
+      values: monthValues$1,
       defaultWidth: 'wide'
     }),
     day: buildLocalizeFn({
-      values: dayValues,
+      values: dayValues$1,
       defaultWidth: 'wide'
     }),
     dayPeriod: buildLocalizeFn({
-      values: dayPeriodValues,
+      values: dayPeriodValues$1,
       defaultWidth: 'wide',
-      formattingValues: formattingDayPeriodValues,
+      formattingValues: formattingDayPeriodValues$1,
       defaultFormattingWidth: 'wide'
     })
   };
-  var localize$1 = localize;
+  var localize$3 = localize$2;
 
   function buildMatchFn(args) {
     return function (string) {
@@ -1615,11 +2624,9 @@ var dateFns = (function (exports) {
       var width = options.width;
       var matchPattern = width && args.matchPatterns[width] || args.matchPatterns[args.defaultMatchWidth];
       var matchResult = string.match(matchPattern);
-
       if (!matchResult) {
         return null;
       }
-
       var matchedString = matchResult[0];
       var parsePatterns = width && args.parsePatterns[width] || args.parsePatterns[args.defaultParseWidth];
       var key = Array.isArray(parsePatterns) ? findIndex(parsePatterns, function (pattern) {
@@ -1637,24 +2644,20 @@ var dateFns = (function (exports) {
       };
     };
   }
-
   function findKey(object, predicate) {
     for (var key in object) {
       if (object.hasOwnProperty(key) && predicate(object[key])) {
         return key;
       }
     }
-
     return undefined;
   }
-
   function findIndex(array, predicate) {
     for (var key = 0; key < array.length; key++) {
       if (predicate(array[key])) {
         return key;
       }
     }
-
     return undefined;
   }
 
@@ -1676,48 +2679,48 @@ var dateFns = (function (exports) {
     };
   }
 
-  var matchOrdinalNumberPattern = /^(\d+)(th|st|nd|rd)?/i;
-  var parseOrdinalNumberPattern = /\d+/i;
-  var matchEraPatterns = {
+  var matchOrdinalNumberPattern$1 = /^(\d+)(th|st|nd|rd)?/i;
+  var parseOrdinalNumberPattern$1 = /\d+/i;
+  var matchEraPatterns$1 = {
     narrow: /^(b|a)/i,
     abbreviated: /^(b\.?\s?c\.?|b\.?\s?c\.?\s?e\.?|a\.?\s?d\.?|c\.?\s?e\.?)/i,
     wide: /^(before christ|before common era|anno domini|common era)/i
   };
-  var parseEraPatterns = {
+  var parseEraPatterns$1 = {
     any: [/^b/i, /^(a|c)/i]
   };
-  var matchQuarterPatterns = {
+  var matchQuarterPatterns$1 = {
     narrow: /^[1234]/i,
     abbreviated: /^q[1234]/i,
     wide: /^[1234](th|st|nd|rd)? quarter/i
   };
-  var parseQuarterPatterns = {
+  var parseQuarterPatterns$1 = {
     any: [/1/i, /2/i, /3/i, /4/i]
   };
-  var matchMonthPatterns = {
+  var matchMonthPatterns$1 = {
     narrow: /^[jfmasond]/i,
     abbreviated: /^(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i,
     wide: /^(january|february|march|april|may|june|july|august|september|october|november|december)/i
   };
-  var parseMonthPatterns = {
+  var parseMonthPatterns$1 = {
     narrow: [/^j/i, /^f/i, /^m/i, /^a/i, /^m/i, /^j/i, /^j/i, /^a/i, /^s/i, /^o/i, /^n/i, /^d/i],
     any: [/^ja/i, /^f/i, /^mar/i, /^ap/i, /^may/i, /^jun/i, /^jul/i, /^au/i, /^s/i, /^o/i, /^n/i, /^d/i]
   };
-  var matchDayPatterns = {
+  var matchDayPatterns$1 = {
     narrow: /^[smtwf]/i,
     short: /^(su|mo|tu|we|th|fr|sa)/i,
     abbreviated: /^(sun|mon|tue|wed|thu|fri|sat)/i,
     wide: /^(sunday|monday|tuesday|wednesday|thursday|friday|saturday)/i
   };
-  var parseDayPatterns = {
+  var parseDayPatterns$1 = {
     narrow: [/^s/i, /^m/i, /^t/i, /^w/i, /^t/i, /^f/i, /^s/i],
     any: [/^su/i, /^m/i, /^tu/i, /^w/i, /^th/i, /^f/i, /^sa/i]
   };
-  var matchDayPeriodPatterns = {
+  var matchDayPeriodPatterns$1 = {
     narrow: /^(a|p|mi|n|(in the|at) (morning|afternoon|evening|night))/i,
     any: /^([ap]\.?\s?m\.?|midnight|noon|(in the|at) (morning|afternoon|evening|night))/i
   };
-  var parseDayPeriodPatterns = {
+  var parseDayPeriodPatterns$1 = {
     any: {
       am: /^a/i,
       pm: /^p/i,
@@ -1729,49 +2732,49 @@ var dateFns = (function (exports) {
       night: /night/i
     }
   };
-  var match = {
+  var match$2 = {
     ordinalNumber: buildMatchPatternFn({
-      matchPattern: matchOrdinalNumberPattern,
-      parsePattern: parseOrdinalNumberPattern,
-      valueCallback: function (value) {
+      matchPattern: matchOrdinalNumberPattern$1,
+      parsePattern: parseOrdinalNumberPattern$1,
+      valueCallback: function valueCallback(value) {
         return parseInt(value, 10);
       }
     }),
     era: buildMatchFn({
-      matchPatterns: matchEraPatterns,
+      matchPatterns: matchEraPatterns$1,
       defaultMatchWidth: 'wide',
-      parsePatterns: parseEraPatterns,
+      parsePatterns: parseEraPatterns$1,
       defaultParseWidth: 'any'
     }),
     quarter: buildMatchFn({
-      matchPatterns: matchQuarterPatterns,
+      matchPatterns: matchQuarterPatterns$1,
       defaultMatchWidth: 'wide',
-      parsePatterns: parseQuarterPatterns,
+      parsePatterns: parseQuarterPatterns$1,
       defaultParseWidth: 'any',
-      valueCallback: function (index) {
+      valueCallback: function valueCallback(index) {
         return index + 1;
       }
     }),
     month: buildMatchFn({
-      matchPatterns: matchMonthPatterns,
+      matchPatterns: matchMonthPatterns$1,
       defaultMatchWidth: 'wide',
-      parsePatterns: parseMonthPatterns,
+      parsePatterns: parseMonthPatterns$1,
       defaultParseWidth: 'any'
     }),
     day: buildMatchFn({
-      matchPatterns: matchDayPatterns,
+      matchPatterns: matchDayPatterns$1,
       defaultMatchWidth: 'wide',
-      parsePatterns: parseDayPatterns,
+      parsePatterns: parseDayPatterns$1,
       defaultParseWidth: 'any'
     }),
     dayPeriod: buildMatchFn({
-      matchPatterns: matchDayPeriodPatterns,
+      matchPatterns: matchDayPeriodPatterns$1,
       defaultMatchWidth: 'any',
-      parsePatterns: parseDayPeriodPatterns,
+      parsePatterns: parseDayPeriodPatterns$1,
       defaultParseWidth: 'any'
     })
   };
-  var match$1 = match;
+  var match$3 = match$2;
 
   /**
    * @type {Locale}
@@ -1782,1284 +2785,19 @@ var dateFns = (function (exports) {
    * @author Sasha Koss [@kossnocorp]{@link https://github.com/kossnocorp}
    * @author Lesha Koss [@leshakoss]{@link https://github.com/leshakoss}
    */
-  var locale = {
+  var locale$2 = {
     code: 'en-US',
-    formatDistance: formatDistance$1,
-    formatLong: formatLong$1,
-    formatRelative: formatRelative$2,
-    localize: localize$1,
-    match: match$1,
+    formatDistance: formatDistance$4,
+    formatLong: formatLong$3,
+    formatRelative: formatRelative$4,
+    localize: localize$3,
+    match: match$3,
     options: {
-      weekStartsOn: 0
-      /* Sunday */
-      ,
+      weekStartsOn: 0 /* Sunday */,
       firstWeekContainsDate: 1
     }
   };
-  var defaultLocale = locale;
-
-  /**
-   * @name subMilliseconds
-   * @category Millisecond Helpers
-   * @summary Subtract the specified number of milliseconds from the given date.
-   *
-   * @description
-   * Subtract the specified number of milliseconds from the given date.
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
-   * @param {Date|Number} date - the date to be changed
-   * @param {Number} amount - the amount of milliseconds to be subtracted. Positive decimals will be rounded using `Math.floor`, decimals less than zero will be rounded using `Math.ceil`.
-   * @returns {Date} the new date with the milliseconds subtracted
-   * @throws {TypeError} 2 arguments required
-   *
-   * @example
-   * // Subtract 750 milliseconds from 10 July 2014 12:45:30.000:
-   * const result = subMilliseconds(new Date(2014, 6, 10, 12, 45, 30, 0), 750)
-   * //=> Thu Jul 10 2014 12:45:29.250
-   */
-
-  function subMilliseconds$1(dirtyDate, dirtyAmount) {
-    requiredArgs$2(2, arguments);
-    var amount = toInteger$2(dirtyAmount);
-    return addMilliseconds$1(dirtyDate, -amount);
-  }
-
-  function addLeadingZeros(number, targetLength) {
-    var sign = number < 0 ? '-' : '';
-    var output = Math.abs(number).toString();
-
-    while (output.length < targetLength) {
-      output = '0' + output;
-    }
-
-    return sign + output;
-  }
-
-  /*
-   * |     | Unit                           |     | Unit                           |
-   * |-----|--------------------------------|-----|--------------------------------|
-   * |  a  | AM, PM                         |  A* |                                |
-   * |  d  | Day of month                   |  D  |                                |
-   * |  h  | Hour [1-12]                    |  H  | Hour [0-23]                    |
-   * |  m  | Minute                         |  M  | Month                          |
-   * |  s  | Second                         |  S  | Fraction of second             |
-   * |  y  | Year (abs)                     |  Y  |                                |
-   *
-   * Letters marked by * are not implemented but reserved by Unicode standard.
-   */
-
-  var formatters$2 = {
-    // Year
-    y: function (date, token) {
-      // From http://www.unicode.org/reports/tr35/tr35-31/tr35-dates.html#Date_Format_tokens
-      // | Year     |     y | yy |   yyy |  yyyy | yyyyy |
-      // |----------|-------|----|-------|-------|-------|
-      // | AD 1     |     1 | 01 |   001 |  0001 | 00001 |
-      // | AD 12    |    12 | 12 |   012 |  0012 | 00012 |
-      // | AD 123   |   123 | 23 |   123 |  0123 | 00123 |
-      // | AD 1234  |  1234 | 34 |  1234 |  1234 | 01234 |
-      // | AD 12345 | 12345 | 45 | 12345 | 12345 | 12345 |
-      var signedYear = date.getUTCFullYear(); // Returns 1 for 1 BC (which is year 0 in JavaScript)
-
-      var year = signedYear > 0 ? signedYear : 1 - signedYear;
-      return addLeadingZeros(token === 'yy' ? year % 100 : year, token.length);
-    },
-    // Month
-    M: function (date, token) {
-      var month = date.getUTCMonth();
-      return token === 'M' ? String(month + 1) : addLeadingZeros(month + 1, 2);
-    },
-    // Day of the month
-    d: function (date, token) {
-      return addLeadingZeros(date.getUTCDate(), token.length);
-    },
-    // AM or PM
-    a: function (date, token) {
-      var dayPeriodEnumValue = date.getUTCHours() / 12 >= 1 ? 'pm' : 'am';
-
-      switch (token) {
-        case 'a':
-        case 'aa':
-          return dayPeriodEnumValue.toUpperCase();
-
-        case 'aaa':
-          return dayPeriodEnumValue;
-
-        case 'aaaaa':
-          return dayPeriodEnumValue[0];
-
-        case 'aaaa':
-        default:
-          return dayPeriodEnumValue === 'am' ? 'a.m.' : 'p.m.';
-      }
-    },
-    // Hour [1-12]
-    h: function (date, token) {
-      return addLeadingZeros(date.getUTCHours() % 12 || 12, token.length);
-    },
-    // Hour [0-23]
-    H: function (date, token) {
-      return addLeadingZeros(date.getUTCHours(), token.length);
-    },
-    // Minute
-    m: function (date, token) {
-      return addLeadingZeros(date.getUTCMinutes(), token.length);
-    },
-    // Second
-    s: function (date, token) {
-      return addLeadingZeros(date.getUTCSeconds(), token.length);
-    },
-    // Fraction of second
-    S: function (date, token) {
-      var numberOfDigits = token.length;
-      var milliseconds = date.getUTCMilliseconds();
-      var fractionalSeconds = Math.floor(milliseconds * Math.pow(10, numberOfDigits - 3));
-      return addLeadingZeros(fractionalSeconds, token.length);
-    }
-  };
-  var formatters$3 = formatters$2;
-
-  var MILLISECONDS_IN_DAY = 86400000; // This function will be a part of public API when UTC function will be implemented.
-  // See issue: https://github.com/date-fns/date-fns/issues/376
-
-  function getUTCDayOfYear(dirtyDate) {
-    requiredArgs$2(1, arguments);
-    var date = toDate(dirtyDate);
-    var timestamp = date.getTime();
-    date.setUTCMonth(0, 1);
-    date.setUTCHours(0, 0, 0, 0);
-    var startOfYearTimestamp = date.getTime();
-    var difference = timestamp - startOfYearTimestamp;
-    return Math.floor(difference / MILLISECONDS_IN_DAY) + 1;
-  }
-
-  // See issue: https://github.com/date-fns/date-fns/issues/376
-
-  function startOfUTCISOWeek(dirtyDate) {
-    requiredArgs$2(1, arguments);
-    var weekStartsOn = 1;
-    var date = toDate(dirtyDate);
-    var day = date.getUTCDay();
-    var diff = (day < weekStartsOn ? 7 : 0) + day - weekStartsOn;
-    date.setUTCDate(date.getUTCDate() - diff);
-    date.setUTCHours(0, 0, 0, 0);
-    return date;
-  }
-
-  // See issue: https://github.com/date-fns/date-fns/issues/376
-
-  function getUTCISOWeekYear(dirtyDate) {
-    requiredArgs$2(1, arguments);
-    var date = toDate(dirtyDate);
-    var year = date.getUTCFullYear();
-    var fourthOfJanuaryOfNextYear = new Date(0);
-    fourthOfJanuaryOfNextYear.setUTCFullYear(year + 1, 0, 4);
-    fourthOfJanuaryOfNextYear.setUTCHours(0, 0, 0, 0);
-    var startOfNextYear = startOfUTCISOWeek(fourthOfJanuaryOfNextYear);
-    var fourthOfJanuaryOfThisYear = new Date(0);
-    fourthOfJanuaryOfThisYear.setUTCFullYear(year, 0, 4);
-    fourthOfJanuaryOfThisYear.setUTCHours(0, 0, 0, 0);
-    var startOfThisYear = startOfUTCISOWeek(fourthOfJanuaryOfThisYear);
-
-    if (date.getTime() >= startOfNextYear.getTime()) {
-      return year + 1;
-    } else if (date.getTime() >= startOfThisYear.getTime()) {
-      return year;
-    } else {
-      return year - 1;
-    }
-  }
-
-  // See issue: https://github.com/date-fns/date-fns/issues/376
-
-  function startOfUTCISOWeekYear(dirtyDate) {
-    requiredArgs$2(1, arguments);
-    var year = getUTCISOWeekYear(dirtyDate);
-    var fourthOfJanuary = new Date(0);
-    fourthOfJanuary.setUTCFullYear(year, 0, 4);
-    fourthOfJanuary.setUTCHours(0, 0, 0, 0);
-    var date = startOfUTCISOWeek(fourthOfJanuary);
-    return date;
-  }
-
-  var MILLISECONDS_IN_WEEK$1 = 604800000; // This function will be a part of public API when UTC function will be implemented.
-  // See issue: https://github.com/date-fns/date-fns/issues/376
-
-  function getUTCISOWeek(dirtyDate) {
-    requiredArgs$2(1, arguments);
-    var date = toDate(dirtyDate);
-    var diff = startOfUTCISOWeek(date).getTime() - startOfUTCISOWeekYear(date).getTime(); // Round the number of days to the nearest integer
-    // because the number of milliseconds in a week is not constant
-    // (e.g. it's different in the week of the daylight saving time clock shift)
-
-    return Math.round(diff / MILLISECONDS_IN_WEEK$1) + 1;
-  }
-
-  // See issue: https://github.com/date-fns/date-fns/issues/376
-
-  function startOfUTCWeek(dirtyDate, dirtyOptions) {
-    requiredArgs$2(1, arguments);
-    var options = dirtyOptions || {};
-    var locale = options.locale;
-    var localeWeekStartsOn = locale && locale.options && locale.options.weekStartsOn;
-    var defaultWeekStartsOn = localeWeekStartsOn == null ? 0 : toInteger$2(localeWeekStartsOn);
-    var weekStartsOn = options.weekStartsOn == null ? defaultWeekStartsOn : toInteger$2(options.weekStartsOn); // Test if weekStartsOn is between 0 and 6 _and_ is not NaN
-
-    if (!(weekStartsOn >= 0 && weekStartsOn <= 6)) {
-      throw new RangeError('weekStartsOn must be between 0 and 6 inclusively');
-    }
-
-    var date = toDate(dirtyDate);
-    var day = date.getUTCDay();
-    var diff = (day < weekStartsOn ? 7 : 0) + day - weekStartsOn;
-    date.setUTCDate(date.getUTCDate() - diff);
-    date.setUTCHours(0, 0, 0, 0);
-    return date;
-  }
-
-  // See issue: https://github.com/date-fns/date-fns/issues/376
-
-  function getUTCWeekYear(dirtyDate, dirtyOptions) {
-    requiredArgs$2(1, arguments);
-    var date = toDate(dirtyDate, dirtyOptions);
-    var year = date.getUTCFullYear();
-    var options = dirtyOptions || {};
-    var locale = options.locale;
-    var localeFirstWeekContainsDate = locale && locale.options && locale.options.firstWeekContainsDate;
-    var defaultFirstWeekContainsDate = localeFirstWeekContainsDate == null ? 1 : toInteger$2(localeFirstWeekContainsDate);
-    var firstWeekContainsDate = options.firstWeekContainsDate == null ? defaultFirstWeekContainsDate : toInteger$2(options.firstWeekContainsDate); // Test if weekStartsOn is between 1 and 7 _and_ is not NaN
-
-    if (!(firstWeekContainsDate >= 1 && firstWeekContainsDate <= 7)) {
-      throw new RangeError('firstWeekContainsDate must be between 1 and 7 inclusively');
-    }
-
-    var firstWeekOfNextYear = new Date(0);
-    firstWeekOfNextYear.setUTCFullYear(year + 1, 0, firstWeekContainsDate);
-    firstWeekOfNextYear.setUTCHours(0, 0, 0, 0);
-    var startOfNextYear = startOfUTCWeek(firstWeekOfNextYear, dirtyOptions);
-    var firstWeekOfThisYear = new Date(0);
-    firstWeekOfThisYear.setUTCFullYear(year, 0, firstWeekContainsDate);
-    firstWeekOfThisYear.setUTCHours(0, 0, 0, 0);
-    var startOfThisYear = startOfUTCWeek(firstWeekOfThisYear, dirtyOptions);
-
-    if (date.getTime() >= startOfNextYear.getTime()) {
-      return year + 1;
-    } else if (date.getTime() >= startOfThisYear.getTime()) {
-      return year;
-    } else {
-      return year - 1;
-    }
-  }
-
-  // See issue: https://github.com/date-fns/date-fns/issues/376
-
-  function startOfUTCWeekYear(dirtyDate, dirtyOptions) {
-    requiredArgs$2(1, arguments);
-    var options = dirtyOptions || {};
-    var locale = options.locale;
-    var localeFirstWeekContainsDate = locale && locale.options && locale.options.firstWeekContainsDate;
-    var defaultFirstWeekContainsDate = localeFirstWeekContainsDate == null ? 1 : toInteger$2(localeFirstWeekContainsDate);
-    var firstWeekContainsDate = options.firstWeekContainsDate == null ? defaultFirstWeekContainsDate : toInteger$2(options.firstWeekContainsDate);
-    var year = getUTCWeekYear(dirtyDate, dirtyOptions);
-    var firstWeek = new Date(0);
-    firstWeek.setUTCFullYear(year, 0, firstWeekContainsDate);
-    firstWeek.setUTCHours(0, 0, 0, 0);
-    var date = startOfUTCWeek(firstWeek, dirtyOptions);
-    return date;
-  }
-
-  var MILLISECONDS_IN_WEEK = 604800000; // This function will be a part of public API when UTC function will be implemented.
-  // See issue: https://github.com/date-fns/date-fns/issues/376
-
-  function getUTCWeek(dirtyDate, options) {
-    requiredArgs$2(1, arguments);
-    var date = toDate(dirtyDate);
-    var diff = startOfUTCWeek(date, options).getTime() - startOfUTCWeekYear(date, options).getTime(); // Round the number of days to the nearest integer
-    // because the number of milliseconds in a week is not constant
-    // (e.g. it's different in the week of the daylight saving time clock shift)
-
-    return Math.round(diff / MILLISECONDS_IN_WEEK) + 1;
-  }
-
-  var dayPeriodEnum = {
-    am: 'am',
-    pm: 'pm',
-    midnight: 'midnight',
-    noon: 'noon',
-    morning: 'morning',
-    afternoon: 'afternoon',
-    evening: 'evening',
-    night: 'night'
-  };
-  /*
-   * |     | Unit                           |     | Unit                           |
-   * |-----|--------------------------------|-----|--------------------------------|
-   * |  a  | AM, PM                         |  A* | Milliseconds in day            |
-   * |  b  | AM, PM, noon, midnight         |  B  | Flexible day period            |
-   * |  c  | Stand-alone local day of week  |  C* | Localized hour w/ day period   |
-   * |  d  | Day of month                   |  D  | Day of year                    |
-   * |  e  | Local day of week              |  E  | Day of week                    |
-   * |  f  |                                |  F* | Day of week in month           |
-   * |  g* | Modified Julian day            |  G  | Era                            |
-   * |  h  | Hour [1-12]                    |  H  | Hour [0-23]                    |
-   * |  i! | ISO day of week                |  I! | ISO week of year               |
-   * |  j* | Localized hour w/ day period   |  J* | Localized hour w/o day period  |
-   * |  k  | Hour [1-24]                    |  K  | Hour [0-11]                    |
-   * |  l* | (deprecated)                   |  L  | Stand-alone month              |
-   * |  m  | Minute                         |  M  | Month                          |
-   * |  n  |                                |  N  |                                |
-   * |  o! | Ordinal number modifier        |  O  | Timezone (GMT)                 |
-   * |  p! | Long localized time            |  P! | Long localized date            |
-   * |  q  | Stand-alone quarter            |  Q  | Quarter                        |
-   * |  r* | Related Gregorian year         |  R! | ISO week-numbering year        |
-   * |  s  | Second                         |  S  | Fraction of second             |
-   * |  t! | Seconds timestamp              |  T! | Milliseconds timestamp         |
-   * |  u  | Extended year                  |  U* | Cyclic year                    |
-   * |  v* | Timezone (generic non-locat.)  |  V* | Timezone (location)            |
-   * |  w  | Local week of year             |  W* | Week of month                  |
-   * |  x  | Timezone (ISO-8601 w/o Z)      |  X  | Timezone (ISO-8601)            |
-   * |  y  | Year (abs)                     |  Y  | Local week-numbering year      |
-   * |  z  | Timezone (specific non-locat.) |  Z* | Timezone (aliases)             |
-   *
-   * Letters marked by * are not implemented but reserved by Unicode standard.
-   *
-   * Letters marked by ! are non-standard, but implemented by date-fns:
-   * - `o` modifies the previous token to turn it into an ordinal (see `format` docs)
-   * - `i` is ISO day of week. For `i` and `ii` is returns numeric ISO week days,
-   *   i.e. 7 for Sunday, 1 for Monday, etc.
-   * - `I` is ISO week of year, as opposed to `w` which is local week of year.
-   * - `R` is ISO week-numbering year, as opposed to `Y` which is local week-numbering year.
-   *   `R` is supposed to be used in conjunction with `I` and `i`
-   *   for universal ISO week-numbering date, whereas
-   *   `Y` is supposed to be used in conjunction with `w` and `e`
-   *   for week-numbering date specific to the locale.
-   * - `P` is long localized date format
-   * - `p` is long localized time format
-   */
-
-  var formatters = {
-    // Era
-    G: function (date, token, localize) {
-      var era = date.getUTCFullYear() > 0 ? 1 : 0;
-
-      switch (token) {
-        // AD, BC
-        case 'G':
-        case 'GG':
-        case 'GGG':
-          return localize.era(era, {
-            width: 'abbreviated'
-          });
-        // A, B
-
-        case 'GGGGG':
-          return localize.era(era, {
-            width: 'narrow'
-          });
-        // Anno Domini, Before Christ
-
-        case 'GGGG':
-        default:
-          return localize.era(era, {
-            width: 'wide'
-          });
-      }
-    },
-    // Year
-    y: function (date, token, localize) {
-      // Ordinal number
-      if (token === 'yo') {
-        var signedYear = date.getUTCFullYear(); // Returns 1 for 1 BC (which is year 0 in JavaScript)
-
-        var year = signedYear > 0 ? signedYear : 1 - signedYear;
-        return localize.ordinalNumber(year, {
-          unit: 'year'
-        });
-      }
-
-      return formatters$3.y(date, token);
-    },
-    // Local week-numbering year
-    Y: function (date, token, localize, options) {
-      var signedWeekYear = getUTCWeekYear(date, options); // Returns 1 for 1 BC (which is year 0 in JavaScript)
-
-      var weekYear = signedWeekYear > 0 ? signedWeekYear : 1 - signedWeekYear; // Two digit year
-
-      if (token === 'YY') {
-        var twoDigitYear = weekYear % 100;
-        return addLeadingZeros(twoDigitYear, 2);
-      } // Ordinal number
-
-
-      if (token === 'Yo') {
-        return localize.ordinalNumber(weekYear, {
-          unit: 'year'
-        });
-      } // Padding
-
-
-      return addLeadingZeros(weekYear, token.length);
-    },
-    // ISO week-numbering year
-    R: function (date, token) {
-      var isoWeekYear = getUTCISOWeekYear(date); // Padding
-
-      return addLeadingZeros(isoWeekYear, token.length);
-    },
-    // Extended year. This is a single number designating the year of this calendar system.
-    // The main difference between `y` and `u` localizers are B.C. years:
-    // | Year | `y` | `u` |
-    // |------|-----|-----|
-    // | AC 1 |   1 |   1 |
-    // | BC 1 |   1 |   0 |
-    // | BC 2 |   2 |  -1 |
-    // Also `yy` always returns the last two digits of a year,
-    // while `uu` pads single digit years to 2 characters and returns other years unchanged.
-    u: function (date, token) {
-      var year = date.getUTCFullYear();
-      return addLeadingZeros(year, token.length);
-    },
-    // Quarter
-    Q: function (date, token, localize) {
-      var quarter = Math.ceil((date.getUTCMonth() + 1) / 3);
-
-      switch (token) {
-        // 1, 2, 3, 4
-        case 'Q':
-          return String(quarter);
-        // 01, 02, 03, 04
-
-        case 'QQ':
-          return addLeadingZeros(quarter, 2);
-        // 1st, 2nd, 3rd, 4th
-
-        case 'Qo':
-          return localize.ordinalNumber(quarter, {
-            unit: 'quarter'
-          });
-        // Q1, Q2, Q3, Q4
-
-        case 'QQQ':
-          return localize.quarter(quarter, {
-            width: 'abbreviated',
-            context: 'formatting'
-          });
-        // 1, 2, 3, 4 (narrow quarter; could be not numerical)
-
-        case 'QQQQQ':
-          return localize.quarter(quarter, {
-            width: 'narrow',
-            context: 'formatting'
-          });
-        // 1st quarter, 2nd quarter, ...
-
-        case 'QQQQ':
-        default:
-          return localize.quarter(quarter, {
-            width: 'wide',
-            context: 'formatting'
-          });
-      }
-    },
-    // Stand-alone quarter
-    q: function (date, token, localize) {
-      var quarter = Math.ceil((date.getUTCMonth() + 1) / 3);
-
-      switch (token) {
-        // 1, 2, 3, 4
-        case 'q':
-          return String(quarter);
-        // 01, 02, 03, 04
-
-        case 'qq':
-          return addLeadingZeros(quarter, 2);
-        // 1st, 2nd, 3rd, 4th
-
-        case 'qo':
-          return localize.ordinalNumber(quarter, {
-            unit: 'quarter'
-          });
-        // Q1, Q2, Q3, Q4
-
-        case 'qqq':
-          return localize.quarter(quarter, {
-            width: 'abbreviated',
-            context: 'standalone'
-          });
-        // 1, 2, 3, 4 (narrow quarter; could be not numerical)
-
-        case 'qqqqq':
-          return localize.quarter(quarter, {
-            width: 'narrow',
-            context: 'standalone'
-          });
-        // 1st quarter, 2nd quarter, ...
-
-        case 'qqqq':
-        default:
-          return localize.quarter(quarter, {
-            width: 'wide',
-            context: 'standalone'
-          });
-      }
-    },
-    // Month
-    M: function (date, token, localize) {
-      var month = date.getUTCMonth();
-
-      switch (token) {
-        case 'M':
-        case 'MM':
-          return formatters$3.M(date, token);
-        // 1st, 2nd, ..., 12th
-
-        case 'Mo':
-          return localize.ordinalNumber(month + 1, {
-            unit: 'month'
-          });
-        // Jan, Feb, ..., Dec
-
-        case 'MMM':
-          return localize.month(month, {
-            width: 'abbreviated',
-            context: 'formatting'
-          });
-        // J, F, ..., D
-
-        case 'MMMMM':
-          return localize.month(month, {
-            width: 'narrow',
-            context: 'formatting'
-          });
-        // January, February, ..., December
-
-        case 'MMMM':
-        default:
-          return localize.month(month, {
-            width: 'wide',
-            context: 'formatting'
-          });
-      }
-    },
-    // Stand-alone month
-    L: function (date, token, localize) {
-      var month = date.getUTCMonth();
-
-      switch (token) {
-        // 1, 2, ..., 12
-        case 'L':
-          return String(month + 1);
-        // 01, 02, ..., 12
-
-        case 'LL':
-          return addLeadingZeros(month + 1, 2);
-        // 1st, 2nd, ..., 12th
-
-        case 'Lo':
-          return localize.ordinalNumber(month + 1, {
-            unit: 'month'
-          });
-        // Jan, Feb, ..., Dec
-
-        case 'LLL':
-          return localize.month(month, {
-            width: 'abbreviated',
-            context: 'standalone'
-          });
-        // J, F, ..., D
-
-        case 'LLLLL':
-          return localize.month(month, {
-            width: 'narrow',
-            context: 'standalone'
-          });
-        // January, February, ..., December
-
-        case 'LLLL':
-        default:
-          return localize.month(month, {
-            width: 'wide',
-            context: 'standalone'
-          });
-      }
-    },
-    // Local week of year
-    w: function (date, token, localize, options) {
-      var week = getUTCWeek(date, options);
-
-      if (token === 'wo') {
-        return localize.ordinalNumber(week, {
-          unit: 'week'
-        });
-      }
-
-      return addLeadingZeros(week, token.length);
-    },
-    // ISO week of year
-    I: function (date, token, localize) {
-      var isoWeek = getUTCISOWeek(date);
-
-      if (token === 'Io') {
-        return localize.ordinalNumber(isoWeek, {
-          unit: 'week'
-        });
-      }
-
-      return addLeadingZeros(isoWeek, token.length);
-    },
-    // Day of the month
-    d: function (date, token, localize) {
-      if (token === 'do') {
-        return localize.ordinalNumber(date.getUTCDate(), {
-          unit: 'date'
-        });
-      }
-
-      return formatters$3.d(date, token);
-    },
-    // Day of year
-    D: function (date, token, localize) {
-      var dayOfYear = getUTCDayOfYear(date);
-
-      if (token === 'Do') {
-        return localize.ordinalNumber(dayOfYear, {
-          unit: 'dayOfYear'
-        });
-      }
-
-      return addLeadingZeros(dayOfYear, token.length);
-    },
-    // Day of week
-    E: function (date, token, localize) {
-      var dayOfWeek = date.getUTCDay();
-
-      switch (token) {
-        // Tue
-        case 'E':
-        case 'EE':
-        case 'EEE':
-          return localize.day(dayOfWeek, {
-            width: 'abbreviated',
-            context: 'formatting'
-          });
-        // T
-
-        case 'EEEEE':
-          return localize.day(dayOfWeek, {
-            width: 'narrow',
-            context: 'formatting'
-          });
-        // Tu
-
-        case 'EEEEEE':
-          return localize.day(dayOfWeek, {
-            width: 'short',
-            context: 'formatting'
-          });
-        // Tuesday
-
-        case 'EEEE':
-        default:
-          return localize.day(dayOfWeek, {
-            width: 'wide',
-            context: 'formatting'
-          });
-      }
-    },
-    // Local day of week
-    e: function (date, token, localize, options) {
-      var dayOfWeek = date.getUTCDay();
-      var localDayOfWeek = (dayOfWeek - options.weekStartsOn + 8) % 7 || 7;
-
-      switch (token) {
-        // Numerical value (Nth day of week with current locale or weekStartsOn)
-        case 'e':
-          return String(localDayOfWeek);
-        // Padded numerical value
-
-        case 'ee':
-          return addLeadingZeros(localDayOfWeek, 2);
-        // 1st, 2nd, ..., 7th
-
-        case 'eo':
-          return localize.ordinalNumber(localDayOfWeek, {
-            unit: 'day'
-          });
-
-        case 'eee':
-          return localize.day(dayOfWeek, {
-            width: 'abbreviated',
-            context: 'formatting'
-          });
-        // T
-
-        case 'eeeee':
-          return localize.day(dayOfWeek, {
-            width: 'narrow',
-            context: 'formatting'
-          });
-        // Tu
-
-        case 'eeeeee':
-          return localize.day(dayOfWeek, {
-            width: 'short',
-            context: 'formatting'
-          });
-        // Tuesday
-
-        case 'eeee':
-        default:
-          return localize.day(dayOfWeek, {
-            width: 'wide',
-            context: 'formatting'
-          });
-      }
-    },
-    // Stand-alone local day of week
-    c: function (date, token, localize, options) {
-      var dayOfWeek = date.getUTCDay();
-      var localDayOfWeek = (dayOfWeek - options.weekStartsOn + 8) % 7 || 7;
-
-      switch (token) {
-        // Numerical value (same as in `e`)
-        case 'c':
-          return String(localDayOfWeek);
-        // Padded numerical value
-
-        case 'cc':
-          return addLeadingZeros(localDayOfWeek, token.length);
-        // 1st, 2nd, ..., 7th
-
-        case 'co':
-          return localize.ordinalNumber(localDayOfWeek, {
-            unit: 'day'
-          });
-
-        case 'ccc':
-          return localize.day(dayOfWeek, {
-            width: 'abbreviated',
-            context: 'standalone'
-          });
-        // T
-
-        case 'ccccc':
-          return localize.day(dayOfWeek, {
-            width: 'narrow',
-            context: 'standalone'
-          });
-        // Tu
-
-        case 'cccccc':
-          return localize.day(dayOfWeek, {
-            width: 'short',
-            context: 'standalone'
-          });
-        // Tuesday
-
-        case 'cccc':
-        default:
-          return localize.day(dayOfWeek, {
-            width: 'wide',
-            context: 'standalone'
-          });
-      }
-    },
-    // ISO day of week
-    i: function (date, token, localize) {
-      var dayOfWeek = date.getUTCDay();
-      var isoDayOfWeek = dayOfWeek === 0 ? 7 : dayOfWeek;
-
-      switch (token) {
-        // 2
-        case 'i':
-          return String(isoDayOfWeek);
-        // 02
-
-        case 'ii':
-          return addLeadingZeros(isoDayOfWeek, token.length);
-        // 2nd
-
-        case 'io':
-          return localize.ordinalNumber(isoDayOfWeek, {
-            unit: 'day'
-          });
-        // Tue
-
-        case 'iii':
-          return localize.day(dayOfWeek, {
-            width: 'abbreviated',
-            context: 'formatting'
-          });
-        // T
-
-        case 'iiiii':
-          return localize.day(dayOfWeek, {
-            width: 'narrow',
-            context: 'formatting'
-          });
-        // Tu
-
-        case 'iiiiii':
-          return localize.day(dayOfWeek, {
-            width: 'short',
-            context: 'formatting'
-          });
-        // Tuesday
-
-        case 'iiii':
-        default:
-          return localize.day(dayOfWeek, {
-            width: 'wide',
-            context: 'formatting'
-          });
-      }
-    },
-    // AM or PM
-    a: function (date, token, localize) {
-      var hours = date.getUTCHours();
-      var dayPeriodEnumValue = hours / 12 >= 1 ? 'pm' : 'am';
-
-      switch (token) {
-        case 'a':
-        case 'aa':
-          return localize.dayPeriod(dayPeriodEnumValue, {
-            width: 'abbreviated',
-            context: 'formatting'
-          });
-
-        case 'aaa':
-          return localize.dayPeriod(dayPeriodEnumValue, {
-            width: 'abbreviated',
-            context: 'formatting'
-          }).toLowerCase();
-
-        case 'aaaaa':
-          return localize.dayPeriod(dayPeriodEnumValue, {
-            width: 'narrow',
-            context: 'formatting'
-          });
-
-        case 'aaaa':
-        default:
-          return localize.dayPeriod(dayPeriodEnumValue, {
-            width: 'wide',
-            context: 'formatting'
-          });
-      }
-    },
-    // AM, PM, midnight, noon
-    b: function (date, token, localize) {
-      var hours = date.getUTCHours();
-      var dayPeriodEnumValue;
-
-      if (hours === 12) {
-        dayPeriodEnumValue = dayPeriodEnum.noon;
-      } else if (hours === 0) {
-        dayPeriodEnumValue = dayPeriodEnum.midnight;
-      } else {
-        dayPeriodEnumValue = hours / 12 >= 1 ? 'pm' : 'am';
-      }
-
-      switch (token) {
-        case 'b':
-        case 'bb':
-          return localize.dayPeriod(dayPeriodEnumValue, {
-            width: 'abbreviated',
-            context: 'formatting'
-          });
-
-        case 'bbb':
-          return localize.dayPeriod(dayPeriodEnumValue, {
-            width: 'abbreviated',
-            context: 'formatting'
-          }).toLowerCase();
-
-        case 'bbbbb':
-          return localize.dayPeriod(dayPeriodEnumValue, {
-            width: 'narrow',
-            context: 'formatting'
-          });
-
-        case 'bbbb':
-        default:
-          return localize.dayPeriod(dayPeriodEnumValue, {
-            width: 'wide',
-            context: 'formatting'
-          });
-      }
-    },
-    // in the morning, in the afternoon, in the evening, at night
-    B: function (date, token, localize) {
-      var hours = date.getUTCHours();
-      var dayPeriodEnumValue;
-
-      if (hours >= 17) {
-        dayPeriodEnumValue = dayPeriodEnum.evening;
-      } else if (hours >= 12) {
-        dayPeriodEnumValue = dayPeriodEnum.afternoon;
-      } else if (hours >= 4) {
-        dayPeriodEnumValue = dayPeriodEnum.morning;
-      } else {
-        dayPeriodEnumValue = dayPeriodEnum.night;
-      }
-
-      switch (token) {
-        case 'B':
-        case 'BB':
-        case 'BBB':
-          return localize.dayPeriod(dayPeriodEnumValue, {
-            width: 'abbreviated',
-            context: 'formatting'
-          });
-
-        case 'BBBBB':
-          return localize.dayPeriod(dayPeriodEnumValue, {
-            width: 'narrow',
-            context: 'formatting'
-          });
-
-        case 'BBBB':
-        default:
-          return localize.dayPeriod(dayPeriodEnumValue, {
-            width: 'wide',
-            context: 'formatting'
-          });
-      }
-    },
-    // Hour [1-12]
-    h: function (date, token, localize) {
-      if (token === 'ho') {
-        var hours = date.getUTCHours() % 12;
-        if (hours === 0) hours = 12;
-        return localize.ordinalNumber(hours, {
-          unit: 'hour'
-        });
-      }
-
-      return formatters$3.h(date, token);
-    },
-    // Hour [0-23]
-    H: function (date, token, localize) {
-      if (token === 'Ho') {
-        return localize.ordinalNumber(date.getUTCHours(), {
-          unit: 'hour'
-        });
-      }
-
-      return formatters$3.H(date, token);
-    },
-    // Hour [0-11]
-    K: function (date, token, localize) {
-      var hours = date.getUTCHours() % 12;
-
-      if (token === 'Ko') {
-        return localize.ordinalNumber(hours, {
-          unit: 'hour'
-        });
-      }
-
-      return addLeadingZeros(hours, token.length);
-    },
-    // Hour [1-24]
-    k: function (date, token, localize) {
-      var hours = date.getUTCHours();
-      if (hours === 0) hours = 24;
-
-      if (token === 'ko') {
-        return localize.ordinalNumber(hours, {
-          unit: 'hour'
-        });
-      }
-
-      return addLeadingZeros(hours, token.length);
-    },
-    // Minute
-    m: function (date, token, localize) {
-      if (token === 'mo') {
-        return localize.ordinalNumber(date.getUTCMinutes(), {
-          unit: 'minute'
-        });
-      }
-
-      return formatters$3.m(date, token);
-    },
-    // Second
-    s: function (date, token, localize) {
-      if (token === 'so') {
-        return localize.ordinalNumber(date.getUTCSeconds(), {
-          unit: 'second'
-        });
-      }
-
-      return formatters$3.s(date, token);
-    },
-    // Fraction of second
-    S: function (date, token) {
-      return formatters$3.S(date, token);
-    },
-    // Timezone (ISO-8601. If offset is 0, output is always `'Z'`)
-    X: function (date, token, _localize, options) {
-      var originalDate = options._originalDate || date;
-      var timezoneOffset = originalDate.getTimezoneOffset();
-
-      if (timezoneOffset === 0) {
-        return 'Z';
-      }
-
-      switch (token) {
-        // Hours and optional minutes
-        case 'X':
-          return formatTimezoneWithOptionalMinutes(timezoneOffset);
-        // Hours, minutes and optional seconds without `:` delimiter
-        // Note: neither ISO-8601 nor JavaScript supports seconds in timezone offsets
-        // so this token always has the same output as `XX`
-
-        case 'XXXX':
-        case 'XX':
-          // Hours and minutes without `:` delimiter
-          return formatTimezone(timezoneOffset);
-        // Hours, minutes and optional seconds with `:` delimiter
-        // Note: neither ISO-8601 nor JavaScript supports seconds in timezone offsets
-        // so this token always has the same output as `XXX`
-
-        case 'XXXXX':
-        case 'XXX': // Hours and minutes with `:` delimiter
-
-        default:
-          return formatTimezone(timezoneOffset, ':');
-      }
-    },
-    // Timezone (ISO-8601. If offset is 0, output is `'+00:00'` or equivalent)
-    x: function (date, token, _localize, options) {
-      var originalDate = options._originalDate || date;
-      var timezoneOffset = originalDate.getTimezoneOffset();
-
-      switch (token) {
-        // Hours and optional minutes
-        case 'x':
-          return formatTimezoneWithOptionalMinutes(timezoneOffset);
-        // Hours, minutes and optional seconds without `:` delimiter
-        // Note: neither ISO-8601 nor JavaScript supports seconds in timezone offsets
-        // so this token always has the same output as `xx`
-
-        case 'xxxx':
-        case 'xx':
-          // Hours and minutes without `:` delimiter
-          return formatTimezone(timezoneOffset);
-        // Hours, minutes and optional seconds with `:` delimiter
-        // Note: neither ISO-8601 nor JavaScript supports seconds in timezone offsets
-        // so this token always has the same output as `xxx`
-
-        case 'xxxxx':
-        case 'xxx': // Hours and minutes with `:` delimiter
-
-        default:
-          return formatTimezone(timezoneOffset, ':');
-      }
-    },
-    // Timezone (GMT)
-    O: function (date, token, _localize, options) {
-      var originalDate = options._originalDate || date;
-      var timezoneOffset = originalDate.getTimezoneOffset();
-
-      switch (token) {
-        // Short
-        case 'O':
-        case 'OO':
-        case 'OOO':
-          return 'GMT' + formatTimezoneShort(timezoneOffset, ':');
-        // Long
-
-        case 'OOOO':
-        default:
-          return 'GMT' + formatTimezone(timezoneOffset, ':');
-      }
-    },
-    // Timezone (specific non-location)
-    z: function (date, token, _localize, options) {
-      var originalDate = options._originalDate || date;
-      var timezoneOffset = originalDate.getTimezoneOffset();
-
-      switch (token) {
-        // Short
-        case 'z':
-        case 'zz':
-        case 'zzz':
-          return 'GMT' + formatTimezoneShort(timezoneOffset, ':');
-        // Long
-
-        case 'zzzz':
-        default:
-          return 'GMT' + formatTimezone(timezoneOffset, ':');
-      }
-    },
-    // Seconds timestamp
-    t: function (date, token, _localize, options) {
-      var originalDate = options._originalDate || date;
-      var timestamp = Math.floor(originalDate.getTime() / 1000);
-      return addLeadingZeros(timestamp, token.length);
-    },
-    // Milliseconds timestamp
-    T: function (date, token, _localize, options) {
-      var originalDate = options._originalDate || date;
-      var timestamp = originalDate.getTime();
-      return addLeadingZeros(timestamp, token.length);
-    }
-  };
-
-  function formatTimezoneShort(offset, dirtyDelimiter) {
-    var sign = offset > 0 ? '-' : '+';
-    var absOffset = Math.abs(offset);
-    var hours = Math.floor(absOffset / 60);
-    var minutes = absOffset % 60;
-
-    if (minutes === 0) {
-      return sign + String(hours);
-    }
-
-    var delimiter = dirtyDelimiter || '';
-    return sign + String(hours) + delimiter + addLeadingZeros(minutes, 2);
-  }
-
-  function formatTimezoneWithOptionalMinutes(offset, dirtyDelimiter) {
-    if (offset % 60 === 0) {
-      var sign = offset > 0 ? '-' : '+';
-      return sign + addLeadingZeros(Math.abs(offset) / 60, 2);
-    }
-
-    return formatTimezone(offset, dirtyDelimiter);
-  }
-
-  function formatTimezone(offset, dirtyDelimiter) {
-    var delimiter = dirtyDelimiter || '';
-    var sign = offset > 0 ? '-' : '+';
-    var absOffset = Math.abs(offset);
-    var hours = addLeadingZeros(Math.floor(absOffset / 60), 2);
-    var minutes = addLeadingZeros(absOffset % 60, 2);
-    return sign + hours + delimiter + minutes;
-  }
-
-  var formatters$1 = formatters;
-
-  function dateLongFormatter(pattern, formatLong) {
-    switch (pattern) {
-      case 'P':
-        return formatLong.date({
-          width: 'short'
-        });
-
-      case 'PP':
-        return formatLong.date({
-          width: 'medium'
-        });
-
-      case 'PPP':
-        return formatLong.date({
-          width: 'long'
-        });
-
-      case 'PPPP':
-      default:
-        return formatLong.date({
-          width: 'full'
-        });
-    }
-  }
-
-  function timeLongFormatter(pattern, formatLong) {
-    switch (pattern) {
-      case 'p':
-        return formatLong.time({
-          width: 'short'
-        });
-
-      case 'pp':
-        return formatLong.time({
-          width: 'medium'
-        });
-
-      case 'ppp':
-        return formatLong.time({
-          width: 'long'
-        });
-
-      case 'pppp':
-      default:
-        return formatLong.time({
-          width: 'full'
-        });
-    }
-  }
-
-  function dateTimeLongFormatter(pattern, formatLong) {
-    var matchResult = pattern.match(/(P+)(p+)?/);
-    var datePattern = matchResult[1];
-    var timePattern = matchResult[2];
-
-    if (!timePattern) {
-      return dateLongFormatter(pattern, formatLong);
-    }
-
-    var dateTimeFormat;
-
-    switch (datePattern) {
-      case 'P':
-        dateTimeFormat = formatLong.dateTime({
-          width: 'short'
-        });
-        break;
-
-      case 'PP':
-        dateTimeFormat = formatLong.dateTime({
-          width: 'medium'
-        });
-        break;
-
-      case 'PPP':
-        dateTimeFormat = formatLong.dateTime({
-          width: 'long'
-        });
-        break;
-
-      case 'PPPP':
-      default:
-        dateTimeFormat = formatLong.dateTime({
-          width: 'full'
-        });
-        break;
-    }
-
-    return dateTimeFormat.replace('{{date}}', dateLongFormatter(datePattern, formatLong)).replace('{{time}}', timeLongFormatter(timePattern, formatLong));
-  }
-
-  var longFormatters = {
-    p: timeLongFormatter,
-    P: dateTimeLongFormatter
-  };
-  var longFormatters$1 = longFormatters;
-
-  var protectedDayOfYearTokens = ['D', 'DD'];
-  var protectedWeekYearTokens = ['YY', 'YYYY'];
-  function isProtectedDayOfYearToken(token) {
-    return protectedDayOfYearTokens.indexOf(token) !== -1;
-  }
-  function isProtectedWeekYearToken(token) {
-    return protectedWeekYearTokens.indexOf(token) !== -1;
-  }
-  function throwProtectedError(token, format, input) {
-    if (token === 'YYYY') {
-      throw new RangeError("Use `yyyy` instead of `YYYY` (in `".concat(format, "`) for formatting years to the input `").concat(input, "`; see: https://git.io/fxCyr"));
-    } else if (token === 'YY') {
-      throw new RangeError("Use `yy` instead of `YY` (in `".concat(format, "`) for formatting years to the input `").concat(input, "`; see: https://git.io/fxCyr"));
-    } else if (token === 'D') {
-      throw new RangeError("Use `d` instead of `D` (in `".concat(format, "`) for formatting days of the month to the input `").concat(input, "`; see: https://git.io/fxCyr"));
-    } else if (token === 'DD') {
-      throw new RangeError("Use `dd` instead of `DD` (in `".concat(format, "`) for formatting days of the month to the input `").concat(input, "`; see: https://git.io/fxCyr"));
-    }
-  }
+  var defaultLocale = locale$2;
 
   // - [yYQqMLwIdDecihHKkms]o matches any available ordinal number token
   //   (one of the certain letters followed by `o`)
@@ -3071,14 +2809,15 @@ var dateFns = (function (exports) {
   //   If there is no matching single quote
   //   then the sequence will continue until the end of the string.
   // - . matches any single character unmatched by previous parts of the RegExps
+  var formattingTokensRegExp = /[yYQqMLwIdDecihHKkms]o|(\w)\1*|''|'(''|[^'])+('|$)|./g;
 
-  var formattingTokensRegExp = /[yYQqMLwIdDecihHKkms]o|(\w)\1*|''|'(''|[^'])+('|$)|./g; // This RegExp catches symbols escaped by quotes, and also
+  // This RegExp catches symbols escaped by quotes, and also
   // sequences of symbols P, p, and the combinations like `PPPPPPPppppp`
-
   var longFormattingTokensRegExp = /P+p+|P+|p+|''|'(''|[^'])+('|$)|./g;
   var escapedStringRegExp = /^'([^]*?)'?$/;
   var doubleQuoteRegExp = /''/g;
   var unescapedLatinCharacterRegExp = /[a-zA-Z]/;
+
   /**
    * @name format
    * @category Common Helpers
@@ -3088,7 +2827,7 @@ var dateFns = (function (exports) {
    * Return the formatted date string in the given format. The result may vary by locale.
    *
    * > ⚠️ Please note that the `format` tokens differ from Moment.js and other libraries.
-   * > See: https://git.io/fxCyr
+   * > See: https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md
    *
    * The characters wrapped between two single quotes characters (') are escaped.
    * Two single quotes in a row, whether inside or outside a quoted sequence, represent a 'real' single quote.
@@ -3324,30 +3063,10 @@ var dateFns = (function (exports) {
    *    - `p`: long localized time
    *
    * 8. `YY` and `YYYY` tokens represent week-numbering years but they are often confused with years.
-   *    You should enable `options.useAdditionalWeekYearTokens` to use them. See: https://git.io/fxCyr
+   *    You should enable `options.useAdditionalWeekYearTokens` to use them. See: https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md
    *
-   * 9. `D` and `DD` tokens represent days of the year but they are ofthen confused with days of the month.
-   *    You should enable `options.useAdditionalDayOfYearTokens` to use them. See: https://git.io/fxCyr
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
-   * - The second argument is now required for the sake of explicitness.
-   *
-   *   ```javascript
-   *   // Before v2.0.0
-   *   format(new Date(2016, 0, 1))
-   *
-   *   // v2.0.0 onward
-   *   format(new Date(2016, 0, 1), "yyyy-MM-dd'T'HH:mm:ss.SSSxxx")
-   *   ```
-   *
-   * - New format string API for `format` function
-   *   which is based on [Unicode Technical Standard #35](https://www.unicode.org/reports/tr35/tr35-dates.html#Date_Field_Symbol_Table).
-   *   See [this post](https://blog.date-fns.org/post/unicode-tokens-in-date-fns-v2-sreatyki91jg) for more details.
-   *
-   * - Characters are now escaped using single quote symbols (`'`) instead of square brackets.
+   * 9. `D` and `DD` tokens represent days of the year but they are often confused with days of the month.
+   *    You should enable `options.useAdditionalDayOfYearTokens` to use them. See: https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md
    *
    * @param {Date|Number} date - the original date
    * @param {String} format - the string of tokens
@@ -3356,9 +3075,9 @@ var dateFns = (function (exports) {
    * @param {0|1|2|3|4|5|6} [options.weekStartsOn=0] - the index of the first day of the week (0 - Sunday)
    * @param {Number} [options.firstWeekContainsDate=1] - the day of January, which is
    * @param {Boolean} [options.useAdditionalWeekYearTokens=false] - if true, allows usage of the week-numbering year tokens `YY` and `YYYY`;
-   *   see: https://git.io/fxCyr
+   *   see: https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md
    * @param {Boolean} [options.useAdditionalDayOfYearTokens=false] - if true, allows usage of the day of year tokens `D` and `DD`;
-   *   see: https://git.io/fxCyr
+   *   see: https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md
    * @returns {String} the formatted date string
    * @throws {TypeError} 2 arguments required
    * @throws {RangeError} `date` must not be Invalid Date
@@ -3366,69 +3085,63 @@ var dateFns = (function (exports) {
    * @throws {RangeError} `options.locale` must contain `formatLong` property
    * @throws {RangeError} `options.weekStartsOn` must be between 0 and 6
    * @throws {RangeError} `options.firstWeekContainsDate` must be between 1 and 7
-   * @throws {RangeError} use `yyyy` instead of `YYYY` for formatting years using [format provided] to the input [input provided]; see: https://git.io/fxCyr
-   * @throws {RangeError} use `yy` instead of `YY` for formatting years using [format provided] to the input [input provided]; see: https://git.io/fxCyr
-   * @throws {RangeError} use `d` instead of `D` for formatting days of the month using [format provided] to the input [input provided]; see: https://git.io/fxCyr
-   * @throws {RangeError} use `dd` instead of `DD` for formatting days of the month using [format provided] to the input [input provided]; see: https://git.io/fxCyr
+   * @throws {RangeError} use `yyyy` instead of `YYYY` for formatting years using [format provided] to the input [input provided]; see: https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md
+   * @throws {RangeError} use `yy` instead of `YY` for formatting years using [format provided] to the input [input provided]; see: https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md
+   * @throws {RangeError} use `d` instead of `D` for formatting days of the month using [format provided] to the input [input provided]; see: https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md
+   * @throws {RangeError} use `dd` instead of `DD` for formatting days of the month using [format provided] to the input [input provided]; see: https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md
    * @throws {RangeError} format string contains an unescaped latin alphabet character
    *
    * @example
    * // Represent 11 February 2014 in middle-endian format:
-   * var result = format(new Date(2014, 1, 11), 'MM/dd/yyyy')
+   * const result = format(new Date(2014, 1, 11), 'MM/dd/yyyy')
    * //=> '02/11/2014'
    *
    * @example
    * // Represent 2 July 2014 in Esperanto:
    * import { eoLocale } from 'date-fns/locale/eo'
-   * var result = format(new Date(2014, 6, 2), "do 'de' MMMM yyyy", {
+   * const result = format(new Date(2014, 6, 2), "do 'de' MMMM yyyy", {
    *   locale: eoLocale
    * })
    * //=> '2-a de julio 2014'
    *
    * @example
    * // Escape string by single quote characters:
-   * var result = format(new Date(2014, 6, 2, 15), "h 'o''clock'")
+   * const result = format(new Date(2014, 6, 2, 15), "h 'o''clock'")
    * //=> "3 o'clock"
    */
 
-  function format(dirtyDate, dirtyFormatStr, dirtyOptions) {
+  function format(dirtyDate, dirtyFormatStr, options) {
+    var _ref, _options$locale, _ref2, _ref3, _ref4, _options$firstWeekCon, _options$locale2, _options$locale2$opti, _defaultOptions$local, _defaultOptions$local2, _ref5, _ref6, _ref7, _options$weekStartsOn, _options$locale3, _options$locale3$opti, _defaultOptions$local3, _defaultOptions$local4;
     requiredArgs$2(2, arguments);
     var formatStr = String(dirtyFormatStr);
-    var options = dirtyOptions || {};
-    var locale = options.locale || defaultLocale;
-    var localeFirstWeekContainsDate = locale.options && locale.options.firstWeekContainsDate;
-    var defaultFirstWeekContainsDate = localeFirstWeekContainsDate == null ? 1 : toInteger$2(localeFirstWeekContainsDate);
-    var firstWeekContainsDate = options.firstWeekContainsDate == null ? defaultFirstWeekContainsDate : toInteger$2(options.firstWeekContainsDate); // Test if weekStartsOn is between 1 and 7 _and_ is not NaN
+    var defaultOptions = getDefaultOptions();
+    var locale = (_ref = (_options$locale = options === null || options === void 0 ? void 0 : options.locale) !== null && _options$locale !== void 0 ? _options$locale : defaultOptions.locale) !== null && _ref !== void 0 ? _ref : defaultLocale;
+    var firstWeekContainsDate = toInteger$2((_ref2 = (_ref3 = (_ref4 = (_options$firstWeekCon = options === null || options === void 0 ? void 0 : options.firstWeekContainsDate) !== null && _options$firstWeekCon !== void 0 ? _options$firstWeekCon : options === null || options === void 0 ? void 0 : (_options$locale2 = options.locale) === null || _options$locale2 === void 0 ? void 0 : (_options$locale2$opti = _options$locale2.options) === null || _options$locale2$opti === void 0 ? void 0 : _options$locale2$opti.firstWeekContainsDate) !== null && _ref4 !== void 0 ? _ref4 : defaultOptions.firstWeekContainsDate) !== null && _ref3 !== void 0 ? _ref3 : (_defaultOptions$local = defaultOptions.locale) === null || _defaultOptions$local === void 0 ? void 0 : (_defaultOptions$local2 = _defaultOptions$local.options) === null || _defaultOptions$local2 === void 0 ? void 0 : _defaultOptions$local2.firstWeekContainsDate) !== null && _ref2 !== void 0 ? _ref2 : 1);
 
+    // Test if weekStartsOn is between 1 and 7 _and_ is not NaN
     if (!(firstWeekContainsDate >= 1 && firstWeekContainsDate <= 7)) {
       throw new RangeError('firstWeekContainsDate must be between 1 and 7 inclusively');
     }
+    var weekStartsOn = toInteger$2((_ref5 = (_ref6 = (_ref7 = (_options$weekStartsOn = options === null || options === void 0 ? void 0 : options.weekStartsOn) !== null && _options$weekStartsOn !== void 0 ? _options$weekStartsOn : options === null || options === void 0 ? void 0 : (_options$locale3 = options.locale) === null || _options$locale3 === void 0 ? void 0 : (_options$locale3$opti = _options$locale3.options) === null || _options$locale3$opti === void 0 ? void 0 : _options$locale3$opti.weekStartsOn) !== null && _ref7 !== void 0 ? _ref7 : defaultOptions.weekStartsOn) !== null && _ref6 !== void 0 ? _ref6 : (_defaultOptions$local3 = defaultOptions.locale) === null || _defaultOptions$local3 === void 0 ? void 0 : (_defaultOptions$local4 = _defaultOptions$local3.options) === null || _defaultOptions$local4 === void 0 ? void 0 : _defaultOptions$local4.weekStartsOn) !== null && _ref5 !== void 0 ? _ref5 : 0);
 
-    var localeWeekStartsOn = locale.options && locale.options.weekStartsOn;
-    var defaultWeekStartsOn = localeWeekStartsOn == null ? 0 : toInteger$2(localeWeekStartsOn);
-    var weekStartsOn = options.weekStartsOn == null ? defaultWeekStartsOn : toInteger$2(options.weekStartsOn); // Test if weekStartsOn is between 0 and 6 _and_ is not NaN
-
+    // Test if weekStartsOn is between 0 and 6 _and_ is not NaN
     if (!(weekStartsOn >= 0 && weekStartsOn <= 6)) {
       throw new RangeError('weekStartsOn must be between 0 and 6 inclusively');
     }
-
     if (!locale.localize) {
       throw new RangeError('locale must contain localize property');
     }
-
     if (!locale.formatLong) {
       throw new RangeError('locale must contain formatLong property');
     }
-
     var originalDate = toDate(dirtyDate);
-
     if (!isValid(originalDate)) {
       throw new RangeError('Invalid time value');
-    } // Convert the date in system timezone to the same date in UTC+00:00 timezone.
+    }
+
+    // Convert the date in system timezone to the same date in UTC+00:00 timezone.
     // This ensures that when UTC functions will be implemented, locales will be compatible with them.
     // See an issue about UTC functions: https://github.com/date-fns/date-fns/issues/376
-
-
     var timezoneOffset = getTimezoneOffsetInMilliseconds$2(originalDate);
     var utcDate = subMilliseconds$1(originalDate, timezoneOffset);
     var formatterOptions = {
@@ -3439,76 +3152,260 @@ var dateFns = (function (exports) {
     };
     var result = formatStr.match(longFormattingTokensRegExp).map(function (substring) {
       var firstCharacter = substring[0];
-
       if (firstCharacter === 'p' || firstCharacter === 'P') {
         var longFormatter = longFormatters$1[firstCharacter];
-        return longFormatter(substring, locale.formatLong, formatterOptions);
+        return longFormatter(substring, locale.formatLong);
       }
-
       return substring;
     }).join('').match(formattingTokensRegExp).map(function (substring) {
       // Replace two single quote characters with one single quote character
       if (substring === "''") {
         return "'";
       }
-
       var firstCharacter = substring[0];
-
       if (firstCharacter === "'") {
         return cleanEscapedString(substring);
       }
-
       var formatter = formatters$1[firstCharacter];
-
       if (formatter) {
-        if (!options.useAdditionalWeekYearTokens && isProtectedWeekYearToken(substring)) {
-          throwProtectedError(substring, dirtyFormatStr, dirtyDate);
+        if (!(options !== null && options !== void 0 && options.useAdditionalWeekYearTokens) && isProtectedWeekYearToken(substring)) {
+          throwProtectedError(substring, dirtyFormatStr, String(dirtyDate));
         }
-
-        if (!options.useAdditionalDayOfYearTokens && isProtectedDayOfYearToken(substring)) {
-          throwProtectedError(substring, dirtyFormatStr, dirtyDate);
+        if (!(options !== null && options !== void 0 && options.useAdditionalDayOfYearTokens) && isProtectedDayOfYearToken(substring)) {
+          throwProtectedError(substring, dirtyFormatStr, String(dirtyDate));
         }
-
         return formatter(utcDate, substring, locale.localize, formatterOptions);
       }
-
       if (firstCharacter.match(unescapedLatinCharacterRegExp)) {
         throw new RangeError('Format string contains an unescaped latin alphabet character `' + firstCharacter + '`');
       }
-
       return substring;
     }).join('');
     return result;
   }
-
   function cleanEscapedString(input) {
-    return input.match(escapedStringRegExp)[1].replace(doubleQuoteRegExp, "'");
+    var matched = input.match(escapedStringRegExp);
+    if (!matched) {
+      return input;
+    }
+    return matched[1].replace(doubleQuoteRegExp, "'");
   }
 
-  function assign(target, dirtyObject) {
+  function assign(target, object) {
     if (target == null) {
       throw new TypeError('assign requires that input parameter not be null or undefined');
     }
-
-    dirtyObject = dirtyObject || {};
-
-    for (var property in dirtyObject) {
-      if (Object.prototype.hasOwnProperty.call(dirtyObject, property)) {
-        target[property] = dirtyObject[property];
+    for (var property in object) {
+      if (Object.prototype.hasOwnProperty.call(object, property)) {
+        target[property] = object[property];
       }
     }
-
     return target;
   }
 
-  function cloneObject(dirtyObject) {
-    return assign({}, dirtyObject);
+  function cloneObject(object) {
+    return assign({}, object);
+  }
+
+  var MINUTES_IN_DAY$1 = 1440;
+  var MINUTES_IN_ALMOST_TWO_DAYS = 2520;
+  var MINUTES_IN_MONTH$1 = 43200;
+  var MINUTES_IN_TWO_MONTHS = 86400;
+
+  /**
+   * @name formatDistance
+   * @category Common Helpers
+   * @summary Return the distance between the given dates in words.
+   *
+   * @description
+   * Return the distance between the given dates in words.
+   *
+   * | Distance between dates                                            | Result              |
+   * |-------------------------------------------------------------------|---------------------|
+   * | 0 ... 30 secs                                                     | less than a minute  |
+   * | 30 secs ... 1 min 30 secs                                         | 1 minute            |
+   * | 1 min 30 secs ... 44 mins 30 secs                                 | [2..44] minutes     |
+   * | 44 mins ... 30 secs ... 89 mins 30 secs                           | about 1 hour        |
+   * | 89 mins 30 secs ... 23 hrs 59 mins 30 secs                        | about [2..24] hours |
+   * | 23 hrs 59 mins 30 secs ... 41 hrs 59 mins 30 secs                 | 1 day               |
+   * | 41 hrs 59 mins 30 secs ... 29 days 23 hrs 59 mins 30 secs         | [2..30] days        |
+   * | 29 days 23 hrs 59 mins 30 secs ... 44 days 23 hrs 59 mins 30 secs | about 1 month       |
+   * | 44 days 23 hrs 59 mins 30 secs ... 59 days 23 hrs 59 mins 30 secs | about 2 months      |
+   * | 59 days 23 hrs 59 mins 30 secs ... 1 yr                           | [2..12] months      |
+   * | 1 yr ... 1 yr 3 months                                            | about 1 year        |
+   * | 1 yr 3 months ... 1 yr 9 month s                                  | over 1 year         |
+   * | 1 yr 9 months ... 2 yrs                                           | almost 2 years      |
+   * | N yrs ... N yrs 3 months                                          | about N years       |
+   * | N yrs 3 months ... N yrs 9 months                                 | over N years        |
+   * | N yrs 9 months ... N+1 yrs                                        | almost N+1 years    |
+   *
+   * With `options.includeSeconds == true`:
+   * | Distance between dates | Result               |
+   * |------------------------|----------------------|
+   * | 0 secs ... 5 secs      | less than 5 seconds  |
+   * | 5 secs ... 10 secs     | less than 10 seconds |
+   * | 10 secs ... 20 secs    | less than 20 seconds |
+   * | 20 secs ... 40 secs    | half a minute        |
+   * | 40 secs ... 60 secs    | less than a minute   |
+   * | 60 secs ... 90 secs    | 1 minute             |
+   *
+   * @param {Date|Number} date - the date
+   * @param {Date|Number} baseDate - the date to compare with
+   * @param {Object} [options] - an object with options.
+   * @param {Boolean} [options.includeSeconds=false] - distances less than a minute are more detailed
+   * @param {Boolean} [options.addSuffix=false] - result indicates if the second date is earlier or later than the first
+   * @param {Locale} [options.locale=defaultLocale] - the locale object. See [Locale]{@link https://date-fns.org/docs/Locale}
+   * @returns {String} the distance in words
+   * @throws {TypeError} 2 arguments required
+   * @throws {RangeError} `date` must not be Invalid Date
+   * @throws {RangeError} `baseDate` must not be Invalid Date
+   * @throws {RangeError} `options.locale` must contain `formatDistance` property
+   *
+   * @example
+   * // What is the distance between 2 July 2014 and 1 January 2015?
+   * const result = formatDistance(new Date(2014, 6, 2), new Date(2015, 0, 1))
+   * //=> '6 months'
+   *
+   * @example
+   * // What is the distance between 1 January 2015 00:00:15
+   * // and 1 January 2015 00:00:00, including seconds?
+   * const result = formatDistance(
+   *   new Date(2015, 0, 1, 0, 0, 15),
+   *   new Date(2015, 0, 1, 0, 0, 0),
+   *   { includeSeconds: true }
+   * )
+   * //=> 'less than 20 seconds'
+   *
+   * @example
+   * // What is the distance from 1 January 2016
+   * // to 1 January 2015, with a suffix?
+   * const result = formatDistance(new Date(2015, 0, 1), new Date(2016, 0, 1), {
+   *   addSuffix: true
+   * })
+   * //=> 'about 1 year ago'
+   *
+   * @example
+   * // What is the distance between 1 August 2016 and 1 January 2015 in Esperanto?
+   * import { eoLocale } from 'date-fns/locale/eo'
+   * const result = formatDistance(new Date(2016, 7, 1), new Date(2015, 0, 1), {
+   *   locale: eoLocale
+   * })
+   * //=> 'pli ol 1 jaro'
+   */
+
+  function formatDistance$2(dirtyDate, dirtyBaseDate, options) {
+    var _ref, _options$locale;
+    requiredArgs$2(2, arguments);
+    var defaultOptions = getDefaultOptions();
+    var locale = (_ref = (_options$locale = options === null || options === void 0 ? void 0 : options.locale) !== null && _options$locale !== void 0 ? _options$locale : defaultOptions.locale) !== null && _ref !== void 0 ? _ref : defaultLocale;
+    if (!locale.formatDistance) {
+      throw new RangeError('locale must contain formatDistance property');
+    }
+    var comparison = compareAsc(dirtyDate, dirtyBaseDate);
+    if (isNaN(comparison)) {
+      throw new RangeError('Invalid time value');
+    }
+    var localizeOptions = assign(cloneObject(options), {
+      addSuffix: Boolean(options === null || options === void 0 ? void 0 : options.addSuffix),
+      comparison: comparison
+    });
+    var dateLeft;
+    var dateRight;
+    if (comparison > 0) {
+      dateLeft = toDate(dirtyBaseDate);
+      dateRight = toDate(dirtyDate);
+    } else {
+      dateLeft = toDate(dirtyDate);
+      dateRight = toDate(dirtyBaseDate);
+    }
+    var seconds = differenceInSeconds(dateRight, dateLeft);
+    var offsetInSeconds = (getTimezoneOffsetInMilliseconds$2(dateRight) - getTimezoneOffsetInMilliseconds$2(dateLeft)) / 1000;
+    var minutes = Math.round((seconds - offsetInSeconds) / 60);
+    var months;
+
+    // 0 up to 2 mins
+    if (minutes < 2) {
+      if (options !== null && options !== void 0 && options.includeSeconds) {
+        if (seconds < 5) {
+          return locale.formatDistance('lessThanXSeconds', 5, localizeOptions);
+        } else if (seconds < 10) {
+          return locale.formatDistance('lessThanXSeconds', 10, localizeOptions);
+        } else if (seconds < 20) {
+          return locale.formatDistance('lessThanXSeconds', 20, localizeOptions);
+        } else if (seconds < 40) {
+          return locale.formatDistance('halfAMinute', 0, localizeOptions);
+        } else if (seconds < 60) {
+          return locale.formatDistance('lessThanXMinutes', 1, localizeOptions);
+        } else {
+          return locale.formatDistance('xMinutes', 1, localizeOptions);
+        }
+      } else {
+        if (minutes === 0) {
+          return locale.formatDistance('lessThanXMinutes', 1, localizeOptions);
+        } else {
+          return locale.formatDistance('xMinutes', minutes, localizeOptions);
+        }
+      }
+
+      // 2 mins up to 0.75 hrs
+    } else if (minutes < 45) {
+      return locale.formatDistance('xMinutes', minutes, localizeOptions);
+
+      // 0.75 hrs up to 1.5 hrs
+    } else if (minutes < 90) {
+      return locale.formatDistance('aboutXHours', 1, localizeOptions);
+
+      // 1.5 hrs up to 24 hrs
+    } else if (minutes < MINUTES_IN_DAY$1) {
+      var hours = Math.round(minutes / 60);
+      return locale.formatDistance('aboutXHours', hours, localizeOptions);
+
+      // 1 day up to 1.75 days
+    } else if (minutes < MINUTES_IN_ALMOST_TWO_DAYS) {
+      return locale.formatDistance('xDays', 1, localizeOptions);
+
+      // 1.75 days up to 30 days
+    } else if (minutes < MINUTES_IN_MONTH$1) {
+      var days = Math.round(minutes / MINUTES_IN_DAY$1);
+      return locale.formatDistance('xDays', days, localizeOptions);
+
+      // 1 month up to 2 months
+    } else if (minutes < MINUTES_IN_TWO_MONTHS) {
+      months = Math.round(minutes / MINUTES_IN_MONTH$1);
+      return locale.formatDistance('aboutXMonths', months, localizeOptions);
+    }
+    months = differenceInMonths(dateRight, dateLeft);
+
+    // 2 months up to 12 months
+    if (months < 12) {
+      var nearestMonth = Math.round(minutes / MINUTES_IN_MONTH$1);
+      return locale.formatDistance('xMonths', nearestMonth, localizeOptions);
+
+      // 1 year up to max Date
+    } else {
+      var monthsSinceStartOfYear = months % 12;
+      var years = Math.floor(months / 12);
+
+      // N years up to 1 years 3 months
+      if (monthsSinceStartOfYear < 3) {
+        return locale.formatDistance('aboutXYears', years, localizeOptions);
+
+        // N years 3 months up to N years 9 months
+      } else if (monthsSinceStartOfYear < 9) {
+        return locale.formatDistance('overXYears', years, localizeOptions);
+
+        // N years 9 months up to N year 12 months
+      } else {
+        return locale.formatDistance('almostXYears', years + 1, localizeOptions);
+      }
+    }
   }
 
   var MILLISECONDS_IN_MINUTE = 1000 * 60;
   var MINUTES_IN_DAY = 60 * 24;
   var MINUTES_IN_MONTH = MINUTES_IN_DAY * 30;
   var MINUTES_IN_YEAR = MINUTES_IN_DAY * 365;
+
   /**
    * @name formatDistanceStrict
    * @category Common Helpers
@@ -3527,75 +3424,6 @@ var dateFns = (function (exports) {
    * | 1 ... 29 days          | [1..29] days        |
    * | 1 ... 11 months        | [1..11] months      |
    * | 1 ... N years          | [1..N]  years       |
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
-   * - The function was renamed from `distanceInWordsStrict` to `formatDistanceStrict`
-   *   to make its name consistent with `format` and `formatRelative`.
-   *
-   * - The order of arguments is swapped to make the function
-   *   consistent with `differenceIn...` functions.
-   *
-   *   ```javascript
-   *   // Before v2.0.0
-   *
-   *   distanceInWordsStrict(
-   *     new Date(2015, 0, 2),
-   *     new Date(2014, 6, 2)
-   *   ) //=> '6 months'
-   *
-   *   // v2.0.0 onward
-   *
-   *   formatDistanceStrict(
-   *     new Date(2014, 6, 2),
-   *     new Date(2015, 0, 2)
-   *   ) //=> '6 months'
-   *   ```
-   *
-   * - `partialMethod` option is renamed to `roundingMethod`.
-   *
-   *   ```javascript
-   *   // Before v2.0.0
-   *
-   *   distanceInWordsStrict(
-   *     new Date(1986, 3, 4, 10, 32, 0),
-   *     new Date(1986, 3, 4, 10, 33, 1),
-   *     { partialMethod: 'ceil' }
-   *   ) //=> '2 minutes'
-   *
-   *   // v2.0.0 onward
-   *
-   *   formatDistanceStrict(
-   *     new Date(1986, 3, 4, 10, 33, 1),
-   *     new Date(1986, 3, 4, 10, 32, 0),
-   *     { roundingMethod: 'ceil' }
-   *   ) //=> '2 minutes'
-   *   ```
-   *
-   * - If `roundingMethod` is not specified, it now defaults to `round` instead of `floor`.
-   *
-   * - `unit` option now accepts one of the strings:
-   *   'second', 'minute', 'hour', 'day', 'month' or 'year' instead of 's', 'm', 'h', 'd', 'M' or 'Y'
-   *
-   *   ```javascript
-   *   // Before v2.0.0
-   *
-   *   distanceInWordsStrict(
-   *     new Date(1986, 3, 4, 10, 32, 0),
-   *     new Date(1986, 3, 4, 10, 33, 1),
-   *     { unit: 'm' }
-   *   )
-   *
-   *   // v2.0.0 onward
-   *
-   *   formatDistanceStrict(
-   *     new Date(1986, 3, 4, 10, 33, 1),
-   *     new Date(1986, 3, 4, 10, 32, 0),
-   *     { unit: 'minute' }
-   *   )
-   *   ```
    *
    * @param {Date|Number} date - the date
    * @param {Date|Number} baseDate - the date to compare with
@@ -3660,27 +3488,24 @@ var dateFns = (function (exports) {
    * //=> '1 jaro'
    */
 
-  function formatDistanceStrict(dirtyDate, dirtyBaseDate) {
-    var options = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : {};
+  function formatDistanceStrict(dirtyDate, dirtyBaseDate, options) {
+    var _ref, _options$locale, _options$roundingMeth;
     requiredArgs$2(2, arguments);
-    var locale = options.locale || defaultLocale;
-
+    var defaultOptions = getDefaultOptions();
+    var locale = (_ref = (_options$locale = options === null || options === void 0 ? void 0 : options.locale) !== null && _options$locale !== void 0 ? _options$locale : defaultOptions.locale) !== null && _ref !== void 0 ? _ref : defaultLocale;
     if (!locale.formatDistance) {
       throw new RangeError('locale must contain localize.formatDistance property');
     }
-
     var comparison = compareAsc(dirtyDate, dirtyBaseDate);
-
     if (isNaN(comparison)) {
       throw new RangeError('Invalid time value');
     }
-
-    var localizeOptions = cloneObject(options);
-    localizeOptions.addSuffix = Boolean(options.addSuffix);
-    localizeOptions.comparison = comparison;
+    var localizeOptions = assign(cloneObject(options), {
+      addSuffix: Boolean(options === null || options === void 0 ? void 0 : options.addSuffix),
+      comparison: comparison
+    });
     var dateLeft;
     var dateRight;
-
     if (comparison > 0) {
       dateLeft = toDate(dirtyBaseDate);
       dateRight = toDate(dirtyDate);
@@ -3688,10 +3513,8 @@ var dateFns = (function (exports) {
       dateLeft = toDate(dirtyDate);
       dateRight = toDate(dirtyBaseDate);
     }
-
-    var roundingMethod = options.roundingMethod == null ? 'round' : String(options.roundingMethod);
+    var roundingMethod = String((_options$roundingMeth = options === null || options === void 0 ? void 0 : options.roundingMethod) !== null && _options$roundingMeth !== void 0 ? _options$roundingMeth : 'round');
     var roundingMethodFn;
-
     if (roundingMethod === 'floor') {
       roundingMethodFn = Math.floor;
     } else if (roundingMethod === 'ceil') {
@@ -3701,16 +3524,16 @@ var dateFns = (function (exports) {
     } else {
       throw new RangeError("roundingMethod must be 'floor', 'ceil' or 'round'");
     }
-
     var milliseconds = dateRight.getTime() - dateLeft.getTime();
     var minutes = milliseconds / MILLISECONDS_IN_MINUTE;
-    var timezoneOffset = getTimezoneOffsetInMilliseconds$2(dateRight) - getTimezoneOffsetInMilliseconds$2(dateLeft); // Use DST-normalized difference in minutes for years, months and days;
+    var timezoneOffset = getTimezoneOffsetInMilliseconds$2(dateRight) - getTimezoneOffsetInMilliseconds$2(dateLeft);
+
+    // Use DST-normalized difference in minutes for years, months and days;
     // use regular difference in minutes for hours, minutes and seconds.
-
     var dstNormalizedMinutes = (milliseconds - timezoneOffset) / MILLISECONDS_IN_MINUTE;
+    var defaultUnit = options === null || options === void 0 ? void 0 : options.unit;
     var unit;
-
-    if (options.unit == null) {
+    if (!defaultUnit) {
       if (minutes < 1) {
         unit = 'second';
       } else if (minutes < 60) {
@@ -3725,34 +3548,44 @@ var dateFns = (function (exports) {
         unit = 'year';
       }
     } else {
-      unit = String(options.unit);
-    } // 0 up to 60 seconds
+      unit = String(defaultUnit);
+    }
 
-
+    // 0 up to 60 seconds
     if (unit === 'second') {
       var seconds = roundingMethodFn(milliseconds / 1000);
-      return locale.formatDistance('xSeconds', seconds, localizeOptions); // 1 up to 60 mins
+      return locale.formatDistance('xSeconds', seconds, localizeOptions);
+
+      // 1 up to 60 mins
     } else if (unit === 'minute') {
       var roundedMinutes = roundingMethodFn(minutes);
-      return locale.formatDistance('xMinutes', roundedMinutes, localizeOptions); // 1 up to 24 hours
+      return locale.formatDistance('xMinutes', roundedMinutes, localizeOptions);
+
+      // 1 up to 24 hours
     } else if (unit === 'hour') {
       var hours = roundingMethodFn(minutes / 60);
-      return locale.formatDistance('xHours', hours, localizeOptions); // 1 up to 30 days
+      return locale.formatDistance('xHours', hours, localizeOptions);
+
+      // 1 up to 30 days
     } else if (unit === 'day') {
       var days = roundingMethodFn(dstNormalizedMinutes / MINUTES_IN_DAY);
-      return locale.formatDistance('xDays', days, localizeOptions); // 1 up to 12 months
+      return locale.formatDistance('xDays', days, localizeOptions);
+
+      // 1 up to 12 months
     } else if (unit === 'month') {
       var months = roundingMethodFn(dstNormalizedMinutes / MINUTES_IN_MONTH);
-      return months === 12 && options.unit !== 'month' ? locale.formatDistance('xYears', 1, localizeOptions) : locale.formatDistance('xMonths', months, localizeOptions); // 1 year up to max Date
+      return months === 12 && defaultUnit !== 'month' ? locale.formatDistance('xYears', 1, localizeOptions) : locale.formatDistance('xMonths', months, localizeOptions);
+
+      // 1 year up to max Date
     } else if (unit === 'year') {
       var years = roundingMethodFn(dstNormalizedMinutes / MINUTES_IN_YEAR);
       return locale.formatDistance('xYears', years, localizeOptions);
     }
-
     throw new RangeError("unit must be 'second', 'minute', 'hour', 'day', 'month' or 'year'");
   }
 
   var defaultFormat = ['years', 'months', 'weeks', 'days', 'hours', 'minutes', 'seconds'];
+
   /**
    * @name formatDuration
    * @category Common Helpers
@@ -3763,9 +3596,8 @@ var dateFns = (function (exports) {
    *
    * @param {Duration} duration - the duration to format
    * @param {Object} [options] - an object with options.
-
    * @param {string[]} [options.format=['years', 'months', 'weeks', 'days', 'hours', 'minutes', 'seconds']] - the array of units to format
-   * @param {boolean} [options.zero=false] - should be zeros be included in the output?
+   * @param {boolean} [options.zero=false] - should zeros be included in the output?
    * @param {string} [options.delimiter=' '] - delimiter string
    * @param {Locale} [options.locale=defaultLocale] - the locale object. See [Locale]{@link https://date-fns.org/docs/Locale}
    * @returns {string} the formatted date string
@@ -3782,7 +3614,7 @@ var dateFns = (function (exports) {
    *   minutes: 9,
    *   seconds: 30
    * })
-   * //=> '2 years 9 months 1 week 7 days 5 hours 9 minutes 30 seconds
+   * //=> '2 years 9 months 1 week 7 days 5 hours 9 minutes 30 seconds'
    *
    * @example
    * // Format partial duration
@@ -3816,22 +3648,28 @@ var dateFns = (function (exports) {
    * formatDuration({ years: 2, months: 9, weeks: 3 }, { delimiter: ', ' })
    * //=> '2 years, 9 months, 3 weeks'
    */
-
   function formatDuration(duration, options) {
+    var _ref, _options$locale, _options$format, _options$zero, _options$delimiter;
     if (arguments.length < 1) {
       throw new TypeError("1 argument required, but only ".concat(arguments.length, " present"));
     }
-
-    var format = (options === null || options === void 0 ? void 0 : options.format) || defaultFormat;
-    var locale = (options === null || options === void 0 ? void 0 : options.locale) || defaultLocale;
-    var zero = (options === null || options === void 0 ? void 0 : options.zero) || false;
-    var delimiter = (options === null || options === void 0 ? void 0 : options.delimiter) || ' ';
+    var defaultOptions = getDefaultOptions();
+    var locale = (_ref = (_options$locale = options === null || options === void 0 ? void 0 : options.locale) !== null && _options$locale !== void 0 ? _options$locale : defaultOptions.locale) !== null && _ref !== void 0 ? _ref : defaultLocale;
+    var format = (_options$format = options === null || options === void 0 ? void 0 : options.format) !== null && _options$format !== void 0 ? _options$format : defaultFormat;
+    var zero = (_options$zero = options === null || options === void 0 ? void 0 : options.zero) !== null && _options$zero !== void 0 ? _options$zero : false;
+    var delimiter = (_options$delimiter = options === null || options === void 0 ? void 0 : options.delimiter) !== null && _options$delimiter !== void 0 ? _options$delimiter : ' ';
+    if (!locale.formatDistance) {
+      return '';
+    }
     var result = format.reduce(function (acc, unit) {
       var token = "x".concat(unit.replace(/(^.)/, function (m) {
         return m.toUpperCase();
       }));
-      var addChunk = typeof duration[unit] === 'number' && (zero || duration[unit]);
-      return addChunk ? acc.concat(locale.formatDistance(token, duration[unit])) : acc;
+      var value = duration[unit];
+      if (typeof value === 'number' && (zero || duration[unit])) {
+        return acc.concat(locale.formatDistance(token, value));
+      }
+      return acc;
     }, []).join(delimiter);
     return result;
   }
@@ -3839,7 +3677,7 @@ var dateFns = (function (exports) {
   /**
    * @name formatISO
    * @category Common Helpers
-   * @summary Format the date according to the ISO 8601 standard (http://support.sas.com/documentation/cdl/en/lrdict/64316/HTML/default/viewer.htm#a003169814.htm).
+   * @summary Format the date according to the ISO 8601 standard (https://support.sas.com/documentation/cdl/en/lrdict/64316/HTML/default/viewer.htm#a003169814.htm).
    *
    * @description
    * Return the formatted date string in ISO 8601 format. Options may be passed to control the parts and notations of the date.
@@ -3847,20 +3685,20 @@ var dateFns = (function (exports) {
    * @param {Date|Number} date - the original date
    * @param {Object} [options] - an object with options.
    * @param {'extended'|'basic'} [options.format='extended'] - if 'basic', hide delimiters between date and time values.
-   * @param {'complete'|'date'|'time'} [options.representation='complete'] - format date, time with time zone, or both.
-   * @returns {String} the formatted date string
+   * @param {'complete'|'date'|'time'} [options.representation='complete'] - format date, time with local time zone, or both.
+   * @returns {String} the formatted date string (in local time zone)
    * @throws {TypeError} 1 argument required
    * @throws {RangeError} `date` must not be Invalid Date
    * @throws {RangeError} `options.format` must be 'extended' or 'basic'
-   * @throws {RangeError} `options.represenation` must be 'date', 'time' or 'complete'
+   * @throws {RangeError} `options.representation` must be 'date', 'time' or 'complete'
    *
    * @example
-   * // Represent 18 September 2019 in ISO 8601 format (UTC):
+   * // Represent 18 September 2019 in ISO 8601 format (local time zone is UTC):
    * const result = formatISO(new Date(2019, 8, 18, 19, 0, 52))
    * //=> '2019-09-18T19:00:52Z'
    *
    * @example
-   * // Represent 18 September 2019 in ISO 8601, short format (UTC):
+   * // Represent 18 September 2019 in ISO 8601, short format (local time zone is UTC):
    * const result = formatISO(new Date(2019, 8, 18, 19, 0, 52), { format: 'basic' })
    * //=> '20190918T190052'
    *
@@ -3870,74 +3708,67 @@ var dateFns = (function (exports) {
    * //=> '2019-09-18'
    *
    * @example
-   * // Represent 18 September 2019 in ISO 8601 format, time only (UTC):
+   * // Represent 18 September 2019 in ISO 8601 format, time only (local time zone is UTC):
    * const result = formatISO(new Date(2019, 8, 18, 19, 0, 52), { representation: 'time' })
    * //=> '19:00:52Z'
    */
-
-  function formatISO(dirtyDate, dirtyOptions) {
-    if (arguments.length < 1) {
-      throw new TypeError("1 argument required, but only ".concat(arguments.length, " present"));
-    }
-
-    var originalDate = toDate(dirtyDate);
-
-    if (!isValid(originalDate)) {
+  function formatISO(date, options) {
+    var _options$format, _options$representati;
+    requiredArgs$2(1, arguments);
+    var originalDate = toDate(date);
+    if (isNaN(originalDate.getTime())) {
       throw new RangeError('Invalid time value');
     }
-
-    var options = dirtyOptions || {};
-    var format = options.format == null ? 'extended' : String(options.format);
-    var representation = options.representation == null ? 'complete' : String(options.representation);
-
+    var format = String((_options$format = options === null || options === void 0 ? void 0 : options.format) !== null && _options$format !== void 0 ? _options$format : 'extended');
+    var representation = String((_options$representati = options === null || options === void 0 ? void 0 : options.representation) !== null && _options$representati !== void 0 ? _options$representati : 'complete');
     if (format !== 'extended' && format !== 'basic') {
       throw new RangeError("format must be 'extended' or 'basic'");
     }
-
     if (representation !== 'date' && representation !== 'time' && representation !== 'complete') {
       throw new RangeError("representation must be 'date', 'time', or 'complete'");
     }
-
     var result = '';
     var tzOffset = '';
     var dateDelimiter = format === 'extended' ? '-' : '';
-    var timeDelimiter = format === 'extended' ? ':' : ''; // Representation is either 'date' or 'complete'
+    var timeDelimiter = format === 'extended' ? ':' : '';
 
+    // Representation is either 'date' or 'complete'
     if (representation !== 'time') {
       var day = addLeadingZeros(originalDate.getDate(), 2);
       var month = addLeadingZeros(originalDate.getMonth() + 1, 2);
-      var year = addLeadingZeros(originalDate.getFullYear(), 4); // yyyyMMdd or yyyy-MM-dd.
+      var year = addLeadingZeros(originalDate.getFullYear(), 4);
 
+      // yyyyMMdd or yyyy-MM-dd.
       result = "".concat(year).concat(dateDelimiter).concat(month).concat(dateDelimiter).concat(day);
-    } // Representation is either 'time' or 'complete'
+    }
 
-
+    // Representation is either 'time' or 'complete'
     if (representation !== 'date') {
       // Add the timezone.
       var offset = originalDate.getTimezoneOffset();
-
       if (offset !== 0) {
         var absoluteOffset = Math.abs(offset);
         var hourOffset = addLeadingZeros(Math.floor(absoluteOffset / 60), 2);
-        var minuteOffset = addLeadingZeros(absoluteOffset % 60, 2); // If less than 0, the sign is +, because it is ahead of time.
-
+        var minuteOffset = addLeadingZeros(absoluteOffset % 60, 2);
+        // If less than 0, the sign is +, because it is ahead of time.
         var sign = offset < 0 ? '+' : '-';
         tzOffset = "".concat(sign).concat(hourOffset, ":").concat(minuteOffset);
       } else {
         tzOffset = 'Z';
       }
-
       var hour = addLeadingZeros(originalDate.getHours(), 2);
       var minute = addLeadingZeros(originalDate.getMinutes(), 2);
-      var second = addLeadingZeros(originalDate.getSeconds(), 2); // If there's also date, separate it with time with 'T'
+      var second = addLeadingZeros(originalDate.getSeconds(), 2);
 
-      var separator = result === '' ? '' : 'T'; // Creates a time string consisting of hour, minute, and second, separated by delimiters, if defined.
+      // If there's also date, separate it with time with 'T'
+      var separator = result === '' ? '' : 'T';
 
-      var time = [hour, minute, second].join(timeDelimiter); // HHmmss or HH:mm:ss.
+      // Creates a time string consisting of hour, minute, and second, separated by delimiters, if defined.
+      var time = [hour, minute, second].join(timeDelimiter);
 
+      // HHmmss or HH:mm:ss.
       result = "".concat(result).concat(separator).concat(time).concat(tzOffset);
     }
-
     return result;
   }
 
@@ -3958,10 +3789,6 @@ var dateFns = (function (exports) {
    * | Next 6 days               | Sunday at 04:30 AM        |
    * | Other                     | 12/31/2017                |
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} date - the date to format
    * @param {Date|Number} baseDate - the date to compare with
    * @param {Object} [options] - an object with options.
@@ -3981,37 +3808,28 @@ var dateFns = (function (exports) {
    * const result = formatRelative(addDays(new Date(), -6), new Date())
    * //=> "last Thursday at 12:45 AM"
    */
-  function formatRelative(dirtyDate, dirtyBaseDate, dirtyOptions) {
+  function formatRelative$2(dirtyDate, dirtyBaseDate, options) {
+    var _ref, _options$locale, _ref2, _ref3, _ref4, _options$weekStartsOn, _options$locale2, _options$locale2$opti, _defaultOptions$local, _defaultOptions$local2;
     requiredArgs$2(2, arguments);
     var date = toDate(dirtyDate);
     var baseDate = toDate(dirtyBaseDate);
-
-    var _ref = dirtyOptions || {},
-        _ref$locale = _ref.locale,
-        locale = _ref$locale === void 0 ? defaultLocale : _ref$locale,
-        _ref$weekStartsOn = _ref.weekStartsOn,
-        weekStartsOn = _ref$weekStartsOn === void 0 ? 0 : _ref$weekStartsOn;
-
+    var defaultOptions = getDefaultOptions();
+    var locale = (_ref = (_options$locale = options === null || options === void 0 ? void 0 : options.locale) !== null && _options$locale !== void 0 ? _options$locale : defaultOptions.locale) !== null && _ref !== void 0 ? _ref : defaultLocale;
+    var weekStartsOn = toInteger$2((_ref2 = (_ref3 = (_ref4 = (_options$weekStartsOn = options === null || options === void 0 ? void 0 : options.weekStartsOn) !== null && _options$weekStartsOn !== void 0 ? _options$weekStartsOn : options === null || options === void 0 ? void 0 : (_options$locale2 = options.locale) === null || _options$locale2 === void 0 ? void 0 : (_options$locale2$opti = _options$locale2.options) === null || _options$locale2$opti === void 0 ? void 0 : _options$locale2$opti.weekStartsOn) !== null && _ref4 !== void 0 ? _ref4 : defaultOptions.weekStartsOn) !== null && _ref3 !== void 0 ? _ref3 : (_defaultOptions$local = defaultOptions.locale) === null || _defaultOptions$local === void 0 ? void 0 : (_defaultOptions$local2 = _defaultOptions$local.options) === null || _defaultOptions$local2 === void 0 ? void 0 : _defaultOptions$local2.weekStartsOn) !== null && _ref2 !== void 0 ? _ref2 : 0);
     if (!locale.localize) {
       throw new RangeError('locale must contain localize property');
     }
-
     if (!locale.formatLong) {
       throw new RangeError('locale must contain formatLong property');
     }
-
     if (!locale.formatRelative) {
       throw new RangeError('locale must contain formatRelative property');
     }
-
     var diff = differenceInCalendarDays(date, baseDate);
-
     if (isNaN(diff)) {
       throw new RangeError('Invalid time value');
     }
-
     var token;
-
     if (diff < -6) {
       token = 'other';
     } else if (diff < -1) {
@@ -4027,7 +3845,6 @@ var dateFns = (function (exports) {
     } else {
       token = 'other';
     }
-
     var utcDate = subMilliseconds$1(date, getTimezoneOffsetInMilliseconds$2(date));
     var utcBaseDate = subMilliseconds$1(baseDate, getTimezoneOffsetInMilliseconds$2(baseDate));
     var formatStr = locale.formatRelative(token, utcDate, utcBaseDate, {
@@ -4048,10 +3865,6 @@ var dateFns = (function (exports) {
    * @description
    * Get the day of the year of the given date.
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} date - the given date
    * @returns {Number} the day of year
    * @throws {TypeError} 1 argument required
@@ -4061,7 +3874,6 @@ var dateFns = (function (exports) {
    * const result = getDayOfYear(new Date(2014, 6, 2))
    * //=> 183
    */
-
   function getDayOfYear(dirtyDate) {
     requiredArgs$2(1, arguments);
     var date = toDate(dirtyDate);
@@ -4078,10 +3890,6 @@ var dateFns = (function (exports) {
    * @description
    * Get the hours of the given date.
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} date - the given date
    * @returns {Number} the hours
    * @throws {TypeError} 1 argument required
@@ -4091,12 +3899,221 @@ var dateFns = (function (exports) {
    * const result = getHours(new Date(2012, 1, 29, 11, 45))
    * //=> 11
    */
-
   function getHours$1(dirtyDate) {
     requiredArgs$2(1, arguments);
     var date = toDate(dirtyDate);
     var hours = date.getHours();
     return hours;
+  }
+
+  /**
+   * @name intervalToDuration
+   * @category Common Helpers
+   * @summary Convert interval to duration
+   *
+   * @description
+   * Convert a interval object to a duration object.
+   *
+   * @param {Interval} interval - the interval to convert to duration
+   *
+   * @returns {Duration} The duration Object
+   * @throws {TypeError} Requires 2 arguments
+   * @throws {RangeError} `start` must not be Invalid Date
+   * @throws {RangeError} `end` must not be Invalid Date
+   *
+   * @example
+   * // Get the duration between January 15, 1929 and April 4, 1968.
+   * intervalToDuration({
+   *   start: new Date(1929, 0, 15, 12, 0, 0),
+   *   end: new Date(1968, 3, 4, 19, 5, 0)
+   * })
+   * // => { years: 39, months: 2, days: 20, hours: 7, minutes: 5, seconds: 0 }
+   */
+  function intervalToDuration(interval) {
+    requiredArgs$2(1, arguments);
+    var start = toDate(interval.start);
+    var end = toDate(interval.end);
+    if (isNaN(start.getTime())) throw new RangeError('Start Date is invalid');
+    if (isNaN(end.getTime())) throw new RangeError('End Date is invalid');
+    var duration = {};
+    duration.years = Math.abs(differenceInYears(end, start));
+    var sign = compareAsc(end, start);
+    var remainingMonths = add(start, {
+      years: sign * duration.years
+    });
+    duration.months = Math.abs(differenceInMonths(end, remainingMonths));
+    var remainingDays = add(remainingMonths, {
+      months: sign * duration.months
+    });
+    duration.days = Math.abs(differenceInDays(end, remainingDays));
+    var remainingHours = add(remainingDays, {
+      days: sign * duration.days
+    });
+    duration.hours = Math.abs(differenceInHours(end, remainingHours));
+    var remainingMinutes = add(remainingHours, {
+      hours: sign * duration.hours
+    });
+    duration.minutes = Math.abs(differenceInMinutes(end, remainingMinutes));
+    var remainingSeconds = add(remainingMinutes, {
+      minutes: sign * duration.minutes
+    });
+    duration.seconds = Math.abs(differenceInSeconds(end, remainingSeconds));
+    return duration;
+  }
+
+  /**
+   * @name isAfter
+   * @category Common Helpers
+   * @summary Is the first date after the second one?
+   *
+   * @description
+   * Is the first date after the second one?
+   *
+   * @param {Date|Number} date - the date that should be after the other one to return true
+   * @param {Date|Number} dateToCompare - the date to compare with
+   * @returns {Boolean} the first date is after the second date
+   * @throws {TypeError} 2 arguments required
+   *
+   * @example
+   * // Is 10 July 1989 after 11 February 1987?
+   * const result = isAfter(new Date(1989, 6, 10), new Date(1987, 1, 11))
+   * //=> true
+   */
+  function isAfter(dirtyDate, dirtyDateToCompare) {
+    requiredArgs$2(2, arguments);
+    var date = toDate(dirtyDate);
+    var dateToCompare = toDate(dirtyDateToCompare);
+    return date.getTime() > dateToCompare.getTime();
+  }
+
+  /**
+   * @name isBefore
+   * @category Common Helpers
+   * @summary Is the first date before the second one?
+   *
+   * @description
+   * Is the first date before the second one?
+   *
+   * @param {Date|Number} date - the date that should be before the other one to return true
+   * @param {Date|Number} dateToCompare - the date to compare with
+   * @returns {Boolean} the first date is before the second date
+   * @throws {TypeError} 2 arguments required
+   *
+   * @example
+   * // Is 10 July 1989 before 11 February 1987?
+   * const result = isBefore(new Date(1989, 6, 10), new Date(1987, 1, 11))
+   * //=> false
+   */
+  function isBefore(dirtyDate, dirtyDateToCompare) {
+    requiredArgs$2(2, arguments);
+    var date = toDate(dirtyDate);
+    var dateToCompare = toDate(dirtyDateToCompare);
+    return date.getTime() < dateToCompare.getTime();
+  }
+
+  /**
+   * @name isEqual
+   * @category Common Helpers
+   * @summary Are the given dates equal?
+   *
+   * @description
+   * Are the given dates equal?
+   *
+   * @param {Date|Number} dateLeft - the first date to compare
+   * @param {Date|Number} dateRight - the second date to compare
+   * @returns {Boolean} the dates are equal
+   * @throws {TypeError} 2 arguments required
+   *
+   * @example
+   * // Are 2 July 2014 06:30:45.000 and 2 July 2014 06:30:45.500 equal?
+   * const result = isEqual(
+   *   new Date(2014, 6, 2, 6, 30, 45, 0),
+   *   new Date(2014, 6, 2, 6, 30, 45, 500)
+   * )
+   * //=> false
+   */
+  function isEqual(dirtyLeftDate, dirtyRightDate) {
+    requiredArgs$2(2, arguments);
+    var dateLeft = toDate(dirtyLeftDate);
+    var dateRight = toDate(dirtyRightDate);
+    return dateLeft.getTime() === dateRight.getTime();
+  }
+
+  /**
+   * @name startOfHour
+   * @category Hour Helpers
+   * @summary Return the start of an hour for the given date.
+   *
+   * @description
+   * Return the start of an hour for the given date.
+   * The result will be in the local timezone.
+   *
+   * @param {Date|Number} date - the original date
+   * @returns {Date} the start of an hour
+   * @throws {TypeError} 1 argument required
+   *
+   * @example
+   * // The start of an hour for 2 September 2014 11:55:00:
+   * const result = startOfHour(new Date(2014, 8, 2, 11, 55))
+   * //=> Tue Sep 02 2014 11:00:00
+   */
+  function startOfHour$1(dirtyDate) {
+    requiredArgs$2(1, arguments);
+    var date = toDate(dirtyDate);
+    date.setMinutes(0, 0, 0);
+    return date;
+  }
+
+  /**
+   * @name isWithinInterval
+   * @category Interval Helpers
+   * @summary Is the given date within the interval?
+   *
+   * @description
+   * Is the given date within the interval? (Including start and end.)
+   *
+   * @param {Date|Number} date - the date to check
+   * @param {Interval} interval - the interval to check
+   * @returns {Boolean} the date is within the interval
+   * @throws {TypeError} 2 arguments required
+   * @throws {RangeError} The start of an interval cannot be after its end
+   * @throws {RangeError} Date in interval cannot be `Invalid Date`
+   *
+   * @example
+   * // For the date within the interval:
+   * isWithinInterval(new Date(2014, 0, 3), {
+   *   start: new Date(2014, 0, 1),
+   *   end: new Date(2014, 0, 7)
+   * })
+   * //=> true
+   *
+   * @example
+   * // For the date outside of the interval:
+   * isWithinInterval(new Date(2014, 0, 10), {
+   *   start: new Date(2014, 0, 1),
+   *   end: new Date(2014, 0, 7)
+   * })
+   * //=> false
+   *
+   * @example
+   * // For date equal to interval start:
+   * isWithinInterval(date, { start, end: date }) // => true
+   *
+   * @example
+   * // For date equal to interval end:
+   * isWithinInterval(date, { start: date, end }) // => true
+   */
+  function isWithinInterval(dirtyDate, interval) {
+    requiredArgs$2(2, arguments);
+    var time = toDate(dirtyDate).getTime();
+    var startTime = toDate(interval.start).getTime();
+    var endTime = toDate(interval.end).getTime();
+
+    // Throw an exception if start date is after end date or if any date is `Invalid Date`
+    if (!(startTime <= endTime)) {
+      throw new RangeError('Invalid interval');
+    }
+    return time >= startTime && time <= endTime;
   }
 
   /**
@@ -4106,10 +4123,6 @@ var dateFns = (function (exports) {
    *
    * @description
    * Subtract the specified number of days from the given date.
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
    *
    * @param {Date|Number} date - the date to be changed
    * @param {Number} amount - the amount of days to be subtracted. Positive decimals will be rounded using `Math.floor`, decimals less than zero will be rounded using `Math.ceil`.
@@ -4121,11 +4134,90 @@ var dateFns = (function (exports) {
    * const result = subDays(new Date(2014, 8, 1), 10)
    * //=> Fri Aug 22 2014 00:00:00
    */
-
   function subDays$1(dirtyDate, dirtyAmount) {
     requiredArgs$2(2, arguments);
     var amount = toInteger$2(dirtyAmount);
     return addDays$1(dirtyDate, -amount);
+  }
+
+  // Leap year occures every 4 years, except for years that are divisable by 100 and not divisable by 400.
+  // 1 mean year = (365+1/4-1/100+1/400) days = 365.2425 days
+  var daysInYear = 365.2425;
+
+  /**
+   * @name milliseconds
+   * @category Millisecond Helpers
+   * @summary
+   * Returns the number of milliseconds in the specified, years, months, weeks, days, hours, minutes and seconds.
+   *
+   * @description
+   * Returns the number of milliseconds in the specified, years, months, weeks, days, hours, minutes and seconds.
+   *
+   * One years equals 365.2425 days according to the formula:
+   *
+   * > Leap year occures every 4 years, except for years that are divisable by 100 and not divisable by 400.
+   * > 1 mean year = (365+1/4-1/100+1/400) days = 365.2425 days
+   *
+   * One month is a year divided by 12.
+   *
+   * @param {Duration} duration - the object with years, months, weeks, days, hours, minutes and seconds to be added. Positive decimals will be rounded using `Math.floor`, decimals less than zero will be rounded using `Math.ceil`.
+   * @returns {number} the milliseconds
+   * @throws {TypeError} 1 argument required
+   *
+   * @example
+   * // 1 year in milliseconds
+   * milliseconds({ years: 1 })
+   * //=> 31556952000
+   *
+   * // 3 months in milliseconds
+   * milliseconds({ months: 3 })
+   * //=> 7889238000
+   */
+  function milliseconds(_ref) {
+    var years = _ref.years,
+      months = _ref.months,
+      weeks = _ref.weeks,
+      days = _ref.days,
+      hours = _ref.hours,
+      minutes = _ref.minutes,
+      seconds = _ref.seconds;
+    requiredArgs$2(1, arguments);
+    var totalDays = 0;
+    if (years) totalDays += years * daysInYear;
+    if (months) totalDays += months * (daysInYear / 12);
+    if (weeks) totalDays += weeks * 7;
+    if (days) totalDays += days;
+    var totalSeconds = totalDays * 24 * 60 * 60;
+    if (hours) totalSeconds += hours * 60 * 60;
+    if (minutes) totalSeconds += minutes * 60;
+    if (seconds) totalSeconds += seconds;
+    return Math.round(totalSeconds * 1000);
+  }
+
+  /**
+   * @name setHours
+   * @category Hour Helpers
+   * @summary Set the hours to the given date.
+   *
+   * @description
+   * Set the hours to the given date.
+   *
+   * @param {Date|Number} date - the date to be changed
+   * @param {Number} hours - the hours of the new date
+   * @returns {Date} the new date with the hours set
+   * @throws {TypeError} 2 arguments required
+   *
+   * @example
+   * // Set 4 hours to 1 September 2014 11:30:00:
+   * const result = setHours(new Date(2014, 8, 1, 11, 30), 4)
+   * //=> Mon Sep 01 2014 04:30:00
+   */
+  function setHours$1(dirtyDate, dirtyHours) {
+    requiredArgs$2(2, arguments);
+    var date = toDate(dirtyDate);
+    var hours = toInteger$2(dirtyHours);
+    date.setHours(hours);
+    return date;
   }
 
   /**
@@ -4135,10 +4227,6 @@ var dateFns = (function (exports) {
    *
    * @description
    * Subtract the specified number of months from the given date.
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
    *
    * @param {Date|Number} date - the date to be changed
    * @param {Number} amount - the amount of months to be subtracted. Positive decimals will be rounded using `Math.floor`, decimals less than zero will be rounded using `Math.ceil`.
@@ -4150,7 +4238,6 @@ var dateFns = (function (exports) {
    * const result = subMonths(new Date(2015, 1, 1), 5)
    * //=> Mon Sep 01 2014 00:00:00
    */
-
   function subMonths(dirtyDate, dirtyAmount) {
     requiredArgs$2(2, arguments);
     var amount = toInteger$2(dirtyAmount);
@@ -4196,393 +4283,29 @@ var dateFns = (function (exports) {
    * })
    * //=> Mon Sep 1 2014 10:19:50
    */
-
   function sub(date, duration) {
     requiredArgs$2(2, arguments);
-    if (!duration || typeof duration !== 'object') return new Date(NaN);
+    if (!duration || _typeof(duration) !== 'object') return new Date(NaN);
     var years = duration.years ? toInteger$2(duration.years) : 0;
     var months = duration.months ? toInteger$2(duration.months) : 0;
     var weeks = duration.weeks ? toInteger$2(duration.weeks) : 0;
     var days = duration.days ? toInteger$2(duration.days) : 0;
     var hours = duration.hours ? toInteger$2(duration.hours) : 0;
     var minutes = duration.minutes ? toInteger$2(duration.minutes) : 0;
-    var seconds = duration.seconds ? toInteger$2(duration.seconds) : 0; // Subtract years and months
+    var seconds = duration.seconds ? toInteger$2(duration.seconds) : 0;
 
-    var dateWithoutMonths = subMonths(date, months + years * 12); // Subtract weeks and days
+    // Subtract years and months
+    var dateWithoutMonths = subMonths(date, months + years * 12);
 
-    var dateWithoutDays = subDays$1(dateWithoutMonths, days + weeks * 7); // Subtract hours, minutes and seconds
+    // Subtract weeks and days
+    var dateWithoutDays = subDays$1(dateWithoutMonths, days + weeks * 7);
 
+    // Subtract hours, minutes and seconds
     var minutestoSub = minutes + hours * 60;
     var secondstoSub = seconds + minutestoSub * 60;
     var mstoSub = secondstoSub * 1000;
     var finalDate = new Date(dateWithoutDays.getTime() - mstoSub);
     return finalDate;
-  }
-
-  /**
-   * @name intervalToDuration
-   * @category Common Helpers
-   * @summary Convert interval to duration
-   *
-   * @description
-   * Convert a interval object to a duration object.
-   *
-   * @param {Interval} interval - the interval to convert to duration
-   *
-   * @returns {Duration} The duration Object
-   * @throws {TypeError} Requires 2 arguments
-   * @throws {RangeError} `start` must not be Invalid Date
-   * @throws {RangeError} `end` must not be Invalid Date
-   *
-   * @example
-   * // Get the duration between January 15, 1929 and April 4, 1968.
-   * intervalToDuration({
-   *   start: new Date(1929, 0, 15, 12, 0, 0),
-   *   end: new Date(1968, 3, 4, 19, 5, 0)
-   * })
-   * // => { years: 39, months: 2, days: 20, hours: 7, minutes: 5, seconds: 0 }
-   */
-
-  function intervalToDuration(_ref) {
-    var start = _ref.start,
-        end = _ref.end;
-    requiredArgs$2(1, arguments);
-    var dateLeft = toDate(start);
-    var dateRight = toDate(end);
-
-    if (!isValid(dateLeft)) {
-      throw new RangeError('Start Date is invalid');
-    }
-
-    if (!isValid(dateRight)) {
-      throw new RangeError('End Date is invalid');
-    }
-
-    var duration = {
-      years: 0,
-      months: 0,
-      days: 0,
-      hours: 0,
-      minutes: 0,
-      seconds: 0
-    };
-    var sign = compareAsc(dateLeft, dateRight);
-    duration.years = Math.abs(differenceInYears(dateLeft, dateRight));
-    var remainingMonths = sub(dateLeft, {
-      years: sign * duration.years
-    });
-    duration.months = Math.abs(differenceInMonths(remainingMonths, dateRight));
-    var remainingDays = sub(remainingMonths, {
-      months: sign * duration.months
-    });
-    duration.days = Math.abs(differenceInDays(remainingDays, dateRight));
-    var remainingHours = sub(remainingDays, {
-      days: sign * duration.days
-    });
-    duration.hours = Math.abs(differenceInHours(remainingHours, dateRight));
-    var remainingMinutes = sub(remainingHours, {
-      hours: sign * duration.hours
-    });
-    duration.minutes = Math.abs(differenceInMinutes(remainingMinutes, dateRight));
-    var remainingSeconds = sub(remainingMinutes, {
-      minutes: sign * duration.minutes
-    });
-    duration.seconds = Math.abs(differenceInSeconds(remainingSeconds, dateRight));
-    return duration;
-  }
-
-  /**
-   * @name isAfter
-   * @category Common Helpers
-   * @summary Is the first date after the second one?
-   *
-   * @description
-   * Is the first date after the second one?
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
-   * @param {Date|Number} date - the date that should be after the other one to return true
-   * @param {Date|Number} dateToCompare - the date to compare with
-   * @returns {Boolean} the first date is after the second date
-   * @throws {TypeError} 2 arguments required
-   *
-   * @example
-   * // Is 10 July 1989 after 11 February 1987?
-   * var result = isAfter(new Date(1989, 6, 10), new Date(1987, 1, 11))
-   * //=> true
-   */
-
-  function isAfter(dirtyDate, dirtyDateToCompare) {
-    requiredArgs$2(2, arguments);
-    var date = toDate(dirtyDate);
-    var dateToCompare = toDate(dirtyDateToCompare);
-    return date.getTime() > dateToCompare.getTime();
-  }
-
-  /**
-   * @name isBefore
-   * @category Common Helpers
-   * @summary Is the first date before the second one?
-   *
-   * @description
-   * Is the first date before the second one?
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
-   * @param {Date|Number} date - the date that should be before the other one to return true
-   * @param {Date|Number} dateToCompare - the date to compare with
-   * @returns {Boolean} the first date is before the second date
-   * @throws {TypeError} 2 arguments required
-   *
-   * @example
-   * // Is 10 July 1989 before 11 February 1987?
-   * var result = isBefore(new Date(1989, 6, 10), new Date(1987, 1, 11))
-   * //=> false
-   */
-
-  function isBefore(dirtyDate, dirtyDateToCompare) {
-    requiredArgs$2(2, arguments);
-    var date = toDate(dirtyDate);
-    var dateToCompare = toDate(dirtyDateToCompare);
-    return date.getTime() < dateToCompare.getTime();
-  }
-
-  /**
-   * @name isEqual
-   * @category Common Helpers
-   * @summary Are the given dates equal?
-   *
-   * @description
-   * Are the given dates equal?
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
-   * @param {Date|Number} dateLeft - the first date to compare
-   * @param {Date|Number} dateRight - the second date to compare
-   * @returns {Boolean} the dates are equal
-   * @throws {TypeError} 2 arguments required
-   *
-   * @example
-   * // Are 2 July 2014 06:30:45.000 and 2 July 2014 06:30:45.500 equal?
-   * var result = isEqual(
-   *   new Date(2014, 6, 2, 6, 30, 45, 0),
-   *   new Date(2014, 6, 2, 6, 30, 45, 500)
-   * )
-   * //=> false
-   */
-
-  function isEqual(dirtyLeftDate, dirtyRightDate) {
-    requiredArgs$2(2, arguments);
-    var dateLeft = toDate(dirtyLeftDate);
-    var dateRight = toDate(dirtyRightDate);
-    return dateLeft.getTime() === dateRight.getTime();
-  }
-
-  /**
-   * @name startOfHour
-   * @category Hour Helpers
-   * @summary Return the start of an hour for the given date.
-   *
-   * @description
-   * Return the start of an hour for the given date.
-   * The result will be in the local timezone.
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
-   * @param {Date|Number} date - the original date
-   * @returns {Date} the start of an hour
-   * @throws {TypeError} 1 argument required
-   *
-   * @example
-   * // The start of an hour for 2 September 2014 11:55:00:
-   * const result = startOfHour(new Date(2014, 8, 2, 11, 55))
-   * //=> Tue Sep 02 2014 11:00:00
-   */
-
-  function startOfHour$1(dirtyDate) {
-    requiredArgs$2(1, arguments);
-    var date = toDate(dirtyDate);
-    date.setMinutes(0, 0, 0);
-    return date;
-  }
-
-  /**
-   * @name isWithinInterval
-   * @category Interval Helpers
-   * @summary Is the given date within the interval?
-   *
-   * @description
-   * Is the given date within the interval? (Including start and end.)
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
-   * - The function was renamed from `isWithinRange` to `isWithinInterval`.
-   *   This change was made to mirror the use of the word "interval" in standard ISO 8601:2004 terminology:
-   *
-   *   ```
-   *   2.1.3
-   *   time interval
-   *   part of the time axis limited by two instants
-   *   ```
-   *
-   *   Also, this function now accepts an object with `start` and `end` properties
-   *   instead of two arguments as an interval.
-   *   This function now throws `RangeError` if the start of the interval is after its end
-   *   or if any date in the interval is `Invalid Date`.
-   *
-   *   ```javascript
-   *   // Before v2.0.0
-   *
-   *   isWithinRange(
-   *     new Date(2014, 0, 3),
-   *     new Date(2014, 0, 1), new Date(2014, 0, 7)
-   *   )
-   *
-   *   // v2.0.0 onward
-   *
-   *   isWithinInterval(
-   *     new Date(2014, 0, 3),
-   *     { start: new Date(2014, 0, 1), end: new Date(2014, 0, 7) }
-   *   )
-   *   ```
-   *
-   * @param {Date|Number} date - the date to check
-   * @param {Interval} interval - the interval to check
-   * @returns {Boolean} the date is within the interval
-   * @throws {TypeError} 2 arguments required
-   * @throws {RangeError} The start of an interval cannot be after its end
-   * @throws {RangeError} Date in interval cannot be `Invalid Date`
-   *
-   * @example
-   * // For the date within the interval:
-   * isWithinInterval(new Date(2014, 0, 3), {
-   *   start: new Date(2014, 0, 1),
-   *   end: new Date(2014, 0, 7)
-   * })
-   * //=> true
-   *
-   * @example
-   * // For the date outside of the interval:
-   * isWithinInterval(new Date(2014, 0, 10), {
-   *   start: new Date(2014, 0, 1),
-   *   end: new Date(2014, 0, 7)
-   * })
-   * //=> false
-   *
-   * @example
-   * // For date equal to interval start:
-   * isWithinInterval(date, { start, end: date }) // => true
-   *
-   * @example
-   * // For date equal to interval end:
-   * isWithinInterval(date, { start: date, end }) // => true
-   */
-  function isWithinInterval(dirtyDate, interval) {
-    requiredArgs$2(2, arguments);
-    var time = toDate(dirtyDate).getTime();
-    var startTime = toDate(interval.start).getTime();
-    var endTime = toDate(interval.end).getTime(); // Throw an exception if start date is after end date or if any date is `Invalid Date`
-
-    if (!(startTime <= endTime)) {
-      throw new RangeError('Invalid interval');
-    }
-
-    return time >= startTime && time <= endTime;
-  }
-
-  // Leap year occures every 4 years, except for years that are divisable by 100 and not divisable by 400.
-  // 1 mean year = (365+1/4-1/100+1/400) days = 365.2425 days
-  var daysInYear = 365.2425;
-  /**
-   * @name milliseconds
-   * @category Millisecond Helpers
-   * @summary
-   * Returns the number of milliseconds in the specified, years, months, weeks, days, hours, minutes and seconds.
-   *
-   * @description
-   * Returns the number of milliseconds in the specified, years, months, weeks, days, hours, minutes and seconds.
-   *
-   * One years equals 365.2425 days according to the formula:
-   *
-   * > Leap year occures every 4 years, except for years that are divisable by 100 and not divisable by 400.
-   * > 1 mean year = (365+1/4-1/100+1/400) days = 365.2425 days
-   *
-   * One month is a year divided by 12.
-   *
-   * @param {Duration} duration - the object with years, months, weeks, days, hours, minutes and seconds to be added. Positive decimals will be rounded using `Math.floor`, decimals less than zero will be rounded using `Math.ceil`.
-   * @returns {number} the milliseconds
-   * @throws {TypeError} 1 argument required
-   *
-   * @example
-   * // 1 year in milliseconds
-   * milliseconds({ years: 1 })
-   * //=> 31556952000
-   *
-   * // 3 months in milliseconds
-   * milliseconds({ months: 3 })
-   * //=> 7889238000
-   */
-
-  function milliseconds(_ref) {
-    var years = _ref.years,
-        months = _ref.months,
-        weeks = _ref.weeks,
-        days = _ref.days,
-        hours = _ref.hours,
-        minutes = _ref.minutes,
-        seconds = _ref.seconds;
-    requiredArgs$2(1, arguments);
-    var totalDays = 0;
-    if (years) totalDays += years * daysInYear;
-    if (months) totalDays += months * (daysInYear / 12);
-    if (weeks) totalDays += weeks * 7;
-    if (days) totalDays += days;
-    var totalSeconds = totalDays * 24 * 60 * 60;
-    if (hours) totalSeconds += hours * 60 * 60;
-    if (minutes) totalSeconds += minutes * 60;
-    if (seconds) totalSeconds += seconds;
-    return Math.round(totalSeconds * 1000);
-  }
-
-  /**
-   * @name setHours
-   * @category Hour Helpers
-   * @summary Set the hours to the given date.
-   *
-   * @description
-   * Set the hours to the given date.
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
-   * @param {Date|Number} date - the date to be changed
-   * @param {Number} hours - the hours of the new date
-   * @returns {Date} the new date with the hours set
-   * @throws {TypeError} 2 arguments required
-   *
-   * @example
-   * // Set 4 hours to 1 September 2014 11:30:00:
-   * var result = setHours(new Date(2014, 8, 1, 11, 30), 4)
-   * //=> Mon Sep 01 2014 04:30:00
-   */
-
-  function setHours$1(dirtyDate, dirtyHours) {
-    requiredArgs$2(2, arguments);
-    var date = toDate(dirtyDate);
-    var hours = toInteger$2(dirtyHours);
-    date.setHours(hours);
-    return date;
   }
 
   /**
@@ -4592,10 +4315,6 @@ var dateFns = (function (exports) {
    *
    * @description
    * Subtract the specified number of hours from the given date.
-   *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
    *
    * @param {Date|Number} date - the date to be changed
    * @param {Number} amount - the amount of hours to be subtracted. Positive decimals will be rounded using `Math.floor`, decimals less than zero will be rounded using `Math.ceil`.
@@ -4607,7 +4326,6 @@ var dateFns = (function (exports) {
    * const result = subHours(new Date(2014, 6, 11, 1, 0), 2)
    * //=> Thu Jul 10 2014 23:00:00
    */
-
   function subHours$1(dirtyDate, dirtyAmount) {
     requiredArgs$2(2, arguments);
     var amount = toInteger$2(dirtyAmount);
@@ -4622,10 +4340,6 @@ var dateFns = (function (exports) {
    * @description
    * Subtract the specified number of minutes from the given date.
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} date - the date to be changed
    * @param {Number} amount - the amount of minutes to be subtracted. Positive decimals will be rounded using `Math.floor`, decimals less than zero will be rounded using `Math.ceil`.
    * @returns {Date} the new date with the minutes subtracted
@@ -4636,7 +4350,6 @@ var dateFns = (function (exports) {
    * const result = subMinutes(new Date(2014, 6, 10, 12, 0), 30)
    * //=> Thu Jul 10 2014 11:30:00
    */
-
   function subMinutes$1(dirtyDate, dirtyAmount) {
     requiredArgs$2(2, arguments);
     var amount = toInteger$2(dirtyAmount);
@@ -4651,10 +4364,6 @@ var dateFns = (function (exports) {
    * @description
    * Subtract the specified number of seconds from the given date.
    *
-   * ### v2.0.0 breaking changes:
-   *
-   * - [Changes that are common for the whole library](https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md#Common-Changes).
-   *
    * @param {Date|Number} date - the date to be changed
    * @param {Number} amount - the amount of seconds to be subtracted. Positive decimals will be rounded using `Math.floor`, decimals less than zero will be rounded using `Math.ceil`.
    * @returns {Date} the new date with the seconds subtracted
@@ -4665,12 +4374,417 @@ var dateFns = (function (exports) {
    * const result = subSeconds(new Date(2014, 6, 10, 12, 45, 0), 30)
    * //=> Thu Jul 10 2014 12:44:30
    */
-
   function subSeconds$1(dirtyDate, dirtyAmount) {
     requiredArgs$2(2, arguments);
     var amount = toInteger$2(dirtyAmount);
     return addSeconds$1(dirtyDate, -amount);
   }
+
+  var formatDistanceLocale = {
+    lessThanXSeconds: {
+      one: '不到 1 秒',
+      other: '不到 {{count}} 秒'
+    },
+    xSeconds: {
+      one: '1 秒',
+      other: '{{count}} 秒'
+    },
+    halfAMinute: '半分钟',
+    lessThanXMinutes: {
+      one: '不到 1 分钟',
+      other: '不到 {{count}} 分钟'
+    },
+    xMinutes: {
+      one: '1 分钟',
+      other: '{{count}} 分钟'
+    },
+    xHours: {
+      one: '1 小时',
+      other: '{{count}} 小时'
+    },
+    aboutXHours: {
+      one: '大约 1 小时',
+      other: '大约 {{count}} 小时'
+    },
+    xDays: {
+      one: '1 天',
+      other: '{{count}} 天'
+    },
+    aboutXWeeks: {
+      one: '大约 1 个星期',
+      other: '大约 {{count}} 个星期'
+    },
+    xWeeks: {
+      one: '1 个星期',
+      other: '{{count}} 个星期'
+    },
+    aboutXMonths: {
+      one: '大约 1 个月',
+      other: '大约 {{count}} 个月'
+    },
+    xMonths: {
+      one: '1 个月',
+      other: '{{count}} 个月'
+    },
+    aboutXYears: {
+      one: '大约 1 年',
+      other: '大约 {{count}} 年'
+    },
+    xYears: {
+      one: '1 年',
+      other: '{{count}} 年'
+    },
+    overXYears: {
+      one: '超过 1 年',
+      other: '超过 {{count}} 年'
+    },
+    almostXYears: {
+      one: '将近 1 年',
+      other: '将近 {{count}} 年'
+    }
+  };
+  var formatDistance = function formatDistance(token, count, options) {
+    var result;
+    var tokenValue = formatDistanceLocale[token];
+    if (typeof tokenValue === 'string') {
+      result = tokenValue;
+    } else if (count === 1) {
+      result = tokenValue.one;
+    } else {
+      result = tokenValue.other.replace('{{count}}', String(count));
+    }
+    if (options !== null && options !== void 0 && options.addSuffix) {
+      if (options.comparison && options.comparison > 0) {
+        return result + '内';
+      } else {
+        return result + '前';
+      }
+    }
+    return result;
+  };
+  var formatDistance$1 = formatDistance;
+
+  var dateFormats = {
+    full: "y'年'M'月'd'日' EEEE",
+    long: "y'年'M'月'd'日'",
+    medium: 'yyyy-MM-dd',
+    short: 'yy-MM-dd'
+  };
+  var timeFormats = {
+    full: 'zzzz a h:mm:ss',
+    long: 'z a h:mm:ss',
+    medium: 'a h:mm:ss',
+    short: 'a h:mm'
+  };
+  var dateTimeFormats = {
+    full: '{{date}} {{time}}',
+    long: '{{date}} {{time}}',
+    medium: '{{date}} {{time}}',
+    short: '{{date}} {{time}}'
+  };
+  var formatLong = {
+    date: buildFormatLongFn({
+      formats: dateFormats,
+      defaultWidth: 'full'
+    }),
+    time: buildFormatLongFn({
+      formats: timeFormats,
+      defaultWidth: 'full'
+    }),
+    dateTime: buildFormatLongFn({
+      formats: dateTimeFormats,
+      defaultWidth: 'full'
+    })
+  };
+  var formatLong$1 = formatLong;
+
+  function isSameUTCWeek(dirtyDateLeft, dirtyDateRight, options) {
+    requiredArgs$2(2, arguments);
+    var dateLeftStartOfWeek = startOfUTCWeek(dirtyDateLeft, options);
+    var dateRightStartOfWeek = startOfUTCWeek(dirtyDateRight, options);
+    return dateLeftStartOfWeek.getTime() === dateRightStartOfWeek.getTime();
+  }
+
+  function checkWeek(date, baseDate, options) {
+    var baseFormat = 'eeee p';
+    if (isSameUTCWeek(date, baseDate, options)) {
+      return baseFormat; // in same week
+    } else if (date.getTime() > baseDate.getTime()) {
+      return "'下个'" + baseFormat; // in next week
+    }
+
+    return "'上个'" + baseFormat; // in last week
+  }
+
+  var formatRelativeLocale = {
+    lastWeek: checkWeek,
+    // days before yesterday, maybe in this week or last week
+    yesterday: "'昨天' p",
+    today: "'今天' p",
+    tomorrow: "'明天' p",
+    nextWeek: checkWeek,
+    // days after tomorrow, maybe in this week or next week
+    other: 'PP p'
+  };
+  var formatRelative = function formatRelative(token, date, baseDate, options) {
+    var format = formatRelativeLocale[token];
+    if (typeof format === 'function') {
+      return format(date, baseDate, options);
+    }
+    return format;
+  };
+  var formatRelative$1 = formatRelative;
+
+  var eraValues = {
+    narrow: ['前', '公元'],
+    abbreviated: ['前', '公元'],
+    wide: ['公元前', '公元']
+  };
+  var quarterValues = {
+    narrow: ['1', '2', '3', '4'],
+    abbreviated: ['第一季', '第二季', '第三季', '第四季'],
+    wide: ['第一季度', '第二季度', '第三季度', '第四季度']
+  };
+  var monthValues = {
+    narrow: ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二'],
+    abbreviated: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
+    wide: ['一月', '二月', '三月', '四月', '五月', '六月', '七月', '八月', '九月', '十月', '十一月', '十二月']
+  };
+  var dayValues = {
+    narrow: ['日', '一', '二', '三', '四', '五', '六'],
+    short: ['日', '一', '二', '三', '四', '五', '六'],
+    abbreviated: ['周日', '周一', '周二', '周三', '周四', '周五', '周六'],
+    wide: ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六']
+  };
+  var dayPeriodValues = {
+    narrow: {
+      am: '上',
+      pm: '下',
+      midnight: '凌晨',
+      noon: '午',
+      morning: '早',
+      afternoon: '下午',
+      evening: '晚',
+      night: '夜'
+    },
+    abbreviated: {
+      am: '上午',
+      pm: '下午',
+      midnight: '凌晨',
+      noon: '中午',
+      morning: '早晨',
+      afternoon: '中午',
+      evening: '晚上',
+      night: '夜间'
+    },
+    wide: {
+      am: '上午',
+      pm: '下午',
+      midnight: '凌晨',
+      noon: '中午',
+      morning: '早晨',
+      afternoon: '中午',
+      evening: '晚上',
+      night: '夜间'
+    }
+  };
+  var formattingDayPeriodValues = {
+    narrow: {
+      am: '上',
+      pm: '下',
+      midnight: '凌晨',
+      noon: '午',
+      morning: '早',
+      afternoon: '下午',
+      evening: '晚',
+      night: '夜'
+    },
+    abbreviated: {
+      am: '上午',
+      pm: '下午',
+      midnight: '凌晨',
+      noon: '中午',
+      morning: '早晨',
+      afternoon: '中午',
+      evening: '晚上',
+      night: '夜间'
+    },
+    wide: {
+      am: '上午',
+      pm: '下午',
+      midnight: '凌晨',
+      noon: '中午',
+      morning: '早晨',
+      afternoon: '中午',
+      evening: '晚上',
+      night: '夜间'
+    }
+  };
+  var ordinalNumber = function ordinalNumber(dirtyNumber, options) {
+    var number = Number(dirtyNumber);
+    switch (options === null || options === void 0 ? void 0 : options.unit) {
+      case 'date':
+        return number.toString() + '日';
+      case 'hour':
+        return number.toString() + '时';
+      case 'minute':
+        return number.toString() + '分';
+      case 'second':
+        return number.toString() + '秒';
+      default:
+        return '第 ' + number.toString();
+    }
+  };
+  var localize = {
+    ordinalNumber: ordinalNumber,
+    era: buildLocalizeFn({
+      values: eraValues,
+      defaultWidth: 'wide'
+    }),
+    quarter: buildLocalizeFn({
+      values: quarterValues,
+      defaultWidth: 'wide',
+      argumentCallback: function argumentCallback(quarter) {
+        return quarter - 1;
+      }
+    }),
+    month: buildLocalizeFn({
+      values: monthValues,
+      defaultWidth: 'wide'
+    }),
+    day: buildLocalizeFn({
+      values: dayValues,
+      defaultWidth: 'wide'
+    }),
+    dayPeriod: buildLocalizeFn({
+      values: dayPeriodValues,
+      defaultWidth: 'wide',
+      formattingValues: formattingDayPeriodValues,
+      defaultFormattingWidth: 'wide'
+    })
+  };
+  var localize$1 = localize;
+
+  var matchOrdinalNumberPattern = /^(第\s*)?\d+(日|时|分|秒)?/i;
+  var parseOrdinalNumberPattern = /\d+/i;
+  var matchEraPatterns = {
+    narrow: /^(前)/i,
+    abbreviated: /^(前)/i,
+    wide: /^(公元前|公元)/i
+  };
+  var parseEraPatterns = {
+    any: [/^(前)/i, /^(公元)/i]
+  };
+  var matchQuarterPatterns = {
+    narrow: /^[1234]/i,
+    abbreviated: /^第[一二三四]刻/i,
+    wide: /^第[一二三四]刻钟/i
+  };
+  var parseQuarterPatterns = {
+    any: [/(1|一)/i, /(2|二)/i, /(3|三)/i, /(4|四)/i]
+  };
+  var matchMonthPatterns = {
+    narrow: /^(一|二|三|四|五|六|七|八|九|十[二一])/i,
+    abbreviated: /^(一|二|三|四|五|六|七|八|九|十[二一]|\d|1[12])月/i,
+    wide: /^(一|二|三|四|五|六|七|八|九|十[二一])月/i
+  };
+  var parseMonthPatterns = {
+    narrow: [/^一/i, /^二/i, /^三/i, /^四/i, /^五/i, /^六/i, /^七/i, /^八/i, /^九/i, /^十(?!(一|二))/i, /^十一/i, /^十二/i],
+    any: [/^一|1/i, /^二|2/i, /^三|3/i, /^四|4/i, /^五|5/i, /^六|6/i, /^七|7/i, /^八|8/i, /^九|9/i, /^十(?!(一|二))|10/i, /^十一|11/i, /^十二|12/i]
+  };
+  var matchDayPatterns = {
+    narrow: /^[一二三四五六日]/i,
+    short: /^[一二三四五六日]/i,
+    abbreviated: /^周[一二三四五六日]/i,
+    wide: /^星期[一二三四五六日]/i
+  };
+  var parseDayPatterns = {
+    any: [/日/i, /一/i, /二/i, /三/i, /四/i, /五/i, /六/i]
+  };
+  var matchDayPeriodPatterns = {
+    any: /^(上午?|下午?|午夜|[中正]午|早上?|下午|晚上?|凌晨|)/i
+  };
+  var parseDayPeriodPatterns = {
+    any: {
+      am: /^上午?/i,
+      pm: /^下午?/i,
+      midnight: /^午夜/i,
+      noon: /^[中正]午/i,
+      morning: /^早上/i,
+      afternoon: /^下午/i,
+      evening: /^晚上?/i,
+      night: /^凌晨/i
+    }
+  };
+  var match = {
+    ordinalNumber: buildMatchPatternFn({
+      matchPattern: matchOrdinalNumberPattern,
+      parsePattern: parseOrdinalNumberPattern,
+      valueCallback: function valueCallback(value) {
+        return parseInt(value, 10);
+      }
+    }),
+    era: buildMatchFn({
+      matchPatterns: matchEraPatterns,
+      defaultMatchWidth: 'wide',
+      parsePatterns: parseEraPatterns,
+      defaultParseWidth: 'any'
+    }),
+    quarter: buildMatchFn({
+      matchPatterns: matchQuarterPatterns,
+      defaultMatchWidth: 'wide',
+      parsePatterns: parseQuarterPatterns,
+      defaultParseWidth: 'any',
+      valueCallback: function valueCallback(index) {
+        return index + 1;
+      }
+    }),
+    month: buildMatchFn({
+      matchPatterns: matchMonthPatterns,
+      defaultMatchWidth: 'wide',
+      parsePatterns: parseMonthPatterns,
+      defaultParseWidth: 'any'
+    }),
+    day: buildMatchFn({
+      matchPatterns: matchDayPatterns,
+      defaultMatchWidth: 'wide',
+      parsePatterns: parseDayPatterns,
+      defaultParseWidth: 'any'
+    }),
+    dayPeriod: buildMatchFn({
+      matchPatterns: matchDayPeriodPatterns,
+      defaultMatchWidth: 'any',
+      parsePatterns: parseDayPeriodPatterns,
+      defaultParseWidth: 'any'
+    })
+  };
+  var match$1 = match;
+
+  /**
+   * @type {Locale}
+   * @category Locales
+   * @summary Chinese Simplified locale.
+   * @language Chinese Simplified
+   * @iso-639-2 zho
+   * @author Changyu Geng [@KingMario]{@link https://github.com/KingMario}
+   * @author Song Shuoyun [@fnlctrl]{@link https://github.com/fnlctrl}
+   * @author sabrinaM [@sabrinamiao]{@link https://github.com/sabrinamiao}
+   * @author Carney Wu [@cubicwork]{@link https://github.com/cubicwork}
+   * @author Terrence Lam [@skyuplam]{@link https://github.com/skyuplam}
+   */
+  var locale = {
+    code: 'zh-CN',
+    formatDistance: formatDistance$1,
+    formatLong: formatLong$1,
+    formatRelative: formatRelative$1,
+    localize: localize$1,
+    match: match$1,
+    options: {
+      weekStartsOn: 1 /* Monday */,
+      firstWeekContainsDate: 4
+    }
+  };
+  var locale$1 = locale;
 
   function getDefaultExportFromCjs (x) {
   	return x && x.__esModule && Object.prototype.hasOwnProperty.call(x, 'default') ? x['default'] : x;
@@ -4684,21 +4798,16 @@ var dateFns = (function (exports) {
     value: true
   });
   exports.default = toInteger;
-
   function toInteger(dirtyNumber) {
     if (dirtyNumber === null || dirtyNumber === true || dirtyNumber === false) {
       return NaN;
     }
-
     var number = Number(dirtyNumber);
-
     if (isNaN(number)) {
       return number;
     }
-
     return number < 0 ? Math.ceil(number) : Math.floor(number);
   }
-
   module.exports = exports.default;
   }(toInteger$1, toInteger$1.exports));
 
@@ -4712,13 +4821,11 @@ var dateFns = (function (exports) {
     value: true
   });
   exports.default = requiredArgs;
-
   function requiredArgs(required, args) {
     if (args.length < required) {
       throw new TypeError(required + ' argument' + (required > 1 ? 's' : '') + ' required, but only ' + args.length + ' present');
     }
   }
-
   module.exports = exports.default;
   }(requiredArgs$1, requiredArgs$1.exports));
 
@@ -4732,7 +4839,6 @@ var dateFns = (function (exports) {
     value: true
   });
   exports.default = getTimezoneOffsetInMilliseconds;
-
   /**
    * Google Chrome as of 67.0.3396.87 introduced timezones with offset that includes seconds.
    * They usually appear for dates that denote time before the timezones were introduced
@@ -4749,7 +4855,6 @@ var dateFns = (function (exports) {
     utcDate.setUTCFullYear(date.getFullYear());
     return date.getTime() - utcDate.getTime();
   }
-
   module.exports = exports.default;
   }(getTimezoneOffsetInMilliseconds$1, getTimezoneOffsetInMilliseconds$1.exports));
 
@@ -5197,16 +5302,19 @@ var dateFns = (function (exports) {
   exports.addMinutes = addMinutes$1;
   exports.areIntervalsOverlapping = areIntervalsOverlapping;
   exports.compareAsc = compareAsc;
-  exports.defaultLocale = defaultLocale;
+  exports.defaultLocale = locale$1;
   exports.differenceInMilliseconds = differenceInMilliseconds;
   exports.differenceInMinutes = differenceInMinutes;
+  exports.differenceInSeconds = differenceInSeconds;
   exports.doesIntervalAbutEnd = doesIntervalAbutEnd;
   exports.doesintervalAbutStart = doesintervalAbutStart;
+  exports.eachMinuteOfInterval = eachMinuteOfInterval;
   exports.format = format;
+  exports.formatDistance = formatDistance$2;
   exports.formatDistanceStrict = formatDistanceStrict;
   exports.formatDuration = formatDuration;
   exports.formatISO = formatISO;
-  exports.formatRelative = formatRelative;
+  exports.formatRelative = formatRelative$2;
   exports.getDayOfYear = getDayOfYear;
   exports.getHours = getHours$1;
   exports.intervalAfter = intervalAfter;
@@ -5226,6 +5334,7 @@ var dateFns = (function (exports) {
   exports.normalizeDuration = normalizeDuration;
   exports.setHours = setHours$1;
   exports.startOfHour = startOfHour$1;
+  exports.startOfMinute = startOfMinute$1;
   exports.sub = sub;
   exports.subDays = subDays$1;
   exports.subHours = subHours$1;

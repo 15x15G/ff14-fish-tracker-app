@@ -33,7 +33,7 @@ export {
     toDate
 } from 'date-fns';
 
-export { default as defaultLocale } from 'date-fns/locale/en-US';
+export { default as defaultLocale } from 'date-fns/locale/zh-CN';
 
 export * as utc from './dateFns/utc/index';
 
