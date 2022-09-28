@@ -373,7 +373,7 @@
           </tr>
         {{~}}
         <tr>
-          <td class="weather-from-rowheader" data-id="0"></td>
+          <td class="weather-from-rowheader" data-id="0"><div class="ui middle aligned" style="text-align:center;">无</div></td>
           {{~it :weatherB:idxB}}
             <td class="center aligned">
               <div class="ui icon tiny circular button weather-lookup-button" data-from="0" data-to="{{=weatherB.id}}">
@@ -404,6 +404,7 @@
         ).subscribe(x => {
           // Update the main header's earth and eorzea times.
           $("#eorzeaClock").text(dateFns.format(dateFns.utc.toDate(eorzeaTime.toEorzea(x.timestamp)), "HH:mm"));
+          $("#LocalClock").text(dateFns.format(dateFns.toDate(x.timestamp), "HH:mm"));
         });
 
         $nextWindows = $("#nextWindows");
@@ -640,10 +641,14 @@
       <div class="ui container">
         <div class="header item">FFX|V Weather Forecaster</div>
         <div class="ui right borderless menu">
+          <!-- Local Time (realtime updated) -->
+          <div class="item">LT</div>
+          <div class="item" id="LocalClock" title="本地时间">##:##</div>
           <!-- Eorzea Time (realtime updated) -->
-          <div class="item" id="eorzeaClock" title="Eorzea Time">##:##</div>
+          <div class="item">ET</div>
+          <div class="item" id="eorzeaClock" title="艾欧泽亚时间">##:##</div>
           <!-- Light/Dark Mode Toggle (sun/moon) -->
-          <div class="item" id="theme-toggle" title="Toggle theme">
+          <div class="item" id="theme-toggle" title="切换主题色">
             <span class="toggle dark-mode-toggle" data-theme="dark">🌙</span>
             <span class="toggle light-mode-toggle" data-theme="light">☀️</span>
           </div>
@@ -651,7 +656,7 @@
           <div class="ui dropdown item" id="languageChoice">
             <input type="hidden" name="language">
             <!-- <i class="dropdown icon"></i> -->
-            <div class="default text" title="Switch language"><i class="flag icon"></i></div>
+            <div class="default text" title="语言选择"><i class="flag icon"></i></div>
             <div class="ui left mini menu">
               <div class="item" data-value="zh"><i class="cn flag"></i><span class="text">简体中文</span></div>
               <div class="item" data-value="en"><i class="us flag"></i><span class="text">English</span></div>
