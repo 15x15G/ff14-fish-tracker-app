@@ -228,7 +228,7 @@
             {{?it.data.gig === "UNKNOWN"}}
               <span>刺鱼</span>
             {{??}}
-              <div class="ui middle aligned bait-icon sprite-icon sprite-icon-action-{{=it.data.gig.toLowerCase()}}_gig" title="{{=it.data.gig}} Gig"></div>
+              <div class="ui middle aligned bait-icon sprite-icon sprite-icon-action-{{=it.data.gig.toLowerCase()}}_gig" title="{{={'Small': 'Small', 'Normal': 'Normal', 'Large': 'Large'}[it.data.gig]}}Gig"></div>
             {{?}}
           {{?}}
           <span class="bait-span">
@@ -239,10 +239,10 @@
                 <div class="bait-badge-container">
                   {{?item.hookset}}
                     <div class="ui middle aligned bait-icon hookset-modifier-icon sprite-icon sprite-icon-action-{{=item.hookset.toLowerCase()}}_hookset"
-                         title="{{=item.hookset}} Hookset"></div>
+                         title="{{={'Precision': '精准', 'Powerful': '强力'}[item.hookset]}}提勾"></div>
                   {{?}}
                   {{?item.tug}}
-                    <div class="tug-indicator {{=item.tug}}-tug-indicator" title="{{=item.tug}} tug">
+                    <div class="tug-indicator {{=item.tug}}-tug-indicator" title="{{={'light': '轻', 'medium': '中', 'heavy': '鱼王'}[item.tug]}}杆">
                       {{={'light': '!', 'medium': '!!', 'heavy': '!!!'}[item.tug]}}
                     </div>
                   {{?}}
@@ -258,10 +258,10 @@
             {{~}}
             <div class="bait-badge-container">
               {{?it.data.hookset}}
-                <div class="ui middle aligned bait-icon hookset-modifier-icon sprite-icon sprite-icon-action-{{=it.data.hookset.toLowerCase()}}_hookset" title="{{=it.data.hookset}} Hookset"></div>
+                <div class="ui middle aligned bait-icon hookset-modifier-icon sprite-icon sprite-icon-action-{{=it.data.hookset.toLowerCase()}}_hookset" title="{{={'Precision': '精准', 'Powerful': '强力'}[it.data.hookset]}}提勾"></div>
               {{?}}
               {{?it.data.tug}}
-                <div class="tug-indicator {{=it.data.tug}}-tug-indicator" title="{{=it.data.tug}} tug">
+                <div class="tug-indicator {{=it.data.tug}}-tug-indicator" title="{{={'light': '轻', 'medium': '中', 'heavy': '鱼王'}[it.data.tug]}}杆">
                   {{={'light': '!', 'medium': '!!', 'heavy': '!!!'}[it.data.tug]}}
                 </div>
               {{?}}
@@ -364,7 +364,7 @@
             <div class="ui middle aligned status-icon sprite-icon sprite-icon-status-snagging" title="钓组"></div>
           {{?}}
           {{?it.data.gig}}
-            <div class="ui middle aligned bait-icon sprite-icon sprite-icon-action-{{=it.data.gig.toLowerCase()}}_gig" title="{{=it.data.gig}} Gig"></div>
+            <div class="ui middle aligned bait-icon sprite-icon sprite-icon-action-{{=it.data.gig.toLowerCase()}}_gig" title="{{={'Small': 'Small', 'Normal': 'Normal', 'Large': 'Large'}[it.data.gig]}}Gig"></div>
           {{?}}
           <span class="bait-span">
             {{~it.bait :item:idx}}
@@ -374,10 +374,10 @@
                 <div class="bait-badge-container">
                   {{?item.hookset}}
                     <div class="ui middle aligned bait-icon hookset-modifier-icon sprite-icon sprite-icon-action-{{=item.hookset.toLowerCase()}}_hookset"
-                         title="{{=item.hookset}} Hookset"></div>
+                         title="{{={'Precision': '精准', 'Powerful': '强力'}[item.hookset]}}提勾{{={'Precision': '精准', 'Powerful': '强力'}[item.hookset]}}提勾"></div>
                   {{?}}
                   {{?item.tug}}
-                    <div class="tug-indicator {{=item.tug}}-tug-indicator" title="{{=item.tug}} tug">
+                    <div class="tug-indicator {{=item.tug}}-tug-indicator" title="{{={'light': '轻', 'medium': '中', 'heavy': '鱼王'}[item.tug]}}杆">
                       {{={'light': '!', 'medium': '!!', 'heavy': '!!!'}[item.tug]}}
                     </div>
                   {{?}}
@@ -393,10 +393,10 @@
             {{~}}
             <div class="bait-badge-container">
               {{?it.data.hookset}}
-                <div class="ui middle aligned bait-icon hookset-modifier-icon sprite-icon sprite-icon-action-{{=it.data.hookset.toLowerCase()}}_hookset" title="{{=it.data.hookset}} Hookset"></div>
+                <div class="ui middle aligned bait-icon hookset-modifier-icon sprite-icon sprite-icon-action-{{=it.data.hookset.toLowerCase()}}_hookset" title="{{={'Precision': '精准', 'Powerful': '强力'}[it.data.hookset]}}提勾"></div>
               {{?}}
               {{?it.data.tug}}
-                <div class="tug-indicator {{=it.data.tug}}-tug-indicator" title="{{=it.data.tug}} tug">
+                <div class="tug-indicator {{=it.data.tug}}-tug-indicator" title="{{={'light': '轻', 'medium': '中', 'heavy': '鱼王'}[it.data.tug]}}杆">
                   {{={'light': '!', 'medium': '!!', 'heavy': '!!!'}[it.data.tug]}}
                 </div>
               {{?}}
