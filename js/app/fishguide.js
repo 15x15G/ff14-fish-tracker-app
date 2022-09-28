@@ -40,11 +40,11 @@ let FishGuide = function(){
   <div class="fish-waters heading">Waters</div>
   <div class="fish-desc">Description<br/>BLAH<br/>BLAH<br/>BLAH<br/>BLAH<br/>BLAH<br/>BLAH</div>
   <div class="fish-locations">
-    <div class="heading">Prime Locations</div>
+    <div class="heading">主要区域</div>
     <div class="text">Region<br/>Place</div>
   </div>
   <div class="fish-extra">
-    <div class="heading">Additional Information</div>
+    <div class="heading">附加信息</div>
     <div class="text">Collectable?</div>
   </div>
   <div class="fish-meta">
@@ -286,7 +286,7 @@ let FishGuide = function(){
       let addtInfo$ = this.fishInfo$.find('.fish-extra .text');
       let extraText = "";
       if (fishInfo.collectable) {
-        extraText += "Collectable<br/>"
+        extraText += "收藏品<br/>"
       }
       addtInfo$.html(extraText);
 

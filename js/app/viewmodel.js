@@ -216,7 +216,7 @@ class FishEntry {
       let nextStart = eorzeaTime.toEarth(+crs[1].start);
 
       this.availability.upcoming.downtime = dateFns.formatDistanceStrict(
-        nextStart, currEnd, { roundingMethod: 'floor' }) + " later";
+        nextStart, currEnd, { roundingMethod: 'floor' }) + " 后";
 
       this.availability.upcomingWindows = _(crs).map((cr, idx) => {
         let start = eorzeaTime.toEarth(+cr.start);
@@ -278,17 +278,17 @@ class FishEntry {
         // The fish is not currently available.
         this.isUpSoon = dateFns.differenceInMinutes(currStart, earthTime) < 15;
         this.availability.current.duration =
-          "in " + dateFns.formatDistanceStrict(currStart, earthTime, { roundingMethod: 'floor' });
+          dateFns.formatDistanceStrict(currStart, earthTime, { roundingMethod: 'floor' }) + " 后开始";
         this.availability.current.date = currStart;
       } else {
         // The fish is currently available!
         this.isUpSoon = false; // It's already up! XD
         this.availability.current.duration =
-          "closes in " + dateFns.formatDistanceStrict(currEnd, earthTime, { roundingMethod: 'floor' });
+          dateFns.formatDistanceStrict(currEnd, earthTime, { roundingMethod: 'floor' }) + " 后结束";
         this.availability.current.date = currEnd;
       }
       this.availability.upcoming.duration =
-        "in " + dateFns.formatDistanceStrict(nextStart, earthTime, { roundingMethod: 'floor' });
+        dateFns.formatDistanceStrict(nextStart, earthTime, { roundingMethod: 'floor' }) + " 后开始";
 
       this.availability.upcoming.date = nextStart;
       this.availability.upcoming.prevdate = currEnd;
@@ -674,6 +674,7 @@ let ViewModel = new class {
 
       // Update the main header's times.
       $('#eorzeaClock').text(dateFns.format(dateFns.utc.toDate(eorzeaTime.toEorzea(timestamp)), "HH:mm"));
+      $("#LocalClock").text(dateFns.format(dateFns.toDate(timestamp), "HH:mm"));
 
       // Check if the EARTH DATE has changed as well. If so, we must also
       // refresh the cached relative date text!
