@@ -2386,7 +2386,7 @@ let FishTrain = function(){
       });
 
       $('#generate-train-pass-data').val(
-        "https://ff14fish.carbuncleplushy.com/trainpass/?"+encodedPassData);
+        window.location.href.replace("fishtrain.html","trainpass/?"+encodedPassData));
 
       // Display the modal.
       $('#generate-train-pass-modal')
