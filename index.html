@@ -2,6 +2,7 @@
 layout: none
 title: Home
 ---
+
 <!DOCTYPE html>
 <html>
   <head>
@@ -18,38 +19,44 @@ title: Home
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-142180509-1"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
 
-      gtag('config', 'UA-142180509-1');
+      gtag("config", "UA-142180509-1");
     </script>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.2.11/semantic.css" />
-
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/fomantic-ui/2.9.0/semantic.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fomantic-ui/2.9.0/semantic.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.9.1/underscore-min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/underscore-contrib/0.3.0/underscore-contrib.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/dot/1.1.3/doT.min.js"></script>
-    <script src="public/js/lib/dateFns/2.25.0/dateFns.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.2.11/semantic.min.js"></script>
+    <script src="public/js/lib/dateFns/2.25.0/dateFns.min.js?20221001_1831"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/rxjs/6.5.2/rxjs.umd.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.4/clipboard.min.js"></script>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/rest.js/15.2.6/octokit-rest.min.js"
-            integrity="sha512-uiSucQ5TdEImoU68Gp+mxXJ54l4lQm5bTd+T0tj7KcCupCDrKr+FdmgXipF+2Exfc6xDAcnPbr5rXB5bEZS0bw=="
-            crossorigin="anonymous"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/rest.js/15.2.6/octokit-rest.min.js"
+      integrity="sha512-uiSucQ5TdEImoU68Gp+mxXJ54l4lQm5bTd+T0tj7KcCupCDrKr+FdmgXipF+2Exfc6xDAcnPbr5rXB5bEZS0bw=="
+      crossorigin="anonymous"
+    ></script>
 
     <link rel="stylesheet" href="public/images/sprite.css?6.2_20220823_0421" />
-    <link rel="stylesheet" href="css/semantic_ui_overrides.css?20220506_1500" />
-    <link rel="stylesheet" href="css/overlay.css?20220506_1500" />
-    <link rel="stylesheet" href="css/dark_overlay.css?20200229_1723" />
+    <link rel="stylesheet" href="css/semantic_ui_overrides.css?20221023_1904" />
+    <link rel="stylesheet" href="css/overlay.css?20221023_1904" />
+    <link rel="stylesheet" href="css/dark_overlay.css?20221023_1904" />
+
+    <script type="text/javascript" src="js/app/checkForUpdates.js?20221001_1235"></script>
 
     <!-- Localization Support script -->
     <script type="text/javascript" src="js/app/localization.js?20111013_2022"></script>
 
     <!-- Include the data -->
-    <script type="text/javascript" src="js/app/data.js?6.2_20220918_1749"></script>
-    <script type="text/javascript" src="js/app/data_ex.js?20220926_0113"></script>
-    <script type="text/javascript" src="js/app/fish_info_data.js?6.2_20220823_0421"></script>
+    <script type="text/javascript" src="js/app/data.js?6.25_20221018_1915"></script>
+    <script type="text/javascript" src="js/app/data_ex.js?20221017_2144"></script>
+    <script type="text/javascript" src="js/app/fish_info_data.js?6.2_20221017_2154"></script>
     <!--
       - Scripts
       - * NOTE: The order is somewhat important. Care must be taken to avoid
@@ -58,75 +65,75 @@ title: Home
       -->
     <script type="text/javascript" src="js/app/time.js?20111013_2022"></script>
     <script type="text/javascript" src="js/app/fish.js?20220506_1500"></script>
-    <script type="text/javascript" src="js/app/weather.js?20211011_2133"></script>
-    <script type="text/javascript" src="js/app/fishwatcher.js?20211011_2133"></script>
-    <script type="text/javascript" src="js/app/sorters.js?20211011_2133"></script>
+    <script type="text/javascript" src="js/app/weather.js?20220922_1828"></script>
+    <script type="text/javascript" src="js/app/fishwatcher.js?20220922_1828"></script>
+    <script type="text/javascript" src="js/app/sorters.js?20221001_0144"></script>
 
     {% if site.data.adjustments.size > 0 %}
-      <script type="text/javascript">
-        {% for e in site.data.adjustments %}
-          // Apply updates to: {{ e.name }}
-          (function () {
-            let item_entry = _.findWhere(DATA.ITEMS, {name_en: "{{ e.name }}"});
-            if (item_entry === undefined) {
-              console.error("FISH NOT FOUND: {{ e.name }}");
-              return;
+    <script type="text/javascript">
+      {% for e in site.data.adjustments %}
+        // Apply updates to: {{ e.name }}
+        (function () {
+          let item_entry = _.findWhere(DATA.ITEMS, {name_en: "{{ e.name }}"});
+          if (item_entry === undefined) {
+            console.error("FISH NOT FOUND: {{ e.name }}");
+            return;
+          }
+          console.info("Applying inline adjustments for: {{ e.name }}");
+          let fish_entry = _.findWhere(Fishes, {id: item_entry._id});
+          {% if e.tug %}
+            fish_entry.tug = "{{ e.tug }}";
+          {%- endif -%}
+          {% if e.hookset %}
+            fish_entry.hookset = "{{ e.hookset }}";
+          {%- endif -%}
+          {% if e.bait %}
+            fish_entry.bestCatchPath = [];
+            {% for bait in e.bait %}
+              fish_entry.bestCatchPath.push(_.findWhere(DATA.ITEMS, {name_en: "{{ bait }}"})._id);
+            {% endfor %}
+            fish_entry.bait.path = _(fish_entry.bestCatchPath).map((x) => DATA.ITEMS[x]);
+          {%- endif -%}
+          {% if e.weatherSet %}
+            fish_entry.weatherSet = [];
+            {% for weather in e.weatherSet %}
+              fish_entry.weatherSet.push(Number(
+                _(DATA.WEATHER_TYPES).chain().pairs().find((x) => x[1]['name_en'] == "{{ weather }}").value()[0]));
+            {% endfor %}
+            fish_entry.conditions.weatherSet =
+              _(fish_entry.weatherSet).map((w) => DATA.WEATHER_TYPES[w]);
+          {%- endif -%}
+          {% if e.previousWeatherSet %}
+            fish_entry.previousWeatherSet = [];
+            {% for weather in e.previousWeatherSet %}
+              fish_entry.previousWeatherSet.push(Number(
+                _(DATA.WEATHER_TYPES).chain().pairs().find((x) => x[1]['name_en'] == "{{ weather }}").value()[0]));
+            {% endfor %}
+            fish_entry.conditions.previousWeatherSet =
+              _(fish_entry.previousWeatherSet).map((w) => DATA.WEATHER_TYPES[w]);
+          {%- endif -%}
+          {% if e.startHour %}
+            fish_entry.startHour = {{ e.startHour }};
+          {%- endif -%}
+          {% if e.endHour %}
+            fish_entry.endHour = {{ e.endHour }};
+          {%- endif -%}
+          {% if e.startHour or e.endHour %}
+            {
+              var diff = Math.abs(fish_entry.endHour - fish_entry.startHour);
+              fish_entry.dailyDuration = dateFns.normalizeDuration({
+                hours: fish_entry.endHour < fish_entry.startHour ? 24 - diff : diff });
             }
-            console.info("Applying inline adjustments for: {{ e.name }}");
-            let fish_entry = _.findWhere(Fishes, {id: item_entry._id});
-            {% if e.tug %}
-              fish_entry.tug = "{{ e.tug }}";
-            {%- endif -%}
-            {% if e.hookset %}
-              fish_entry.hookset = "{{ e.hookset }}";
-            {%- endif -%}
-            {% if e.bait %}
-              fish_entry.bestCatchPath = [];
-              {% for bait in e.bait %}
-                fish_entry.bestCatchPath.push(_.findWhere(DATA.ITEMS, {name_en: "{{ bait }}"})._id);
-              {% endfor %}
-              fish_entry.bait.path = _(fish_entry.bestCatchPath).map((x) => DATA.ITEMS[x]);
-            {%- endif -%}
-            {% if e.weatherSet %}
-              fish_entry.weatherSet = [];
-              {% for weather in e.weatherSet %}
-                fish_entry.weatherSet.push(Number(
-                  _(DATA.WEATHER_TYPES).chain().pairs().find((x) => x[1]['name_en'] == "{{ weather }}").value()[0]));
-              {% endfor %}
-              fish_entry.conditions.weatherSet =
-                _(fish_entry.weatherSet).map((w) => DATA.WEATHER_TYPES[w]);
-            {%- endif -%}
-            {% if e.previousWeatherSet %}
-              fish_entry.previousWeatherSet = [];
-              {% for weather in e.previousWeatherSet %}
-                fish_entry.previousWeatherSet.push(Number(
-                  _(DATA.WEATHER_TYPES).chain().pairs().find((x) => x[1]['name_en'] == "{{ weather }}").value()[0]));
-              {% endfor %}
-              fish_entry.conditions.previousWeatherSet =
-                _(fish_entry.previousWeatherSet).map((w) => DATA.WEATHER_TYPES[w]);
-            {%- endif -%}
-            {% if e.startHour %}
-              fish_entry.startHour = {{ e.startHour }};
-            {%- endif -%}
-            {% if e.endHour %}
-              fish_entry.endHour = {{ e.endHour }};
-            {%- endif -%}
-            {% if e.startHour or e.endHour %}
-              {
-                var diff = Math.abs(fish_entry.endHour - fish_entry.startHour);
-                fish_entry.dailyDuration = dateFns.normalizeDuration({
-                  hours: fish_entry.endHour < fish_entry.startHour ? 24 - diff : diff });
-              }
-            {%- endif -%}
-            {% if e.snagging %}
-              fish_entry.snagging = {{ e.snagging }};
-            {% endif %}
-            // Reset the "alwaysAvailable" flag.
-            fish_entry.alwaysAvailable =
-              fish_entry.weatherSet.length == 0 && fish_entry.startHour == 0 && fish_entry.endHour == 24;
-          })();
-        {% endfor %}
-      </script>
+          {%- endif -%}
+          {% if e.snagging %}
+            fish_entry.snagging = {{ e.snagging }};
+          {% endif %}
+          // Reset the "alwaysAvailable" flag.
+          fish_entry.alwaysAvailable =
+            fish_entry.weatherSet.length == 0 && fish_entry.startHour == 0 && fish_entry.endHour == 24;
+        })();
+      {% endfor %}
+    </script>
     {% endif %}
 
     <!--
@@ -523,7 +530,7 @@ title: Home
     <script type="text/javascript" src="js/app/fishguide.js?20210926_1839"></script>
     <script type="text/javascript" src="js/app/map.js?20201031_2321"></script>
     <!-- NOTE: The ViewModel should be the last script loaded. -->
-    <script type="text/javascript" src="js/app/viewmodel.js?20220823_0421"></script>
+    <script type="text/javascript" src="js/app/viewmodel.js?20221001_0144"></script>
 
     <script type="text/javascript">
       $(() => {
@@ -531,21 +538,17 @@ title: Home
         var $https_message = $("#https_message");
         var $transition_message = $("#transition_message");
 
-        if (document.location.protocol == "http:" &&
-            document.location.hostname != "localhost" &&
-            !document.location.hostname.startsWith("192.")) {
+        if (document.location.protocol == "http:" && document.location.hostname != "localhost" && !document.location.hostname.startsWith("192.")) {
           // Display the secure mode announcement.
           $https_message.removeClass("hidden");
         } else {
           // Check if the user got here via the non-secure version (by clicking the link).
-          if ((document.referrer == "http://" + document.location.host + "/") &&
-              !localStorage.completed)
-          {
+          if (document.referrer == "http://" + document.location.host + "/" && !localStorage.completed) {
             // There's nothing in the local storage, and they came from the unsecure version.
             // Let's display a helpful message so they can complete the import process.
             $transition_message.removeClass("hidden");
-            $transition_message.find(".close").on('click', function() {
-              $(this).closest('.message').transition('fade');
+            $transition_message.find(".close").on("click", function () {
+              $(this).closest(".message").transition("fade");
             });
           }
         }
@@ -564,7 +567,7 @@ title: Home
     </script>
 
     <!-- DEV MODE EXTRAS -->
-    <script type="text/javascript" src="js/app/carbyutils.js?20210925_1326"></script>
+    <script type="text/javascript" src="js/app/carbyutils.js?20221016_1620"></script>
   </head>
   <body>
     <div id="topmenu" class="ui text top fixed menu">
@@ -572,10 +575,11 @@ title: Home
         <div class="ui dropdown icon item" id="main-menu">
           <i class="bars icon"></i>
           <div class="menu">
+            <a class="item" target="_blank" href="fishtrain.html"><i class="train icon"></i> Fish Train Tool</a>
             <a class="item" id="fish-guide-button"><i class="fish icon"></i> Fish Guide</a>
-            <a class="item" target="#top" href="weatherForecaster.html"><i class="cloud sun rain icon"></i> Weather Forecaster</a>
+            <a class="item" target="_blank" href="weatherForecaster.html"><i class="cloud sun rain icon"></i> Weather Forecaster</a>
             <a class="item" id="tips-and-tricks-button"><i class="lightbulb icon"></i> Tips and Tricks</a>
-            <a class="item" target="#top" href="feedback.html"><i class="comment outline icon"></i> Feedback</a>
+            <a class="item" target="_blank" href="feedback.html"><i class="comment outline icon"></i> Feedback</a>
           </div>
         </div>
         <div class="header item">FFX|V Fish Tracker App</div>
@@ -601,7 +605,7 @@ title: Home
           </div>
           <!-- Language Selector -->
           <div class="ui dropdown item" id="languageChoice">
-            <input type="hidden" name="language">
+            <input type="hidden" name="language" />
             <!-- <i class="dropdown icon"></i> -->
             <div class="default text" title="语言选择"><i class="flag icon"></i></div>
             <div class="ui left mini menu">
@@ -619,20 +623,26 @@ title: Home
     <div class="ui main container">
       <h1>FFX|V Fish Tracker App</h1>
       <p>
-        This application tracks big fish, making it easy to spot hard-to-catch fish as they become available - <a target="_blank" href="http://na.finalfantasyxiv.com/lodestone/character/221572/">Carbuncle Plushy</a> of Balmung.  You may <a target="#top" href="feedback.html">leave comments, kudos, report missing or incorrect data</a>, or whatever. Good luck!
+        This application tracks big fish, making it easy to spot hard-to-catch fish as they become available -
+        <a target="_blank" href="http://na.finalfantasyxiv.com/lodestone/character/221572/">Carbuncle Plushy</a> of Balmung. You may
+        <a target="_blank" href="feedback.html">leave comments, kudos, report missing or incorrect data</a>, or whatever. Good luck!
       </p>
       <!-- HTTP => HTTPS Transition Helper Messages -->
       <div class="ui hidden icon info message announcement" id="https_message">
         <i class="exclamation circle icon"></i>
         <div class="content">
-          <div class="header">
-            HTTPS Version Now Available
-          </div>
+          <div class="header">HTTPS Version Now Available</div>
           <p>This site is now available under HTTPS. Please follow these steps to transition to the secure version:</p>
           <ol>
             <li>Export your current checklist by clicking the <i class="download icon"></i> export button below.</li>
             <li>Copy the text to the clipboard.</li>
-            <li>Load the <a href="https://ff14fish.carbuncleplushy.com" style="text-decoration-line: underline;">secure version (https://ff14fish.carbuncleplushy.com)</a> of this site.</li>
+            <li>
+              Load the
+              <a href="https://ff14fish.carbuncleplushy.com" style="text-decoration-line: underline"
+                >secure version (https://ff14fish.carbuncleplushy.com)</a
+              >
+              of this site.
+            </li>
             <li>After loading the secure version, restore your settings by clicking the <i class="upload icon"></i> import button below.</li>
           </ol>
         </div>
@@ -641,13 +651,10 @@ title: Home
         <i class="close icon"></i>
         <i class="exclamation circle icon"></i>
         <div class="content">
-          <div class="header">
-            Welcome to the HTTPS Version
-          </div>
+          <div class="header">Welcome to the HTTPS Version</div>
           <p>
-            Welcome back to the secure version of this site.
-            You should have copied your previous settings to the clipboard.
-            Now, click the <i class="upload icon"></i> import button to restore your settings.
+            Welcome back to the secure version of this site. You should have copied your previous settings to the clipboard. Now, click the
+            <i class="upload icon"></i> import button to restore your settings.
           </p>
         </div>
       </div>
@@ -657,59 +664,67 @@ title: Home
         <i class="close icon"></i>
         <i class="exclamation circle icon"></i>
         <div class="content">
-          <div class="header">
-            Site Default Settings Updated
-          </div>
+          <div class="header">Site Default Settings Updated</div>
           <p>
-            In order to reduce clutter and improve performance, any fish that is always available (without the use of Fish Eyes), is hidden by default.
-            You may change this setting in the site settings (click the <i class="cogs icon"></i> icon in the upper right).
+            In order to reduce clutter and improve performance, any fish that is always available (without the use of Fish Eyes), is hidden by
+            default. You may change this setting in the site settings (click the <i class="cogs icon"></i> icon in the upper right).
           </p>
         </div>
       </div>
 
       <!-- ANNOUNCEMENT MESSAGES -->
       <div class="announcements">
-        {% for post in site.posts %}
-          {%- assign expires = post.date | date: "%s" | plus: 1209600 | date: "%s" -%}
-          {%- assign current = site.time | date: "%s" -%}
-          {%- if expires > current -%}
-            <div class="ui message announcement">
-              <span class="ui blue label" style="float: right;">{{ post.date | date: "%F" }}</span>
-              <div class="content">
-                <div class="header">{{ post.title }}</div>
-                {{ post.content }}
-              </div>
-            </div>
-          {%- endif -%}
-        {% endfor %}
+        {% for post in site.posts %} {%- assign expires = post.date | date: "%s" | plus: 1209600 | date: "%s" -%} {%- assign current = site.time |
+        date: "%s" -%} {%- if expires > current -%}
+        <div class="ui message announcement">
+          <span class="ui blue label" style="float: right">{{ post.date | date: "%F" }}</span>
+          <div class="content">
+            <div class="header">{{ post.title }}</div>
+            {{ post.content }}
+          </div>
+        </div>
+        {%- endif -%} {% endfor %}
       </div>
 
       <div class="ui longer modal" id="tips-and-tricks-modal">
         <div class="header">Tips and Tricks</div>
         <div class="content">
           <p>
-            Too many fish displayed? Wish you could just show a single patch? Try double-clicking on the patch number to display just the fish from that patch! (You can toggle other patches by clicking on them as well).  You can also single-click the expansion button to toggle an entire expansion from being displayed.
+            Too many fish displayed? Wish you could just show a single patch? Try double-clicking on the patch number to display just the fish from
+            that patch! (You can toggle other patches by clicking on them as well). You can also single-click the expansion button to toggle an entire
+            expansion from being displayed.
           </p>
           <p>
-            Having trouble picking out those super rare fish from the vast list of upcoming fish windows? Now you can sort by <b>Overall Rarity</b>.  As always, the rarest fish currently available will be shown first, followed by the sorted list of fish coming up in the next 15 minutes. But after that, the remaining fish will be sorted by rarity first, making those super rare fish jump to the top (even if they are days away.) I hope this helps you plan out catching the super rare ones.  Good luck!
+            Having trouble picking out those super rare fish from the vast list of upcoming fish windows? Now you can sort by <b>Overall Rarity</b>.
+            As always, the rarest fish currently available will be shown first, followed by the sorted list of fish coming up in the next 15 minutes.
+            But after that, the remaining fish will be sorted by rarity first, making those super rare fish jump to the top (even if they are days
+            away.) I hope this helps you plan out catching the super rare ones. Good luck!
           </p>
           <p>
-            Another tool you may find useful for researching is the <a href="weatherForecaster.html">Weather Forecaster</a> app. It can display all the possible weather transitions for a zone, as well as when each transition will occur. Some are much more rare than others.
+            Another tool you may find useful for researching is the <a href="weatherForecaster.html">Weather Forecaster</a> app. It can display all
+            the possible weather transitions for a zone, as well as when each transition will occur. Some are much more rare than others.
           </p>
           <p>
-            Partial localization support is here! Select the language to change the in-game names and locations to your client's language. I'm very sorry the UI does not automatically translate well, please forgive me.
+            Partial localization support is here! Select the language to change the in-game names and locations to your client's language. I'm very
+            sorry the UI does not automatically translate well, please forgive me.
           </p>
           <p>
-            You can display the next 10 upcoming windows by clicking on the <i class="calendar icon"></i> in front of the uptime text. You might be sad afterward though, looking at you Bobgoblin Bass...
+            You can display the next 10 upcoming windows by clicking on the <i class="calendar icon"></i> in front of the uptime text. You might be
+            sad afterward though, looking at you Bobgoblin Bass...
           </p>
           <p>
-            Many fish, especially those requiring mooching, have hooksets associated with them. To make the display a bit more consise, you should interpret the badges as, when using this bait, use this hookset to reel in catch.
+            Many fish, especially those requiring mooching, have hooksets associated with them. To make the display a bit more consise, you should
+            interpret the badges as, when using this bait, use this hookset to reel in catch.
           </p>
           <p>
-            You can display the map for a fishing spot by clicking the <i class="map icon"></i> in front of the location name. Use the scroll wheel to zoom in or out, and drag the map to pan around. Clicking on the name itself still opens a new tab linking to Teamcraft which will show you tons of useful data about that fishing spot.
+            You can display the map for a fishing spot by clicking the <i class="map icon"></i> in front of the location name. Use the scroll wheel to
+            zoom in or out, and drag the map to pan around. Clicking on the name itself still opens a new tab linking to Teamcraft which will show you
+            tons of useful data about that fishing spot.
           </p>
           <p>
-            As of Patch 6.0, the <b>Fish Eyes</b> action removes the time restriction from non legendary fish introduced prior to Shadowbringers. Clicking the Fish Eyes icon will toggle this mode on and off. You can tell it's on when the icon has a circular halo around it and is fully colored.
+            As of Patch 6.0, the <b>Fish Eyes</b> action removes the time restriction from non legendary fish introduced prior to Shadowbringers.
+            Clicking the Fish Eyes icon will toggle this mode on and off. You can tell it's on when the icon has a circular halo around it and is
+            fully colored.
           </p>
         </div>
       </div>
@@ -734,7 +749,7 @@ title: Home
           <div class="ui form">
             <p>Copy the data below to your other device.</p>
             <div class="field">
-              <textarea rows="8" id="export-settings-data" style="font-family: monospace;"></textarea>
+              <textarea rows="8" id="export-settings-data" style="font-family: monospace"></textarea>
             </div>
           </div>
         </div>
@@ -757,7 +772,7 @@ title: Home
           <div class="ui form">
             <p>复制下面的宏命令并在游戏中执行。</p>
             <div class="field">
-              <textarea rows="8" id="alarm-cmd-data" style="font-family: monospace;"></textarea>
+              <textarea rows="8" id="alarm-cmd-data" style="font-family: monospace"></textarea>
             </div>
           </div>
         </div>
@@ -775,7 +790,10 @@ title: Home
         <div class="content">
           <div class="ui form">
             <p>Import settings from another device. Either paste the exported data here, or provide the cloud URL.</p>
-            <p><b>IMPORTANT:</b> If you are just importing progress, such as a list of fishes you've caught, just import as something like: "[1, 2, 3]."</p>
+            <p>
+              <b>IMPORTANT:</b> If you are just importing progress, such as a list of fishes you've caught, just import as something like: "[1, 2,
+              3]."
+            </p>
             <div class="disabled field">
               <label>Import from Cloud</label>
               <div class="ui fluid action input">
@@ -785,7 +803,7 @@ title: Home
             </div>
             <div class="field">
               <label>Exported Data</label>
-              <textarea rows="8" id="import-settings-data" style="font-family: monospace;"></textarea>
+              <textarea rows="8" id="import-settings-data" style="font-family: monospace"></textarea>
             </div>
           </div>
         </div>
@@ -799,13 +817,11 @@ title: Home
         <div class="content">
           <div class="ui grid">
             <div class="centered row">
-              <div class="column" id="filterPatch" style="width: unset;">
-                <div class="row" style="padding-bottom: 0.5rem;">
-                  按版本筛选：
-                </div>
+              <div class="column" id="filterPatch" style="width: unset">
+                <div class="row" style="padding-bottom: 0.5rem">按版本筛选：</div>
                 <div class="row">
                   <div class="ui mini very compact buttons">
-                    <div class="ui active primary patch-set button" style="width: 12.5em;" data-filter="2">ARR (2.x)</div>
+                    <div class="ui active primary patch-set button" style="width: 12.5em" data-filter="2">ARR (2.x)</div>
                     <div class="ui active button" data-filter="2">2.0</div>
                     <div class="ui active button" data-filter="2.1">2.1</div>
                     <div class="ui active button" data-filter="2.2">2.2</div>
@@ -814,9 +830,9 @@ title: Home
                     <div class="ui active button" data-filter="2.5">2.5</div>
                   </div>
                 </div>
-                <div class="row" style="padding-top: 6px;">
+                <div class="row" style="padding-top: 6px">
                   <div class="ui mini very compact buttons">
-                    <div class="ui active primary patch-set button" style="width: 12.5em;" data-filter="3">Heavensward (3.x)</div>
+                    <div class="ui active primary patch-set button" style="width: 12.5em" data-filter="3">Heavensward (3.x)</div>
                     <div class="ui active button" data-filter="3">3.0</div>
                     <div class="ui active button" data-filter="3.1">3.1</div>
                     <div class="ui active button" data-filter="3.2">3.2</div>
@@ -825,9 +841,9 @@ title: Home
                     <div class="ui active button" data-filter="3.5">3.5</div>
                   </div>
                 </div>
-                <div class="row" style="padding-top: 6px;">
+                <div class="row" style="padding-top: 6px">
                   <div class="ui mini very compact buttons">
-                    <div class="ui active primary patch-set button" style="width: 12.5em;" data-filter="4">Stormblood (4.x)</div>
+                    <div class="ui active primary patch-set button" style="width: 12.5em" data-filter="4">Stormblood (4.x)</div>
                     <div class="ui active button" data-filter="4">4.0</div>
                     <div class="ui active button" data-filter="4.1">4.1</div>
                     <div class="ui active button" data-filter="4.2">4.2</div>
@@ -836,9 +852,9 @@ title: Home
                     <div class="ui active button" data-filter="4.5">4.5</div>
                   </div>
                 </div>
-                <div class="row" style="padding-top: 6px;">
+                <div class="row" style="padding-top: 6px">
                   <div class="ui mini very compact buttons">
-                    <div class="ui active primary patch-set button" style="width: 12.5em;" data-filter="5">Shadowbringers (5.x)</div>
+                    <div class="ui active primary patch-set button" style="width: 12.5em" data-filter="5">Shadowbringers (5.x)</div>
                     <div class="ui active button" data-filter="5">5.0</div>
                     <div class="ui active button" data-filter="5.1">5.1</div>
                     <div class="ui active button" data-filter="5.2">5.2</div>
@@ -847,9 +863,9 @@ title: Home
                     <div class="ui active button" data-filter="5.5">5.5</div>
                   </div>
                 </div>
-                <div class="row" style="padding-top: 6px;">
+                <div class="row" style="padding-top: 6px">
                   <div class="ui mini very compact buttons">
-                    <div class="ui active primary patch-set button" style="width: 12.5em;" data-filter="6">Endwalker (6.x)</div>
+                    <div class="ui active primary patch-set button" style="width: 12.5em" data-filter="6">Endwalker (6.x)</div>
                     <div class="ui active button" data-filter="6">6.0</div>
                     <div class="ui active button" data-filter="6.1">6.1</div>
                     <div class="ui active button" data-filter="6.2">6.2</div>
@@ -858,9 +874,10 @@ title: Home
                     <div class="ui disabled button" data-filter="6.5">6.5</div>
                   </div>
                 </div>
-              </div><!-- column -->
-              <div class="column" style="width: unset;">
-                <div class="row" style="padding-bottom: 0.5rem;">显示：</div>
+              </div>
+              <!-- column -->
+              <div class="column" style="width: unset">
+                <div class="row" style="padding-bottom: 0.5rem">显示：</div>
                 <div class="row">
                   <div class="ui mini compact buttons" id="filterCompletion">
                     <div class="ui active button" data-filter="all">全部</div>
@@ -868,7 +885,7 @@ title: Home
                     <div class="ui button" data-filter="uncaught">未记录</div>
                   </div>
                 </div>
-                <div class="row" style="padding-top: 6px; padding-bottom: 0.5rem;">
+                <div class="row" style="padding-top: 6px; padding-bottom: 0.5rem">
                   <div class="ui mini compact buttons" id="filterExtra">
                     <div class="ui active button" data-filter="all">全部</div>
                     <div class="ui button" data-filter="big">鱼王</div>
@@ -876,33 +893,33 @@ title: Home
                     <div class="ui button" data-filter="aquarium">水族箱</div>
                   </div>
                 </div>
-                <div class="row" style="padding-top: 6px; padding-bottom: 0.5rem;">
+                <div class="row" style="padding-top: 6px; padding-bottom: 0.5rem">
                   <div class="field">
                     <div id="filterHideAlwaysAvailable" class="ui checked checkbox">
-                      <input type="checkbox" name="hideAlwaysAvailable" checked="checked" class="hidden" value="hideAlwaysAvailable"/>
+                      <input type="checkbox" name="hideAlwaysAvailable" checked="checked" class="hidden" value="hideAlwaysAvailable" />
                       <label>隐藏全天可钓的鱼</label>
                     </div>
                   </div>
                 </div>
-                <div class="row" style="padding-top: 0.5rem; padding-bottom: 0.5rem;">
-                  排序选项：
-                </div>
+                <div class="row" style="padding-top: 0.5rem; padding-bottom: 0.5rem">排序选项：</div>
                 <div class="row" id="sortingType">
                   <div class="field">
                     <div class="ui radio checked checkbox">
-                      <input type="radio" name="sortingType" checked="checked" class="hidden" value="windowPeriods"/>
+                      <input type="radio" name="sortingType" checked="checked" class="hidden" value="windowPeriods" />
                       <label>窗口期</label>
                     </div>
                   </div>
                   <div class="field">
                     <div class="ui radio checkbox">
-                      <input type="radio" name="sortingType" class="hidden" value="overallRarity"/>
+                      <input type="radio" name="sortingType" class="hidden" value="overallRarity" />
                       <label>稀有度</label>
                     </div>
                   </div>
                 </div>
-              </div><!-- column -->
-            </div><!-- row -->
+              </div>
+              <!-- column -->
+            </div>
+            <!-- row -->
             <div class="centered row">
               <div class="ui mini very compact buttons" id="checklist">
                 <div class="ui labeled icon button" data-action="import"><i class="upload icon"></i>导入设置</div>
@@ -921,11 +938,10 @@ title: Home
         <div class="header">New Fish Available</div>
         <div class="content">
           <p>
-            Welcome back! New fish have been added since your last visit. In order to avoid possible spoilers, this patch is not displayed automatically.
+            Welcome back! New fish have been added since your last visit. In order to avoid possible spoilers, this patch is not displayed
+            automatically.
           </p>
-          <p>
-            Would you like the new fish to be displayed now?
-          </p>
+          <p>Would you like the new fish to be displayed now?</p>
           <p>
             <i>(You can display these new fish later on via the site settings - the gears icon in the upper right)</i>
           </p>
@@ -945,16 +961,15 @@ title: Home
 
       <div class="ui container">
         <p>
-          FINAL FANTASY is a registered trademark of Square Enix Holdings Co., Ltd.<br/>
+          FINAL FANTASY is a registered trademark of Square Enix Holdings Co., Ltd.<br />
           FINAL FANTASY XIV © 2010 - 2022 SQUARE ENIX CO., LTD. All Rights Reserved.
         </p>
       </div>
     </div>
     <div class="ui bottom fixed menu">
-      {% assign git_repo = site.github.public_repositories | where: "full_name", site.github.repository_nwo %}
-      <div id="site-last-update" class="item"><b>Last Update: &ZeroWidthSpace;</b> <span id="site-version">{{ git_repo[0].updated_at }}</span></div>
+      <div id="site-last-update" class="item"><b>Last Update: &ZeroWidthSpace;</b> <span id="site-version"></span></div>
       <script>
-        ViewModel.checkForUpdates("{{ site.github.build_revision }}");
+        CheckForUpdates.checkForUpdates("");
       </script>
       <div class="right menu">
         <a class="icon item" href="https://discord.gg/AnFaDpN" data-tooltip="Fisherman's Horizon Discord" data-position="top right" target="_blank">
@@ -963,7 +978,13 @@ title: Home
         <a class="icon item" href="https://twitter.com/CarbunclePlushy" data-tooltip="Twitter" data-position="top right" target="_blank">
           <i class="twitter icon"></i>
         </a>
-        <a class="icon item" href="https://github.com/icykoneko/ff14-fish-tracker-app" data-tooltip="Github" data-position="top right" target="_blank">
+        <a
+          class="icon item"
+          href="https://github.com/icykoneko/ff14-fish-tracker-app"
+          data-tooltip="Github"
+          data-position="top right"
+          target="_blank"
+        >
           <i class="github icon"></i>
         </a>
       </div>
