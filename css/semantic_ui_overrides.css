@@ -1,47 +1,48 @@
 /* Large Monitor */
 @media only screen and (min-width: 1200px) and (max-width: 1499px) {
-  .ui.container {
+  .ui.ui.ui.container:not(.fluid) {
     width: 1127px;
     margin-left: auto !important;
     margin-right: auto !important;
   }
 
-  .ui.grid.container {
+  .ui.ui.ui.grid.container {
     width: calc( 1127px  +  2rem ) !important;
   }
 
-  .ui.relaxed.grid.container {
+  .ui.ui.ui.relaxed.grid.container {
     width: calc( 1127px  +  3rem ) !important;
   }
 
-  .ui.very.relaxed.grid.container {
+  .ui.ui.ui.very.relaxed.grid.container {
     width: calc( 1127px  +  5rem ) !important;
   }
 }
 /* Even larger Monitor */
 @media only screen and (min-width: 1500px) {
-  .ui.container {
+  .ui.ui.ui.container:not(.fluid) {
     width: 1427px;
     margin-left: auto !important;
     margin-right: auto !important;
   }
 
-  .ui.grid.container {
+  .ui.ui.ui.grid.container {
     width: calc( 1427px  +  2rem ) !important;
   }
 
-  .ui.relaxed.grid.container {
+  .ui.ui.ui.relaxed.grid.container {
     width: calc( 1427px  +  3rem ) !important;
   }
 
-  .ui.very.relaxed.grid.container {
+  .ui.ui.ui.very.relaxed.grid.container {
     width: calc( 1427px  +  5rem ) !important;
   }
 }
 
 /* Overrides for Semantic UI 2.2.10 - Icon */
 i.icon {
-  margin: inherit;
+  /* margin: inherit; */
+  margin: revert;
 }
 
 /* Overrides for Semantic UI 2.2.10 - Button */
@@ -50,11 +51,16 @@ i.icon {
   padding: 0.58928571em 0.58928571em 0.58928571em;
 }
 
-.ui[class*="very compact"].table th {
+.ui[class*="very compact"].table > tr > th,
+.ui[class*="very compact"].table > thead > tr > th,
+.ui[class*="very compact"].table > tbody > tr > th,
+.ui[class*="very compact"].table > tfoot > tr > th {
   padding: 0.2em 0.3em;
 }
 
-.ui[class*="very compact"].table td {
+.ui[class*="very compact"].table > tr > td,
+.ui[class*="very compact"].table > tbody > tr > td,
+.ui[class*="very compact"].table > tfoot > tr > td {
   padding: 0.2em 0.3em;
 }
 
@@ -85,6 +91,44 @@ i.icon {
   margin-left: 25%;
 }
 
+/* 
+ * Reverts changes made in:
+ * https://github.com/fomantic/Fomantic-UI/commit/1f7160203ee8a4c7c42dad2815113967571e97b9
+ */
+
+.ui.labeled.icon.buttons > .button > .icon:before,
+.ui.labeled.icon.button > .icon:before,
+.ui.labeled.icon.buttons > .button > .icon:after,
+.ui.labeled.icon.button > .icon:after {
+  display: block;
+  position: absolute;
+  width: 100%;
+  top: 50%;
+  text-align: center;
+  -webkit-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
+
+.ui.button > .icon:not(.button) {
+  height: 0.85714286em;
+}
+
+/*
+ * Reverts changes made in:
+ * https://github.com/fomantic/Fomantic-UI/commit/defb29e84339ca69f9f664e07000400b7bceb206
+ */
+.ui.button > .icon:not(.button) {
+  vertical-align: middle;
+}
+
+.ui.button:not(.icon) > .icon:not(.button):not(.dropdown),
+.ui.button:not(.icon) > .icons:not(.button):not(.dropdown) {
+  vertical-align: middle;
+}
+
+.ui.button:not(.icon) > .icons:not(.button):not(.dropdown) > .icon {
+  vertical-align: middle;
+}
 
 /*
  * Prevent transitions for select components.
@@ -228,17 +272,10 @@ i.icon.cloud.sun.rain:before {
   color: #ffffff !important;
 }
 
-/* Flushed Size Modal */
-
 .ui.flushed.modal {
   width: auto;
   max-width: 95%; /* don't exceed 95% of the width though... */
   margin-left: unset;
-  transform: translateX(-50%);
-}
-
-.ui.flushed.modal > .header:not(.ui) {
-  font-size: 1.3em;
 }
 
 .modals.dimmer .ui.flushed.scrolling.modal {
@@ -248,71 +285,19 @@ i.icon.cloud.sun.rain:before {
   margin-left: unset !important;
 }
 
-/* Due to the use of the transform style, we need to override any animations used... */
-.ui.flushed.modal.scale.transition.in {
-  -webkit-animation-name: scaleInFlushedModal;
-  animation-name: scaleInFlushedModal;
+/* Popup */
+.ui.inverted.popup {
+  border: rgba(255, 255, 255, 0.15) solid 1px;
 }
 
-.ui.flushed.modal.scale.transition.out {
-  -webkit-animation-name: scaleOutFlushedModal;
-  animation-name: scaleOutFlushedModal;
+/* Scrollbar corner */
+
+body ::-webkit-scrollbar-corner {
+  display: none;
 }
 
-@-webkit-keyframes scaleInFlushedModal {
-  0% {
-    opacity: 0;
-    -webkit-transform: translateX(-50%) scale(0.8);
-    transform: translateX(-50%) scale(0.8);
-  }
-
-  100% {
-    opacity: 1;
-    -webkit-transform: translateX(-50%) scale(1);
-    transform: translateX(-50%) scale(1);
-  }
-}
-
-@keyframes scaleInFlushedModal {
-  0% {
-    opacity: 0;
-    -webkit-transform: translateX(-50%) scale(0.8);
-    transform: translateX(-50%) scale(0.8);
-  }
-
-  100% {
-    opacity: 1;
-    -webkit-transform: translateX(-50%) scale(1);
-    transform: translateX(-50%) scale(1);
-  }
-}
-
-/* Out */
-
-@-webkit-keyframes scaleOutFlushedModal {
-  0% {
-    opacity: 1;
-    -webkit-transform: translateX(-50%) scale(1);
-    transform: translateX(-50%) scale(1);
-  }
-
-  100% {
-    opacity: 0;
-    -webkit-transform: translateX(-50%) scale(0.9);
-    transform: translateX(-50%) scale(0.9);
-  }
-}
-
-@keyframes scaleOutFlushedModal {
-  0% {
-    opacity: 1;
-    -webkit-transform: translateX(-50%) scale(1);
-    transform: translateX(-50%) scale(1);
-  }
-
-  100% {
-    opacity: 0;
-    -webkit-transform: translateX(-50%) scale(0.9);
-    transform: translateX(-50%) scale(0.9);
-  }
+.ui.accordion.menu .item > .fitted.title,
+.ui.accordion > .fitted.title,
+.ui.accordion .accordion > .fitted.title {
+  width: fit-content;
 }

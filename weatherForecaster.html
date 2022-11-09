@@ -407,6 +407,9 @@
           $("#LocalClock").text(dateFns.format(dateFns.toDate(x.timestamp), "HH:mm"));
         });
 
+        // Initialize the weather service.
+        weatherService.initializeWeatherTracking();
+
         $nextWindows = $("#nextWindows");
         $nextWindowsLabel = $("#nextWindowsLabel");
         var weatherWindowsTemplate = doT.template($('#weatherWindows-template').text());
