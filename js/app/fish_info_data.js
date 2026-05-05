@@ -36,7 +36,12 @@ const FISH_INFO = [
       "zone_ja": "リムサ・ロミンサ：上甲板層",
       "zone_de": "Obere Decks",
       "zone_fr": "Limsa Lominsa - Le Tillac",
-      "zone_ko": "림사 로민사 상층 갑판"
+      "zone_ko": "림사 로민사 상층 갑판",
+      "name_zh": "星里海带",
+      "desc_zh": "据说这种海带能够成长到1星里（约1600米）之长，在艾欧泽亚的五大海区均有分布。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "利姆萨·罗敏萨上层甲板"
     },
     {
       "id": 4925,
@@ -75,7 +80,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：中央森林",
       "zone_de": "Tiefer Wald",
       "zone_fr": "Forêt centrale",
-      "zone_ko": "검은장막 숲 중부삼림"
+      "zone_ko": "검은장막 숲 중부삼림",
+      "name_zh": "蝲蛄",
+      "desc_zh": "一种食欲特别旺盛的水生动物，据说钓上它甚至都不需要用钓钩。只要眼前出现了活动的东西，一律会用螯爪先抓住再说。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林中央林区"
     },
     {
       "id": 4926,
@@ -114,7 +124,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "鲢鱼",
+      "desc_zh": "这种鱼一旦进入繁殖期就会改变身体的颜色，头部、腹部还有尾部都会变得非常鲜艳，是一种非常受欢迎的观赏鱼，经常用来作为送给结婚新人的礼物。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 4869,
@@ -153,7 +168,12 @@ const FISH_INFO = [
       "zone_ja": "リムサ・ロミンサ：上甲板層",
       "zone_de": "Obere Decks",
       "zone_fr": "Limsa Lominsa - Le Tillac",
-      "zone_ko": "림사 로민사 상층 갑판"
+      "zone_ko": "림사 로민사 상층 갑판",
+      "name_zh": "梅尔托尔虾虎",
+      "desc_zh": "一种有条纹的海水鱼，经常是多种大型鱼的捕食对象，可以说是食物链的基础。捕鱼人们也非常喜欢用这种鱼做钓饵。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "利姆萨·罗敏萨上层甲板"
     },
     {
       "id": 4870,
@@ -192,7 +212,12 @@ const FISH_INFO = [
       "zone_ja": "リムサ・ロミンサ：上甲板層",
       "zone_de": "Obere Decks",
       "zone_fr": "Limsa Lominsa - Le Tillac",
-      "zone_ko": "림사 로민사 상층 갑판"
+      "zone_ko": "림사 로민사 상층 갑판",
+      "name_zh": "罗敏萨鳀鱼",
+      "desc_zh": "在很长一段时间里，人类都没有专门捕捞过这种鱼。不过有一次一个卢恩人在船舱内部发现了一条腐烂的鳀鱼，并且发现吃起来非常美味。从那之后，腌鳀鱼便逐渐走上了千家万户的餐桌。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "利姆萨·罗敏萨上层甲板"
     },
     {
       "id": 4927,
@@ -231,7 +256,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：中央森林",
       "zone_de": "Tiefer Wald",
       "zone_fr": "Forêt centrale",
-      "zone_ko": "검은장막 숲 중부삼림"
+      "zone_ko": "검은장막 숲 중부삼림",
+      "name_zh": "斑纹虾虎",
+      "desc_zh": "根据库尔札斯的民间传说，这种鱼的祖先有着能够在空中飞翔的能力，可是由于过于傲慢，受到了众神的惩罚，后世子孙只能永远潜伏在水底。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林中央林区"
     },
     {
       "id": 4928,
@@ -270,7 +300,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "小鲶鱼",
+      "desc_zh": "这种小鱼上钩的时候会发出“唧唧”的声音，大概是对被鱼饵骗上钩感到懊悔吧。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 4871,
@@ -309,7 +344,12 @@ const FISH_INFO = [
       "zone_ja": "リムサ・ロミンサ：上甲板層",
       "zone_de": "Obere Decks",
       "zone_fr": "Limsa Lominsa - Le Tillac",
-      "zone_ko": "림사 로민사 상층 갑판"
+      "zone_ko": "림사 로민사 상층 갑판",
+      "name_zh": "手指虾",
+      "desc_zh": "只有手指大小的小虾，经常用在各种煮菜中调味，同时也很适合做鱼饵。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "利姆萨·罗敏萨上层甲板"
     },
     {
       "id": 4929,
@@ -348,7 +388,12 @@ const FISH_INFO = [
       "zone_ja": "西ザナラーン",
       "zone_de": "Westliches Thanalan",
       "zone_fr": "Thanalan occidental",
-      "zone_ko": "서부 다날란"
+      "zone_ko": "서부 다날란",
+      "name_zh": "骨蝲蛄",
+      "desc_zh": "由于主要栖息的环境基本没有阳光，这种生物的甲壳完全变成了白色。特别是在蜕皮之后几乎是透明的。",
+      "record_zh": "河川",
+      "region_zh": "萨纳兰",
+      "zone_zh": "西萨纳兰"
     },
     {
       "id": 5460,
@@ -387,7 +432,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "白珊瑚",
+      "desc_zh": "看上去像石头，但实际上却是一种货真价实的生物。打磨之后会发出美丽的白色光泽，有着“海洋宝石”的美誉。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 4930,
@@ -426,7 +476,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "公主鳟",
+      "desc_zh": "虽然名为公主，但实际上却是对钓鱼新人来说非常适合练手的入门鱼种。另外对于已经技艺精湛的老手捕鱼人来说，晚年的时候也会通过这种鱼找回一些青春的回忆。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 4872,
@@ -465,7 +520,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "海云水母",
+      "desc_zh": "非常普通的水母，根据萨雷安的博物学家的研究，水母的成长会经历九个变态阶段。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 4931,
@@ -504,7 +564,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "幽暗虾虎",
+      "desc_zh": "在威尔布兰德岛的河流中能够找到这种小鱼，不过其实它们的生命力比想象中的强，即使在河流入海口这种淡水咸水混杂的地方，也对它们的生活基本没什么影响。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 4873,
@@ -543,7 +608,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "藤皮海参",
+      "desc_zh": "很多人都不喜欢藤皮海参的外型，不过在翠浪海的马兹拉雅岛和近东地区的萨维奈岛上，人们会将这种海参干燥后作为食物。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 4874,
@@ -582,7 +652,12 @@ const FISH_INFO = [
       "zone_ja": "リムサ・ロミンサ：下甲板層",
       "zone_de": "Untere Decks",
       "zone_fr": "Limsa Lominsa - L'Entrepont",
-      "zone_ko": "림사 로민사 하층 갑판"
+      "zone_ko": "림사 로민사 하층 갑판",
+      "name_zh": "海港鲱",
+      "desc_zh": "一种主要在港湾附近活动的鱼，是海钓的人的老朋友了。利姆萨·罗敏萨的人们更是非常喜欢这种鱼。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "利姆萨·罗敏萨下层甲板"
     },
     {
       "id": 4932,
@@ -621,7 +696,12 @@ const FISH_INFO = [
       "zone_ja": "グリダニア：新市街",
       "zone_de": "Neu-Gridania",
       "zone_fr": "Nouvelle Gridania",
-      "zone_ko": "그리다니아 신시가지"
+      "zone_ko": "그리다니아 신시가지",
+      "name_zh": "皮皮拉鱼",
+      "desc_zh": "非常凶猛的淡水食肉鱼，下水玩的孩子和家畜被它们咬伤的情况时有发生。不过经过红焖之后相当美味。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "格里达尼亚新街"
     },
     {
       "id": 4933,
@@ -660,7 +740,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "红蝲蛄",
+      "desc_zh": "这种蝲蛄在幼年时期还是蓝灰色，随着年龄不断增加，外壳的红色也逐渐加深。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4875,
@@ -699,7 +784,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "比阿纳可蛤蜊",
+      "desc_zh": "以其美味闻名于世的双壳贝类，一般住在海边的居民都会用来做各种家庭菜肴。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 4934,
@@ -738,7 +828,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "潜沙鱼",
+      "desc_zh": "有潜伏在水底并用沙子掩盖自己身形的习性，所以在拉诺西亚地区，形容一个人胆小懦弱时就会说他“像一条潜沙鱼”。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 4876,
@@ -777,7 +872,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "珊瑚蝶",
+      "desc_zh": "这种鱼在柠檬色的身体上还有些淡淡的花纹，令人赏心悦目。在喜欢金色的乌尔达哈富人群体中非常受欢迎。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 4935,
@@ -816,7 +916,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：中央森林",
       "zone_de": "Tiefer Wald",
       "zone_fr": "Forêt centrale",
-      "zone_ko": "검은장막 숲 중부삼림"
+      "zone_ko": "검은장막 숲 중부삼림",
+      "name_zh": "黄铜泥鳅",
+      "desc_zh": "又细又长的黄铜色淡水鱼，农耕民族出身的拉拉菲尔人非常喜欢吃，但是一般人只会觉得有种土腥味。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林中央林区"
     },
     {
       "id": 4877,
@@ -855,7 +960,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "莫拉比鲽鱼",
+      "desc_zh": "传说中，这种鱼曾经是淡水鱼，不过有一次山岳神奥修昂听到海洋女神利姆莱茵的呼唤动身前往时不小心将它踩死了。后来利姆莱茵可怜它的不幸，将它转生成为了一种扁平的海鱼。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 4936,
@@ -894,7 +1004,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：中央森林",
       "zone_de": "Tiefer Wald",
       "zone_fr": "Forêt centrale",
-      "zone_ko": "검은장막 숲 중부삼림"
+      "zone_ko": "검은장막 숲 중부삼림",
+      "name_zh": "白妙鲤",
+      "desc_zh": "杂食性的淡水鱼，因为什么都吃，所以钓鱼的时候各种鱼饵都有效，也因此广受捕鱼人的欢迎。烤熟之后撒点盐就能变身成为惊天美味。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林中央林区"
     },
     {
       "id": 4937,
@@ -933,7 +1048,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "阿巴拉提亚公鱼",
+      "desc_zh": "鱼虽小，却是库尔札斯地区一种非常贵重的食材。甚至有人在钓上这种鱼后当场就开始进行烹调。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 4938,
@@ -972,7 +1092,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "盲鱼",
+      "desc_zh": "由于长期处在没有光的环境中，盲鱼的眼睛已经退化了。好在它们的生活环境中没有天敌存在。捕食的时候会通过水流的变化感知猎物的位置。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 4878,
@@ -1011,7 +1136,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "石软蟹",
+      "desc_zh": "甲壳很硬，不好加工，肉也很少，不推荐食用。另外经常横刀夺走鱼饵的习性令很多捕鱼人咬牙切齿。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 4939,
@@ -1050,7 +1180,12 @@ const FISH_INFO = [
       "zone_ja": "西ザナラーン",
       "zone_de": "Westliches Thanalan",
       "zone_fr": "Thanalan occidental",
-      "zone_ko": "서부 다날란"
+      "zone_ko": "서부 다날란",
+      "name_zh": "弹涂鱼",
+      "desc_zh": "一种很奇妙的小鱼，能够灵活利用胸鳍在泥地里爬行。凸出来的眼睛使得它们在浅水中也能观察到外面的敌人。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "西萨纳兰"
     },
     {
       "id": 4940,
@@ -1089,7 +1224,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：北部森林",
       "zone_de": "Nordwald",
       "zone_fr": "Forêt du nord",
-      "zone_ko": "검은장막 숲 북부삼림"
+      "zone_ko": "검은장막 숲 북부삼림",
+      "name_zh": "虹鳟鱼",
+      "desc_zh": "有着七彩斑纹的淡水鱼，使用拟饵也能很轻松地钓上来。用很多种方式进行烹调都会得到不错的味道。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林北部林区"
     },
     {
       "id": 4941,
@@ -1128,7 +1268,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：東部森林",
       "zone_de": "Ostwald",
       "zone_fr": "Forêt de l'est",
-      "zone_ko": "검은장막 숲 동부삼림"
+      "zone_ko": "검은장막 숲 동부삼림",
+      "name_zh": "河蟹",
+      "desc_zh": "有着“河川清道夫”的别名，主要吃各种死掉的鱼类和藻类，能够保持河川的清洁。如果这种蟹绝种的话，恐怕所有的河川都要变污浊了。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林东部林区"
     },
     {
       "id": 4879,
@@ -1167,7 +1312,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "虎纹鳕",
+      "desc_zh": "身上的花纹十分显眼，与东洲奥萨德次大陆一种名为“虎”的野兽非常相似，故而得名。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 4942,
@@ -1206,7 +1356,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：北部森林",
       "zone_de": "Nordwald",
       "zone_fr": "Forêt du nord",
-      "zone_ko": "검은장막 숲 북부삼림"
+      "zone_ko": "검은장막 숲 북부삼림",
+      "name_zh": "斗鱼",
+      "desc_zh": "天性好斗，即使是同种也不放过。将两条这种鱼放入到同一个鱼缸中后很快就会展开你死我活的战斗。所以饲养的时候都是独门独院的。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林北部林区"
     },
     {
       "id": 4880,
@@ -1245,7 +1400,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "钢盔鲎",
+      "desc_zh": "非常奇特的一种生物，有着像板金头盔一样的外壳。原本人们都以为它和蟹是同一种类，但是博物学家阿特鲁纳却认为它们和蛛蝎的关系更近些。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 4943,
@@ -1284,7 +1444,12 @@ const FISH_INFO = [
       "zone_ja": "西ザナラーン",
       "zone_de": "Westliches Thanalan",
       "zone_fr": "Thanalan occidental",
-      "zone_ko": "서부 다날란"
+      "zone_ko": "서부 다날란",
+      "name_zh": "仙女鲈",
+      "desc_zh": "在艾欧泽亚地区很常见的小型鲈鱼，由于和暗鲈的栖息环境基本相同，这两种鱼之间存在着激烈的竞争关系。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "西萨纳兰"
     },
     {
       "id": 4944,
@@ -1323,7 +1488,12 @@ const FISH_INFO = [
       "zone_ja": "西ザナラーン",
       "zone_de": "Westliches Thanalan",
       "zone_fr": "Thanalan occidental",
-      "zone_ko": "서부 다날란"
+      "zone_ko": "서부 다날란",
+      "name_zh": "橡果蜗牛",
+      "desc_zh": "这是一种外来物种，原产于西方的新世界。由于背壳的形状而得到了“橡果”的名字。虽然可以食用，不过要是处理得不好的话会留下很重的土腥味。",
+      "record_zh": "河川",
+      "region_zh": "萨纳兰",
+      "zone_zh": "西萨纳兰"
     },
     {
       "id": 4881,
@@ -1362,7 +1532,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "罗斯利特牡蛎",
+      "desc_zh": "罗斯利特湾的特产，味道十分鲜美。在新鲜的牡蛎肉上滴几滴太阳柠檬的汁更是别有一番风味。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 4945,
@@ -1401,7 +1576,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "暗塘鳢",
+      "desc_zh": "平时基本是迟钝散漫的样子，但是在捕食的时候其灵敏度令人吃惊。据说当初是一位拉拉菲尔的王子引进到艾欧泽亚地区的。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 4946,
@@ -1440,7 +1620,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "拉诺西亚刺鱼",
+      "desc_zh": "在拉诺西亚的河流中随处可见。因为这种鱼比较擅长捕食小鱼，所以用诱饵鱼来钓是最合适的。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 4882,
@@ -1479,7 +1664,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "海神刀",
+      "desc_zh": "细长的身体两侧长有巨大的鱼鳍，能够在被大型鱼追赶的情况下跳出海面滑翔逃走。人们将它们在海面上飞翔的样子比喻成“海洋女神投掷的飞刀”。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 4947,
@@ -1518,7 +1708,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：中央森林",
       "zone_de": "Tiefer Wald",
       "zone_fr": "Forêt centrale",
-      "zone_ko": "검은장막 숲 중부삼림"
+      "zone_ko": "검은장막 숲 중부삼림",
+      "name_zh": "沟鲫鱼",
+      "desc_zh": "据传言说，当初格里达尼亚为了保证战乱中被包围情况下的食物，特地将很多这种鱼放到了护城的翡翠湖中。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林中央林区"
     },
     {
       "id": 4883,
@@ -1557,7 +1752,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "神仙鱼",
+      "desc_zh": "原产于南洋海区的暖水鱼，偶尔会随海流游到艾欧泽亚海区，所以这边也能钓到。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 4948,
@@ -1596,7 +1796,12 @@ const FISH_INFO = [
       "zone_ja": "高地ラノシア",
       "zone_de": "Oberes La Noscea",
       "zone_fr": "Haute-Noscea",
-      "zone_ko": "고지 라노시아"
+      "zone_ko": "고지 라노시아",
+      "name_zh": "铜鱼",
+      "desc_zh": "通过不断的人工选种培养出来的观赏鱼，通体散发出铜黄色的光辉，很受乌尔达哈贵族喜爱。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚高地"
     },
     {
       "id": 4949,
@@ -1635,7 +1840,12 @@ const FISH_INFO = [
       "zone_ja": "高地ラノシア",
       "zone_de": "Oberes La Noscea",
       "zone_fr": "Haute-Noscea",
-      "zone_ko": "고지 라노시아"
+      "zone_ko": "고지 라노시아",
+      "name_zh": "蓝铃鲑",
+      "desc_zh": "在河流中出生，在海洋中成长，随后再回到河流中产卵并迎接死亡。这种鱼经常被视作生命循环的象征。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚高地"
     },
     {
       "id": 4884,
@@ -1674,7 +1884,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "折刀贝",
+      "desc_zh": "据说这种贝类有种受到惊吓就会跳起来的习性，有些海鸟就会先往折刀贝的巢穴里丢小石头，等它们受到惊吓跳出来时趁机捕食。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 4950,
@@ -1713,7 +1928,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "泥软蟹",
+      "desc_zh": "经常将身形隐藏在泥土下面来躲避天敌的捕食，不过也正因为这一习性一开始让人误以为是“一种泥土里产生的巨像兵”。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 4885,
@@ -1752,7 +1972,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "蓝章鱼",
+      "desc_zh": "在水中游泳的时候会挥舞着数量众多的触手，看上去就像是在跳舞一样。不过关于这一动作即使是专家们也有着不同的见解，到底是求爱的行为还是除去废质的行为一直争执不下。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 4951,
@@ -1791,7 +2016,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：北部森林",
       "zone_de": "Nordwald",
       "zone_fr": "Forêt du nord",
-      "zone_ko": "검은장막 숲 북부삼림"
+      "zone_ko": "검은장막 숲 북부삼림",
+      "name_zh": "三色鲤",
+      "desc_zh": "一种经过品种改良的观赏鱼，从正上方看下去有着美丽至极的金银铜三重色。不过这种鱼只能通过人工培育才能产生，纯靠自然繁殖无法得到。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林北部林区"
     },
     {
       "id": 4952,
@@ -1830,7 +2060,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "深红蝲蛄",
+      "desc_zh": "深红的甲壳犹如鲜血，据传说这种蝲蛄是太阳女神阿泽玛流淌的鲜血孕育出的生物。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 4953,
@@ -1869,7 +2104,12 @@ const FISH_INFO = [
       "zone_ja": "高地ラノシア",
       "zone_de": "Oberes La Noscea",
       "zone_fr": "Haute-Noscea",
-      "zone_ko": "고지 라노시아"
+      "zone_ko": "고지 라노시아",
+      "name_zh": "翡翠鳗",
+      "desc_zh": "身体的颜色像翡翠一样深，不过据说根据食性和栖息水域不同，体表的颜色也会有些微妙的区别。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚高地"
     },
     {
       "id": 4886,
@@ -1908,7 +2148,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "海毒鲀",
+      "desc_zh": "带有沉默毒素的鱼，非常危险。据说曾经有一个家庭不小心将这种鱼端上了餐桌，结果吃完之后大家都不会说话了，家族间的联系也随之切断，最后导致整个家族彻底离散。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4954,
@@ -1947,7 +2192,12 @@ const FISH_INFO = [
       "zone_ja": "高地ラノシア",
       "zone_de": "Oberes La Noscea",
       "zone_fr": "Haute-Noscea",
-      "zone_ko": "고지 라노시아"
+      "zone_ko": "고지 라노시아",
+      "name_zh": "圆蚌",
+      "desc_zh": "由于会在体内积聚杂质，所以不太适合食用。不过这种特性多少也会对栖息水域的水质有所帮助。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚高地"
     },
     {
       "id": 4955,
@@ -1986,7 +2236,12 @@ const FISH_INFO = [
       "zone_ja": "高地ラノシア",
       "zone_de": "Oberes La Noscea",
       "zone_fr": "Haute-Noscea",
-      "zone_ko": "고지 라노시아"
+      "zone_ko": "고지 라노시아",
+      "name_zh": "暖水鳟",
+      "desc_zh": "一种只能在暖水中生存的鱼类，而且用拟饵也很好上钩，非常受到捕鱼人初学者的喜爱。尤其是钓上鱼之后还能够顺势在附近的温泉享受一下。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚高地"
     },
     {
       "id": 4956,
@@ -2025,7 +2280,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "玻璃刺鱼",
+      "desc_zh": "玻璃一样几乎透明的身体使得这种鱼的存在感十分稀薄，直到近年才被人正式发现。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 4957,
@@ -2064,7 +2324,12 @@ const FISH_INFO = [
       "zone_ja": "高地ラノシア",
       "zone_de": "Oberes La Noscea",
       "zone_fr": "Haute-Noscea",
-      "zone_ko": "고지 라노시아"
+      "zone_ko": "고지 라노시아",
+      "name_zh": "四眼鱼",
+      "desc_zh": "过去曾经有过一段时期盛传“吃了这种鱼会提高视力”，可是后来由于实在太难吃而不了了之了。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚高地"
     },
     {
       "id": 4887,
@@ -2103,7 +2368,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "刀鳍沙丁鱼",
+      "desc_zh": "这种鱼的鳍像刀剑一样锐利，也正因此得到了刀鳍的名字。其锋利程度甚至能够割破渔网逃生。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 4958,
@@ -2142,7 +2412,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "黑鳗",
+      "desc_zh": "白天待在巢穴中一动不动，夜晚才会出来寻找食物。另外，这种鳗鱼是做鳗鱼派的绝佳材料。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 4959,
@@ -2181,7 +2456,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "暗鲈",
+      "desc_zh": "从南方大陆带回来的品种，南方大陆虽然有很多生物已经绝种了，不过这种鱼的生命力仍然很顽强。即使来到新世界之后它们也在努力地繁殖后代。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 5461,
@@ -2220,7 +2500,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "蓝珊瑚",
+      "desc_zh": "迷人的蓝色会令人印象深刻。人们对这种颜色冠以其生息的海洋的名字——“罗海蓝”。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4888,
@@ -2259,7 +2544,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "魔梭鱼",
+      "desc_zh": "一种巨大的鱼，虽然经常有人会将这种鱼称为“海中的食人魔”，不过跟真正的食人魔比起来应该还是这种鱼比较好对付。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 4960,
@@ -2298,7 +2588,12 @@ const FISH_INFO = [
       "zone_ja": "中央ザナラーン",
       "zone_de": "Zentrales Thanalan",
       "zone_fr": "Thanalan central",
-      "zone_ko": "중부 다날란"
+      "zone_ko": "중부 다날란",
+      "name_zh": "圣盾虾",
+      "desc_zh": "长着犹如盾牌一样的外壳，因此得到了传说中的“圣盾”之名。根据博物学家们的研究，这种虾可能是相当古老的一个物种。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "中萨纳兰"
     },
     {
       "id": 4961,
@@ -2337,7 +2632,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "清道琵琶鱼",
+      "desc_zh": "有着奇特嘴型的小鱼，主要靠吃水藻为生。通常最大也只能成长到5星寸左右。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 4889,
@@ -2376,7 +2676,12 @@ const FISH_INFO = [
       "zone_ja": "西ザナラーン",
       "zone_de": "Westliches Thanalan",
       "zone_fr": "Thanalan occidental",
-      "zone_ko": "서부 다날란"
+      "zone_ko": "서부 다날란",
+      "name_zh": "钓鮟鱇",
+      "desc_zh": "这种鱼俗称“钓手鱼”，能够靠头上的发光突起吸引小鱼靠近之后捕食。对捕鱼人来说是很有缘分的鱼吧。",
+      "record_zh": "近海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "西萨纳兰"
     },
     {
       "id": 4890,
@@ -2415,7 +2720,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "海马",
+      "desc_zh": "在给这种鱼起名的时候，学会里就“海马”和“海龙”两个名字争论不休，可是这群人里明明谁都没见过马和龙长什么样子……",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4962,
@@ -2454,7 +2764,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "上爬刺鱼",
+      "desc_zh": "据说因为这种鱼最早是在树上被发现的，人们以为这种鱼有着爬树的能力，所以给它命名为上爬刺鱼。不过后来发现其实是被鸟抓上去的……",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 4963,
@@ -2493,7 +2808,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：北部森林",
       "zone_de": "Nordwald",
       "zone_fr": "Forêt du nord",
-      "zone_ko": "검은장막 숲 북부삼림"
+      "zone_ko": "검은장막 숲 북부삼림",
+      "name_zh": "黑鲶鱼",
+      "desc_zh": "潜藏在湖泊底部的大型鱼，嘴边的胡须有着感知器的作用，能够察觉到猎物引起的震动，并且能够将眼前的猎物一口吞下。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林北部林区"
     },
     {
       "id": 4891,
@@ -2532,7 +2852,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "比阿纳可鲷鱼",
+      "desc_zh": "有着招牌性的樱花色体表，以手指虾为主食。其中以比阿纳可岛产的鲷鱼最为美味。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4964,
@@ -2571,7 +2896,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "黑鬼鱼",
+      "desc_zh": "一种很可怕的鱼，能够放电将猎物击晕。每年都会有一些人因为不小心靠近了这种鱼而遭到电击。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 4892,
@@ -2610,7 +2940,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "黑鳎",
+      "desc_zh": "扁平的身体好像鞋底一样，烧烤之后浇上金钱蘑汤汁是不可多得的美味。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4965,
@@ -2649,7 +2984,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "八目鳗",
+      "desc_zh": "嘴里生有很多刺，能够吸附在猎物的身体上吸取体液。据说曾经是乌尔达哈王侯贵族专享的食物。",
+      "record_zh": "河川",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 4966,
@@ -2688,7 +3028,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "披骨鱼",
+      "desc_zh": "这种淡水鱼总是身披动物的头骨，不过不知道具体的动机是什么。可能是在争夺地盘的时候身体大的个体会因为披着的头骨比较大而有更多的优势。",
+      "record_zh": "河川",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 4893,
@@ -2727,7 +3072,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "锤头鲨",
+      "desc_zh": "一种头部像锤子一样的鲨鱼，基本是群体行动，最大的鱼群甚至能够超过100条。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 4967,
@@ -2766,7 +3116,12 @@ const FISH_INFO = [
       "zone_ja": "東ザナラーン",
       "zone_de": "Östliches Thanalan",
       "zone_fr": "Thanalan oriental",
-      "zone_ko": "동부 다날란"
+      "zone_ko": "동부 다날란",
+      "name_zh": "宇格拉姆鲑鱼",
+      "desc_zh": "作为食材非常受欢迎的一种淡水鱼。每年都成群结队沿着河流洄游，无论是对魔物还是野兽来说都是贵重的食物。",
+      "record_zh": "河川",
+      "region_zh": "萨纳兰",
+      "zone_zh": "东萨纳兰"
     },
     {
       "id": 4894,
@@ -2805,7 +3160,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "苍皮海参",
+      "desc_zh": "北洋之民的传统中有将这种海参切片生吃的习惯，据说口感非常特别。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4968,
@@ -2844,7 +3204,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：中央森林",
       "zone_de": "Tiefer Wald",
       "zone_fr": "Forêt centrale",
-      "zone_ko": "검은장막 숲 중부삼림"
+      "zone_ko": "검은장막 숲 중부삼림",
+      "name_zh": "斑纹琵琶鱼",
+      "desc_zh": "嘴型很特别，能够吸附在岩石表面上。身上的斑纹也非常美丽。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林中央林区"
     },
     {
       "id": 5544,
@@ -2883,7 +3248,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "绿灯球藻",
+      "desc_zh": "能够发光的一种水藻，关于发光的原理现在学术界还没有任何定论，不过有种说法是可能是彷徨在现世的亡灵的杰作。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 4895,
@@ -2922,7 +3292,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "苍茫鲱",
+      "desc_zh": "无论是作为食材还是作为大型鱼的钓饵都十分合适，是一种重要的海洋资源。是捕鱼人行会中捕捞量最高的鱼种。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4969,
@@ -2961,7 +3336,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "带鱼",
+      "desc_zh": "细长的身体好像带子一样，并且被坚硬的鳞片牢牢地包裹着。偶尔会浮到水面上进行换气。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 4896,
@@ -3000,7 +3380,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "灰海金枪鱼",
+      "desc_zh": "味道肥美的大型鱼，是猫魅族最喜欢的食物。据说在东方人们还有生吃的文化，钓上这种鱼后就立刻切开处理。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4970,
@@ -3039,7 +3424,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "神握鳉",
+      "desc_zh": "在神握角发现的鱼，据说有很强的耐毒性，并且可以作为推测水质的依据。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 4971,
@@ -3078,7 +3468,12 @@ const FISH_INFO = [
       "zone_ja": "東ザナラーン",
       "zone_de": "Östliches Thanalan",
       "zone_fr": "Thanalan oriental",
-      "zone_ko": "동부 다날란"
+      "zone_ko": "동부 다날란",
+      "name_zh": "净骨蜗牛",
+      "desc_zh": "因为这种蜗牛总是附着在动物残骸的白骨上，所以有人认为它们是“妖异的爪牙”。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "东萨纳兰"
     },
     {
       "id": 4972,
@@ -3117,7 +3512,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "蔓根跳鱼",
+      "desc_zh": "蔓根沼的特有品种，能够依靠胸鳍离开水面跳跃前进。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 4897,
@@ -3156,7 +3556,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "叶海龙",
+      "desc_zh": "在海马与海龙的命名之争中，海龙派最终没能获取胜利，于是他们顽强地找到了这种和海马有近亲关系的新生物，终于用上了海龙这个名字。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 4973,
@@ -3195,7 +3600,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "骨舌鱼",
+      "desc_zh": "尖尖的下颚能够将小型的鱼和虫子整个吞下去。据说是非常古老的鱼种，从古到今一直没有改变形态。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 4898,
@@ -3234,7 +3644,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "满月沙丁鱼",
+      "desc_zh": "经常深夜里成群在海面游泳，水面在月光的照耀下会显出乳白色的光辉。据说这种鱼接受过月亮神梅茵菲娜的祝福。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4974,
@@ -3273,7 +3688,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "硬毛蟹",
+      "desc_zh": "钳子上生有细小的绒毛，看上去有点像耐热手套。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4899,
@@ -3312,7 +3732,12 @@ const FISH_INFO = [
       "zone_ja": "西ザナラーン",
       "zone_de": "Westliches Thanalan",
       "zone_fr": "Thanalan occidental",
-      "zone_ko": "서부 다날란"
+      "zone_ko": "서부 다날란",
+      "name_zh": "哈拉尔黑线鳕",
+      "desc_zh": "这种鱼的肉非常紧，即使煮很久也不会煮烂，所以经常会用到煮制菜肴中。据说曾是北海的明君所喜好的食物。",
+      "record_zh": "近海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "西萨纳兰"
     },
     {
       "id": 4975,
@@ -3351,7 +3776,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：中央森林",
       "zone_de": "Tiefer Wald",
       "zone_fr": "Forêt centrale",
-      "zone_ko": "검은장막 숲 중부삼림"
+      "zone_ko": "검은장막 숲 중부삼림",
+      "name_zh": "蒙凯恩凯鱼",
+      "desc_zh": "据说，这种观赏鱼最早是由一位名叫蒙凯·恩凯的拉拉菲尔人从南洋带到艾欧泽亚来的，并作为友好的礼物赠送给了黑衣森林的角尊。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林中央林区"
     },
     {
       "id": 4976,
@@ -3390,7 +3820,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "樱鳟",
+      "desc_zh": "只生活在河流及湖泊等内陆地区的淡水鱼。警戒心很强，对于钓者来说技术要求非常高。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 4900,
@@ -3429,7 +3864,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "白蝶贝",
+      "desc_zh": "这种贝虽然不适合食用，但是却能够产生出稀有的白珍珠。现在人们都急于确立一种养殖法来保证珍珠的产量。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4977,
@@ -3468,7 +3908,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "沙鱼",
+      "desc_zh": "所谓“沙海”，便是由非常细小的沙粒形成的沙漠。其中生存着很多沙海鱼，这种鱼在沙海鱼中处于食物链的最底层。",
+      "record_zh": "沙海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 4978,
@@ -3507,7 +3952,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "银鱼",
+      "desc_zh": "通过不断的人工选种培养出来的观赏鱼，通体散发出银白色的光辉，据说是三代养殖人员几十年的心血结晶。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4979,
@@ -3546,7 +3996,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "小丑鳅",
+      "desc_zh": "身上显眼的花纹好像小丑的服装，是一种十分贵重的观赏鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 5032,
@@ -3585,7 +4040,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "沙鲷鱼",
+      "desc_zh": "这种沙海鱼能够通过振动细小的鳍使沙粒液化。虽然看上去很像鲷鱼，不过其实关系并不是很近。",
+      "record_zh": "沙海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 4901,
@@ -3624,7 +4084,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "薰衣草印鱼",
+      "desc_zh": "通过吸盘吸附在鲸鱼及鲨鱼身上的小型寄生鱼。人们认为这种鱼能够停止周围的时间，趁机吸附到大鱼的身上，所以用光阴神最喜欢的花为它起了名字。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4980,
@@ -3663,7 +4128,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "铠甲琵琶鱼",
+      "desc_zh": "因为鳞片过于坚硬，导致很少有大型鱼有勇气对铠甲琵琶鱼发动攻击。也正因为如此，这种鱼有着足够的时间成长到相当大的尺寸。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 4981,
@@ -3702,7 +4172,12 @@ const FISH_INFO = [
       "zone_ja": "高地ラノシア",
       "zone_de": "Oberes La Noscea",
       "zone_fr": "Haute-Noscea",
-      "zone_ko": "고지 라노시아"
+      "zone_ko": "고지 라노시아",
+      "name_zh": "巨鲈",
+      "desc_zh": "在淡水鱼中属于相当大型的一种鱼类。体型巨大的同时食量也非常巨大，钓鱼的时候用大一些的活饵比较容易钓到。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚高地"
     },
     {
       "id": 5033,
@@ -3741,7 +4216,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "沙鲶鱼",
+      "desc_zh": "一种大型沙海鱼，捕食的对象除了小型沙海鱼及虫子之外，有时甚至还会对陆地上的魔物发起进攻。肉质肥厚鲜美，但是经常混有大量的沙子导致烹饪起来十分麻烦。",
+      "record_zh": "沙海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 4902,
@@ -3780,7 +4260,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "气泡鱼",
+      "desc_zh": "愤怒的时候会像气球一样膨胀起来，配上全身的棘刺，样子十分恐怖。别名“海上爆弹”。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4982,
@@ -3819,7 +4304,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "威罗迪纳鲤鱼",
+      "desc_zh": "一种杂食性的淡水鱼，用拟饵也能轻易钓到。在格里达尼亚地区，这种鱼是制作烤鱼的固定食材。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 4983,
@@ -3858,7 +4348,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "斑点鲀",
+      "desc_zh": "主要栖息在河口等淡水海水交汇的水域。身上的斑点显得十分可爱，作为观赏鱼非常受欢迎，可是却十分难以饲养。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 5034,
@@ -3897,7 +4392,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "土遁鱼",
+      "desc_zh": "能够十分迅速地潜藏到沙中，旁人看来就像妖术一样。因此得到了与东方的暗杀术相同的名字。",
+      "record_zh": "沙海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 4984,
@@ -3936,7 +4436,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "黄金鳅",
+      "desc_zh": "鳅鱼种出现这种闪着金光的品种实在非常罕见，可能是突发变异产生的吧。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 5035,
@@ -3975,7 +4480,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "飞沙鱼",
+      "desc_zh": "这种沙海鱼有着非常强的滑翔能力，能够乘着沙尘暴飞出相当远的距离。绿洲的居民都用这种鱼的名字来形容有勇无谋的人。",
+      "record_zh": "沙海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 4985,
@@ -4014,7 +4524,12 @@ const FISH_INFO = [
       "zone_ja": "東ザナラーン",
       "zone_de": "Östliches Thanalan",
       "zone_fr": "Thanalan oriental",
-      "zone_ko": "동부 다날란"
+      "zone_ko": "동부 다날란",
+      "name_zh": "纳尔札尔鳗鱼",
+      "desc_zh": "冠以商贸神之名，周身闪着黄金光芒的鳗鱼。因为过于显眼逐渐养成了夜行的习性。",
+      "record_zh": "河川",
+      "region_zh": "萨纳兰",
+      "zone_zh": "东萨纳兰"
     },
     {
       "id": 4986,
@@ -4053,7 +4568,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "绯红鳟",
+      "desc_zh": "阿巴拉提亚地区的居民都很清楚如何用拟饵来钓这种鱼。因为身体是鲜血一样的红色，过去曾被误认为吸血鱼。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 4987,
@@ -4092,7 +4612,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "盘丽鱼",
+      "desc_zh": "扁平的身体却有着鲜艳的色彩，外型非常漂亮。据说是随着贸易船从南洋群岛来到艾欧泽亚地区的。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 5036,
@@ -4131,7 +4656,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "蚁狮蛞蝓",
+      "desc_zh": "在大作家戴文公卿的旅行记«地底都市见闻记»中有所记载，书中说这种蛞蝓是地下世界的使者，不过貌似没有人相信。",
+      "record_zh": "沙海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 5462,
@@ -4170,7 +4700,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "红珊瑚",
+      "desc_zh": "犹如鲜血一般红的珊瑚，象征着生命力。在拉诺西亚经常被用来当做祝贺得子的礼品。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 4988,
@@ -4209,7 +4744,12 @@ const FISH_INFO = [
       "zone_ja": "高地ラノシア",
       "zone_de": "Oberes La Noscea",
       "zone_fr": "Haute-Noscea",
-      "zone_ko": "고지 라노시아"
+      "zone_ko": "고지 라노시아",
+      "name_zh": "石绿湖鳟鱼",
+      "desc_zh": "石绿湖地区特有的品种，经常被附近的鸟类捕食。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚高地"
     },
     {
       "id": 4989,
@@ -4248,7 +4788,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "火狱蜗牛",
+      "desc_zh": "蜥蜴人族认为这种蜗牛火红色的背壳是从火神伊弗利特的爪子上产生的，因此视其为神圣的食物。",
+      "record_zh": "湖泊",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 5037,
@@ -4287,7 +4832,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "沙丘蝠鲼",
+      "desc_zh": "这种沙海鱼能够登上沙丘顶端乘风滑翔，之后直接将猎物包裹住现场捕食。",
+      "record_zh": "沙海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 4903,
@@ -4326,7 +4876,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "银鲨",
+      "desc_zh": "虽说平时这种鲨鱼都只是以中型鱼类为目标，不过也罕见地出现过袭击人类的情况。所以还是不要在它们的活动范围内游泳比较好。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 4990,
@@ -4365,7 +4920,12 @@ const FISH_INFO = [
       "zone_ja": "東ザナラーン",
       "zone_de": "Östliches Thanalan",
       "zone_fr": "Thanalan oriental",
-      "zone_ko": "동부 다날란"
+      "zone_ko": "동부 다날란",
+      "name_zh": "王家琵琶鱼",
+      "desc_zh": "在乌尔达哈先王萨萨巴尔陛下的加冕仪式上，有一位商人献上了这种观赏鱼，于是后来人们就给这种鱼加上了“王家”的名字。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "东萨纳兰"
     },
     {
       "id": 4991,
@@ -4404,7 +4964,12 @@ const FISH_INFO = [
       "zone_ja": "外地ラノシア",
       "zone_de": "Äußeres La Noscea",
       "zone_fr": "Noscea extérieure",
-      "zone_ko": "외지 라노시아"
+      "zone_ko": "외지 라노시아",
+      "name_zh": "雷纹鱼",
+      "desc_zh": "一种有着雷电花纹的罕见淡水鱼。据说黑衣森林中的护月之民认为这种带有雷电花纹的鱼是强力的象征。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚外地"
     },
     {
       "id": 4992,
@@ -4443,7 +5008,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：東部森林",
       "zone_de": "Ostwald",
       "zone_fr": "Forêt de l'est",
-      "zone_ko": "검은장막 숲 동부삼림"
+      "zone_ko": "검은장막 숲 동부삼림",
+      "name_zh": "龙门鱼",
+      "desc_zh": "传说中当初龙族挥血创造眷属时，无意中将一滴血溅到了河流里，于是变成了这种鱼。因此这种鱼为了能够更加接近飞在空中的龙，奋力练出了能够攀登瀑布的力量。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林东部林区"
     },
     {
       "id": 4993,
@@ -4482,7 +5052,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "刀背鱼",
+      "desc_zh": "身上的鳞片闪耀着金属的光辉，整体的形状犹如一把刀，于是因此得名。不过看起来锋利度不太行。",
+      "record_zh": "河川",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 4904,
@@ -4521,7 +5096,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "梭子鰆",
+      "desc_zh": "有着锐利的牙齿，尤其喜欢捕食甲壳类动物的大型鱼。虽然作为食物味道不很理想，不过吃下之后会令人充满力量，于是经常用作药用。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 4905,
@@ -4560,7 +5140,12 @@ const FISH_INFO = [
       "zone_ja": "グリダニア：旧市街",
       "zone_de": "Alt-Gridania",
       "zone_fr": "Vieille Gridania",
-      "zone_ko": "그리다니아 구시가지"
+      "zone_ko": "그리다니아 구시가지",
+      "name_zh": "求雨鱼",
+      "desc_zh": "这种鱼一到下雨天就会异常兴奋，也就更容易上钩。因此，森林的居民们逐渐开始认为是这种鱼在祈求下雨了，",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "格里达尼亚旧街"
     },
     {
       "id": 4994,
@@ -4599,7 +5184,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：北部森林",
       "zone_de": "Nordwald",
       "zone_fr": "Forêt du nord",
-      "zone_ko": "검은장막 숲 북부삼림"
+      "zone_ko": "검은장막 숲 북부삼림",
+      "name_zh": "橡根鱼",
+      "desc_zh": "庞大的身体像橡树的根一样，虽然肉比较厚，口感尚可，不过味道寡淡，并不好吃。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林北部林区"
     },
     {
       "id": 4995,
@@ -4638,7 +5228,12 @@ const FISH_INFO = [
       "zone_ja": "高地ラノシア",
       "zone_de": "Oberes La Noscea",
       "zone_fr": "Haute-Noscea",
-      "zone_ko": "고지 라노시아"
+      "zone_ko": "고지 라노시아",
+      "name_zh": "杜父鱼",
+      "desc_zh": "主要生息在溪流的中心地区，不过在艾欧泽亚的各地也都有所分布。平时主要躲藏在石头的缝隙中，以捕食小虫小鱼为生。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚高地"
     },
     {
       "id": 5466,
@@ -4677,7 +5272,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "黑蝶贝",
+      "desc_zh": "能够产生出黑珍珠的超罕见双壳贝类。因为整体来说黑珍珠数量都很少，所以被视作最高级的收藏品。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 4996,
@@ -4716,7 +5316,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "南方狗鱼",
+      "desc_zh": "非常凶猛的食肉鱼，不仅仅是小鱼小贝，还有青蛙，甚至鼠类和低空捕食的鸟类都不放过，是北方狗鱼的近亲。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 4997,
@@ -4755,7 +5360,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "北方狗鱼",
+      "desc_zh": "南方狗鱼的近亲，不过栖息地有所不同。要分辨这两种鱼很简单，尾巴红色的为北方，尾巴蓝色的为南方。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 4998,
@@ -4794,7 +5404,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "地灵鲀",
+      "desc_zh": "名字由地灵一族得来，不过具体出处呢，既有人说是“像地灵族一样小”，也有人说是“地灵族用炼金术给这种鱼上了色。”",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4906,
@@ -4833,7 +5448,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "鹦鹉螺",
+      "desc_zh": "古代种生物，被海盗们奉为圣物。其坚固的外壳经常被加工成酒杯，用来品尝庆祝胜利的美酒。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 4999,
@@ -4872,7 +5492,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "射水鱼",
+      "desc_zh": "这种鱼能够利用喷水将水面上的飞虫击落。在利姆萨·罗敏萨，人们通常用这种鱼的名字称呼火枪名射手。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 5038,
@@ -4911,7 +5536,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "云水母",
+      "desc_zh": "海月水母等浮空水母的近亲，将近一半的身体是用来储存飞行气体的气囊。",
+      "record_zh": "云海",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 5000,
@@ -4950,7 +5580,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "哥布林刺鱼",
+      "desc_zh": "据说是哥布林族在巡礼途中抓获的鱼种，随后被带回了艾欧泽亚。哥布林族好像都非常喜欢吃这种鱼。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 5001,
@@ -4989,7 +5624,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "永恒鲤",
+      "desc_zh": "永恒川特有的一种淡水鱼，十分稀有，据说看到这种鱼跳出水面的身影会得到三天的好运气。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4907,
@@ -5028,7 +5668,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "刺鳗",
+      "desc_zh": "据说这种鱼的身长能够到达1星码。过去人们都觉得它不好吃，所以即使钓到了也总是扔掉或用作田地里的肥料。不过近年来好像出现了很多味道还过得去的新做法。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 5002,
@@ -5067,7 +5712,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "暗斗鱼",
+      "desc_zh": "领地意识非常强，能够像暗杀者一样将其他鱼逐个排除。也正因为这个习性，利用以小钓大的方式来钓这种鱼成功性最高。",
+      "record_zh": "湖泊",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 5003,
@@ -5106,7 +5756,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "淤泥跳鱼",
+      "desc_zh": "耐毒性很高，即使在水质很差的环境也能生存。不过在这种环境中也会在体内积攒毒素，所以这种鱼无法食用。",
+      "record_zh": "湖泊",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 5039,
@@ -5145,7 +5800,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "天鱼",
+      "desc_zh": "虽然很久以前就有过这种鱼的记录，不过因为没有任何标本所以一直有人对其真实性表示怀疑。别名“飞天杖”。",
+      "record_zh": "云海",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 4908,
@@ -5184,7 +5844,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "隆头鱼",
+      "desc_zh": "这种鱼成熟之后头上会有一块显眼的突起，同类之间会利用这块突起互相冲撞进行激烈的决斗。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 5040,
@@ -5223,7 +5888,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "破云飞鱼",
+      "desc_zh": "利用上升气流飞上天空，之后再急速降下捕食猎物。其速度之快甚至能够穿透飞空艇的气球。",
+      "record_zh": "云海",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 5004,
@@ -5262,7 +5932,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "震雷鱼",
+      "desc_zh": "在能够发电的鱼中魔力最强的一种。因此得到了强力雷魔法“震雷”之名。",
+      "record_zh": "湖泊",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 5005,
@@ -5301,7 +5976,12 @@ const FISH_INFO = [
       "zone_ja": "北ザナラーン",
       "zone_de": "Nördliches Thanalan",
       "zone_fr": "Thanalan septentrional",
-      "zone_ko": "북부 다날란"
+      "zone_ko": "북부 다날란",
+      "name_zh": "雀鳝",
+      "desc_zh": "力量非常大，即使上钩了想要成功钓起来也需要相当的技术。据说有博物学家认为这也是一种古代鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "北萨纳兰"
     },
     {
       "id": 5041,
@@ -5340,7 +6020,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "飞蝠鲼",
+      "desc_zh": "这种云海鱼的扁平身体可以接受大气中的风属性以太，同时还会像蝙蝠一样利用超声波来定位周围的情况。",
+      "record_zh": "云海",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 4909,
@@ -5379,7 +6064,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "平鱼",
+      "desc_zh": "通常在水比较浅的近海处栖息，在海底一动不动地等待猎物的靠近。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 5006,
@@ -5418,7 +6108,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "北洲鲈",
+      "desc_zh": "由北洲伊尔萨巴德大陆引进的品种，据说与其红色的眼睛目光交汇会招来不幸。",
+      "record_zh": "湖泊",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 5007,
@@ -5457,7 +6152,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "帕戈尔赞盘丽鱼",
+      "desc_zh": "蜥蜴人族最喜欢吃的鱼类。他们将这种鱼从帕戈尔赞带到了萨纳兰。",
+      "record_zh": "河川",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 5008,
@@ -5496,7 +6196,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "争斗琵琶鱼",
+      "desc_zh": "这种鱼最为出名的习性便是会围绕产卵场所展开激烈的竞争。犹如竞技场内的格斗家一般用身体互相较量。",
+      "record_zh": "河川",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 5042,
@@ -5535,7 +6240,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "扬帆鱼",
+      "desc_zh": "能够捕捉风属性以太的皮膜犹如帆船上的船帆。据说看到其美妙身影的人会交到好运。",
+      "record_zh": "云海",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 4910,
@@ -5574,7 +6284,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "海魔鱼",
+      "desc_zh": "无论任何人看到这种鱼都会感到背后发寒，但是味道却十分鲜美。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 5009,
@@ -5613,7 +6328,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "繁星鳟鱼",
+      "desc_zh": "身上的斑点犹如繁星点点。人们通常都认为这种鱼是行星神妮美雅的杰作。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 5010,
@@ -5652,7 +6372,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "战争神狗鱼",
+      "desc_zh": "犹如战争女神哈罗妮一般勇猛善战，在伊修加德还有骑士将这种鱼作为自己的纹章。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 5011,
@@ -5691,7 +6416,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "金鱼",
+      "desc_zh": "当初从远东引进时价格非常高，不过随着大量繁殖现在的价格已经降低了很多。贵族们很喜欢在自家庭院的水池中饲养。",
+      "record_zh": "湖泊",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 5043,
@@ -5730,7 +6460,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "撒沟厉钓鮟鱇",
+      "desc_zh": "撒沟厉沙漠中生息的沙海鱼，经常用其发光的拟饵器官勾引行人，一旦有人误以为那是宝石便会遭到袭击。",
+      "record_zh": "沙海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 5044,
@@ -5769,7 +6504,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "浮云碟",
+      "desc_zh": "在民间传说中，曾经有一位国王被难吃的鱼激怒，连盘子一起丢入了云海，而这却成为了这种鱼转生的契机。",
+      "record_zh": "云海",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 4911,
@@ -5808,7 +6548,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "海岩龙虾",
+      "desc_zh": "以味道鲜美而闻名的大型龙虾。各地的美食家们经常争论如何烹调这种虾才会得到最鲜美的味道。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 5012,
@@ -5847,7 +6592,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "吸血八目鳗",
+      "desc_zh": "口中有着密密麻麻小刺的怪鱼，能够附着在猎物身体上吸光鲜血。即使是野兽和魔物也难逃它的魔爪。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 5013,
@@ -5886,7 +6636,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "山岳神杜父鱼",
+      "desc_zh": "在传说中，山岳与放浪之神奥修昂曾有过在山中迷路的经历，当时为这位大神指明方向的，正是这种鱼的祖先。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 4912,
@@ -5925,7 +6680,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "拟鮟鱇",
+      "desc_zh": "平时多栖息在河流入海口，偶尔会活动到沿岸地区。因为被网捕住后反而会吃掉其他落网的鱼，所以捕鱼人都很讨厌它。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 5014,
@@ -5964,7 +6724,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "洞穴螯虾",
+      "desc_zh": "要在这种虾切断钓线之前将它回收需要相当高的拉竿收线技巧。可以说是对捕鱼人技术的最大考验。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 5015,
@@ -6003,7 +6768,12 @@ const FISH_INFO = [
       "zone_ja": "高地ラノシア",
       "zone_de": "Oberes La Noscea",
       "zone_fr": "Haute-Noscea",
-      "zone_ko": "고지 라노시아"
+      "zone_ko": "고지 라노시아",
+      "name_zh": "豹鱼",
+      "desc_zh": "每年都会有些捕鱼人被这种鱼咬伤。伤痕犹如被长须豹咬过一样痛。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚高地"
     },
     {
       "id": 4913,
@@ -6042,7 +6812,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "小撒拉奥斯",
+      "desc_zh": "这种鱼被认为是传说中的大海蛇撒拉奥斯之子。平时主要在深海活动，身上的肉几乎没有能够食用的部分。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4914,
@@ -6081,7 +6856,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "愿贝",
+      "desc_zh": "据说曾经有人因为被愿贝夹住了脚，无法脱身而在涨潮时被溺死了。不过实际上这种贝不会那么快关上贝壳的。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 5016,
@@ -6120,7 +6900,12 @@ const FISH_INFO = [
       "zone_ja": "外地ラノシア",
       "zone_de": "Äußeres La Noscea",
       "zone_fr": "Noscea extérieure",
-      "zone_ko": "외지 라노시아"
+      "zone_ko": "외지 라노시아",
+      "name_zh": "大钝甲鱼",
+      "desc_zh": "生命中的大部分时间都在睡觉，可以说是懒汉的象征。只有在黎明左右的短暂时间带里会开始觅食之类的活动。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚外地"
     },
     {
       "id": 5017,
@@ -6159,7 +6944,12 @@ const FISH_INFO = [
       "zone_ja": "東ザナラーン",
       "zone_de": "Östliches Thanalan",
       "zone_fr": "Thanalan oriental",
-      "zone_ko": "동부 다날란"
+      "zone_ko": "동부 다날란",
+      "name_zh": "日轮",
+      "desc_zh": "这种鱼身上的黄色斑纹看上去像是有阳光从中透出。据说蜥蜴人族视其为火神伊弗利特祝福过的圣物。",
+      "record_zh": "河川",
+      "region_zh": "萨纳兰",
+      "zone_zh": "东萨纳兰"
     },
     {
       "id": 4915,
@@ -6198,7 +6988,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "麻希鲯鳅",
+      "desc_zh": "这种鱼大多栖息在南洋水域，名字中的“麻希”是拉拉菲尔族古语中“力量强大”的意思。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 4916,
@@ -6237,7 +7032,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "大比目鱼",
+      "desc_zh": "生性喜欢水温较低的海底，在换季时会随海流移动到更容易生活的海域。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 5018,
@@ -6276,7 +7076,12 @@ const FISH_INFO = [
       "zone_ja": "北ザナラーン",
       "zone_de": "Nördliches Thanalan",
       "zone_fr": "Thanalan septentrional",
-      "zone_ko": "북부 다날란"
+      "zone_ko": "북부 다날란",
+      "name_zh": "长吻鳄鳝",
+      "desc_zh": "凶猛的巨鱼，沙漠之民经常用这种鱼来吓唬那些不听话的孩子。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "北萨纳兰"
     },
     {
       "id": 5019,
@@ -6315,7 +7120,12 @@ const FISH_INFO = [
       "zone_ja": "北ザナラーン",
       "zone_de": "Nördliches Thanalan",
       "zone_fr": "Thanalan septentrional",
-      "zone_ko": "북부 다날란"
+      "zone_ko": "북부 다날란",
+      "name_zh": "乌兹刀背鱼",
+      "desc_zh": "这种鱼的体型加上外表简直和制法已经失传的“乌兹钢匕首”一模一样，因此得名。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "北萨纳兰"
     },
     {
       "id": 5020,
@@ -6354,7 +7164,12 @@ const FISH_INFO = [
       "zone_ja": "高地ラノシア",
       "zone_de": "Oberes La Noscea",
       "zone_fr": "Haute-Noscea",
-      "zone_ko": "고지 라노시아"
+      "zone_ko": "고지 라노시아",
+      "name_zh": "巨鲶鱼",
+      "desc_zh": "身体巨大得出奇，据说要将这种鱼钓起来需要几个人的力量。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚高地"
     },
     {
       "id": 5045,
@@ -6393,7 +7208,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "旅沙鳗",
+      "desc_zh": "在撒沟厉沙漠产卵，在大尾流成长，由于其洄游路线和东方的贸易路线基本重合，因此也有“商队鱼”的别名。",
+      "record_zh": "沙海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 4917,
@@ -6432,7 +7252,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "马兹拉雅枪鱼",
+      "desc_zh": "游泳速度极快的大型海鱼。传说中由于这种鱼偷看过海洋女神利姆莱茵入浴，因此被施以了直至死亡都无法停止游泳的诅咒。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4918,
@@ -6471,7 +7296,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "腔棘鱼",
+      "desc_zh": "主要栖息在深海区，只有繁殖期时会出现在海岸附近。也是一种非常著名的古代鱼种。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 5021,
@@ -6510,7 +7340,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "腐鱼",
+      "desc_zh": "外皮有着惊人的腐臭味道，没有任何人会想要将其当作食物。不过貌似里面的肉既没有毒也没有臭味，非常清淡。",
+      "record_zh": "湖泊",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 5046,
@@ -6549,7 +7384,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "喙嘴龙",
+      "desc_zh": "潜藏在库尔札斯云海中的大型食肉生物。伊修加德的居民中很多人都认为其是龙族的眷属。",
+      "record_zh": "云海",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 4919,
@@ -6588,7 +7428,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "巨型乌贼",
+      "desc_zh": "虽然偶尔能够在海岸打捞到这种大乌贼的尸体，不过直到今天，活捉这种乌贼依旧是难度最高的工作。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 4920,
@@ -6627,7 +7472,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "基迦章鱼",
+      "desc_zh": "恶名昭彰的大章鱼，其能够将航船击沉的传说不仅在艾欧泽亚流传，甚至东方地区也有所耳闻。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 4921,
@@ -6666,7 +7516,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "翻车鱼",
+      "desc_zh": "非常罕见的海鱼，只有极少的人见过其在海面软绵绵地漂浮着。据说这种鱼曾经帮助过落水者返回岸边，因此深受广大水手喜爱。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 4922,
@@ -6705,7 +7560,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "恐鱼",
+      "desc_zh": "有着强韧的剑状颚，即使巨大的鲨鱼也不过是这种鱼的盘中餐。被鱼人族视为圣物。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 5022,
@@ -6744,7 +7604,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：東部森林",
       "zone_de": "Ostwald",
       "zone_fr": "Forêt de l'est",
-      "zone_ko": "검은장막 숲 동부삼림"
+      "zone_ko": "검은장막 숲 동부삼림",
+      "name_zh": "蘑菇蟹",
+      "desc_zh": "甲壳上的蘑菇能够令人产生幻觉，吃下后会说出“我变成了妖精，和空中的鳗鱼派一起起舞，并且领略到了42之终极真理”之类的胡话。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林东部林区"
     },
     {
       "id": 5023,
@@ -6783,7 +7648,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "雷神鱼",
+      "desc_zh": "因为这种鱼经常在天候大乱时出来活动，因此被冠上了“雷神”之名。同时还有个别名“呼风唤雨者”。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 5024,
@@ -6822,7 +7692,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "斑点雀鳝",
+      "desc_zh": "在各种雀鳝中体格最为巨大，绝对不是技术一般的捕鱼人能够钓上的。",
+      "record_zh": "湖泊",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 5025,
@@ -6861,7 +7736,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "煌鱼",
+      "desc_zh": "据说其黑色的鱼子蘸上食盐有着绝妙的味道。不过也正是因为这点，现在这种鱼的数量在急剧减少。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 5026,
@@ -6900,7 +7780,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：北部森林",
       "zone_de": "Nordwald",
       "zone_fr": "Forêt du nord",
-      "zone_ko": "검은장막 숲 북부삼림"
+      "zone_ko": "검은장막 숲 북부삼림",
+      "name_zh": "弓鳍鱼",
+      "desc_zh": "根据角尊听取到的元灵的说法，这种鱼从世界开辟之时就一直保持着这种姿态，从来没有改变。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林北部林区"
     },
     {
       "id": 5027,
@@ -6939,7 +7824,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "环棘鱼",
+      "desc_zh": "非常长寿的鱼种，据说甚至能够活1000年，不过现在还无法证实真伪。通常都作为长寿的象征。",
+      "record_zh": "河川",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 4923,
@@ -6978,7 +7868,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "巨齿鲨",
+      "desc_zh": "到处都有食人传说的凶残鲨鱼。据说即使是勇猛无比的北海之王，在打退这条鱼时也损失了一条手臂。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 4924,
@@ -7017,7 +7912,12 @@ const FISH_INFO = [
       "zone_ja": "西ザナラーン",
       "zone_de": "Westliches Thanalan",
       "zone_fr": "Thanalan occidental",
-      "zone_ko": "서부 다날란"
+      "zone_ko": "서부 다날란",
+      "name_zh": "锯鲛",
+      "desc_zh": "传说中这种鱼曾经锯穿过一条载有上百人的大船，因此水手们都认为其是不吉利的鱼。也正因为如此，能够成功降服这种鱼的捕鱼人会得到各处的尊敬。",
+      "record_zh": "近海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "西萨纳兰"
     },
     {
       "id": 5028,
@@ -7056,7 +7956,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "泷太郎",
+      "desc_zh": "在很久很久以前，一位来自远东旅行者将一颗干燥的卵当作“宝石”献给了当时的幻术皇。随后从那颗卵中孵化出了这种鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 5029,
@@ -7095,7 +8000,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：北部森林",
       "zone_de": "Nordwald",
       "zone_fr": "Forêt du nord",
-      "zone_ko": "검은장막 숲 북부삼림"
+      "zone_ko": "검은장막 숲 북부삼림",
+      "name_zh": "巨骨舌鱼",
+      "desc_zh": "体型非常巨大，身长甚至能超过精灵族人。经常有人会将这种鱼误认为是一条大蛇。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林北部林区"
     },
     {
       "id": 5030,
@@ -7134,7 +8044,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "庞鱼",
+      "desc_zh": "活了100年以上的超稀有大鱼。鱼卵味道十分鲜美，可是却有着致命的剧毒。",
+      "record_zh": "河川",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 5031,
@@ -7173,7 +8088,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "丛林鲶鱼",
+      "desc_zh": "传说中的大鱼，据说这种鱼能够成长到像原牛一样大，现在这些鱼就潜藏在接雨草树林里……",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 6185,
@@ -7212,7 +8132,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "精金幼龟",
+      "desc_zh": "在当年祭典时从近东岛屿运来的渡渡鸟蛋中，有一批精金龟的蛋混了进去，后来这些小龟在艾欧泽亚逐渐成长并野性化了。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 6191,
@@ -7251,7 +8176,12 @@ const FISH_INFO = [
       "zone_ja": "東ザナラーン",
       "zone_de": "Östliches Thanalan",
       "zone_fr": "Thanalan oriental",
-      "zone_ko": "동부 다날란"
+      "zone_ko": "동부 다날란",
+      "name_zh": "巨蝌蚪",
+      "desc_zh": "现在看起来很可爱，可是过不了多久就会长出四肢，并且变得越来越恶心……真是越想心情越复杂……",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "东萨纳兰"
     },
     {
       "id": 7678,
@@ -7290,7 +8220,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "扎尔艾拉",
+      "desc_zh": "一种成长到了异常尺寸的个体，并且带有致命的毒素，一旦吃下去必定会葬送性命。也正因如此，这种鱼得到了传说中的死亡天使的名字。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 7679,
@@ -7329,7 +8264,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "无赖王",
+      "desc_zh": "无赖川的霸王，即使度过了繁殖期也会保留吸引雌性的妖艳体色，持续不断地诱惑着周围的异性。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 7680,
@@ -7368,7 +8308,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "山神印",
+      "desc_zh": "非常长寿的大型鲽鱼，有传说这种个体就是被山岳神奥修昂踩踏之后转生的个体。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 7681,
@@ -7407,7 +8352,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "高声鲶鱼",
+      "desc_zh": "小鲶鱼以能够发出噪音而闻名，可是在高声鲶鱼面前那不过是悦耳的铃声。一旦被钓起来，高声鲶鱼就会发出超大音量的噪音，一旦成功把捕鱼人吓跑，它就有活路了。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 7682,
@@ -7446,7 +8396,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "水晶刺鱼",
+      "desc_zh": "极为罕见的刺鱼，从内脏到骨骼几乎全部是透明的，在光照下犹如水晶一般闪亮。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 7683,
@@ -7485,7 +8440,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：東部森林",
       "zone_de": "Ostwald",
       "zone_fr": "Forêt de l'est",
-      "zone_ko": "검은장막 숲 동부삼림"
+      "zone_ko": "검은장막 숲 동부삼림",
+      "name_zh": "莫尔巴",
+      "desc_zh": "经过了无数的战斗之后幸存下来的斗鱼，也因此获得了传说中的剑斗士的名号。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林东部林区"
     },
     {
       "id": 7684,
@@ -7524,7 +8484,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "拾荒鮟鱇",
+      "desc_zh": "无论是酒瓶还是钓竿，拾荒鮟鱇能够吞下一切嘴边的东西，人称海中古董商。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 7685,
@@ -7563,7 +8528,12 @@ const FISH_INFO = [
       "zone_ja": "リムサ・ロミンサ：上甲板層",
       "zone_de": "Obere Decks",
       "zone_fr": "Limsa Lominsa - Le Tillac",
-      "zone_ko": "림사 로민사 상층 갑판"
+      "zone_ko": "림사 로민사 상층 갑판",
+      "name_zh": "金鳍蝶",
+      "desc_zh": "在阳光下的金鳍蝶会像金币一样闪闪发光，据说很多贪心海盗被它诱惑跳入海中，结果从此杳无音讯。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "利姆萨·罗敏萨上层甲板"
     },
     {
       "id": 7686,
@@ -7602,7 +8572,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "巨鲨",
+      "desc_zh": "原本只是一条普通的银鲨，不过它在与古代章鱼和怪物鳄鱼的死斗中取得了最后的胜利，也因此成为了海中一霸。如果能把它钓上来一定会拯救很多人的性命。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 7687,
@@ -7641,7 +8616,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "鳞脚螺",
+      "desc_zh": "世上罕见的螺，身上披着硫化铁做成的鳞。因为它能够自己制作铠甲，于是还有个别名叫做“铸甲贝”。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 7688,
@@ -7680,7 +8660,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "隐沙鱼",
+      "desc_zh": "虽然开拓者之间经常能听到关于这种鱼的种种传闻，但是由于能够完美地隐藏在沙中，甚至有人怀疑它到底是否真的存在了。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 7689,
@@ -7719,7 +8704,12 @@ const FISH_INFO = [
       "zone_ja": "中央ザナラーン",
       "zone_de": "Zentrales Thanalan",
       "zone_fr": "Thanalan central",
-      "zone_ko": "중부 다날란"
+      "zone_ko": "중부 다날란",
+      "name_zh": "暗骑士",
+      "desc_zh": "一种十分谨慎的暗鲈，为了能够在邪嗣的残酷环境生存下去，它能够付出任何代价。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "中萨纳兰"
     },
     {
       "id": 7690,
@@ -7758,7 +8748,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "银君",
+      "desc_zh": "一种大型古代鱼，能够长到3星码（约3米）长，拉力也十分强劲，能够成功钓上这种鱼的人都是了不起的战士。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 7691,
@@ -7797,7 +8792,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "剑齿鳕",
+      "desc_zh": "巨大的虎纹鳕，有着像刀剑一样锐利的尖牙。经常有钓者在从它的嘴里拔鱼钩时被咬掉手指。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 7692,
@@ -7836,7 +8836,12 @@ const FISH_INFO = [
       "zone_ja": "中央ザナラーン",
       "zone_de": "Zentrales Thanalan",
       "zone_fr": "Thanalan central",
-      "zone_ko": "중부 다날란"
+      "zone_ko": "중부 다날란",
+      "name_zh": "梦幻虾虎",
+      "desc_zh": "对于空腹的流民来说，能够吃到一条如此巨大的鱼简直是梦幻中的场面。只可惜空有巨大的身躯，味道十分恶劣……",
+      "record_zh": "河川",
+      "region_zh": "萨纳兰",
+      "zone_zh": "中萨纳兰"
     },
     {
       "id": 7693,
@@ -7875,7 +8880,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "海神剑",
+      "desc_zh": "海神刀的远亲，据说这种鱼就是当初海洋女神利姆莱茵投向山岳神奥修昂的剑，因为奥修昂看到了她在沐浴时的样子。在那次事件之后，奥修昂转而将爱意献给了慈爱女神梅茵菲娜。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 7694,
@@ -7914,7 +8924,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：東部森林",
       "zone_de": "Ostwald",
       "zone_fr": "Forêt de l'est",
-      "zone_ko": "검은장막 숲 동부삼림"
+      "zone_ko": "검은장막 숲 동부삼림",
+      "name_zh": "暗兵鳢",
+      "desc_zh": "非常长寿的一种暗塘鳢，成长到了像岩石一样大。经常躲在岩石的背阴处等待着小鱼主动送上门来。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林东部林区"
     },
     {
       "id": 7695,
@@ -7953,7 +8968,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：北部森林",
       "zone_de": "Nordwald",
       "zone_fr": "Forêt du nord",
-      "zone_ko": "검은장막 숲 북부삼림"
+      "zone_ko": "검은장막 숲 북부삼림",
+      "name_zh": "审判鳐",
+      "desc_zh": "这种鱼有着非常强的毒性，在过去的格里达尼亚，人们曾经将嫌疑犯投入到饲养这种鱼的水池中，依靠神的审判来断定嫌疑犯是否有罪。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林北部林区"
     },
     {
       "id": 7696,
@@ -7992,7 +9012,12 @@ const FISH_INFO = [
       "zone_ja": "グリダニア：新市街",
       "zone_de": "Neu-Gridania",
       "zone_fr": "Nouvelle Gridania",
-      "zone_ko": "그리다니아 신시가지"
+      "zone_ko": "그리다니아 신시가지",
+      "name_zh": "酿血鱼",
+      "desc_zh": "红茶川的王者，会对在河川中游泳的人发动攻击，咬破动脉流出的血会令红茶川的水变得更加红。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "格里达尼亚新街"
     },
     {
       "id": 7697,
@@ -8031,7 +9056,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "仙后鲈",
+      "desc_zh": "斗争心非常强的仙女鲈，甚至连大型暗鲈都会被它赶跑。被当地的捕鱼人们奉为仙女的主宰。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 7698,
@@ -8070,7 +9100,12 @@ const FISH_INFO = [
       "zone_ja": "中央ザナラーン",
       "zone_de": "Zentrales Thanalan",
       "zone_fr": "Thanalan central",
-      "zone_ko": "중부 다날란"
+      "zone_ko": "중부 다날란",
+      "name_zh": "滑溜帝王",
+      "desc_zh": "拥有鱼类中首屈一指的光滑皮肤，即使是近卫骑士罗罗玛雅这位空手抓鱼的传奇人物也不得不败下阵来。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "中萨纳兰"
     },
     {
       "id": 7699,
@@ -8109,7 +9144,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：北部森林",
       "zone_de": "Nordwald",
       "zone_fr": "Forêt du nord",
-      "zone_ko": "검은장막 숲 북부삼림"
+      "zone_ko": "검은장막 숲 북부삼림",
+      "name_zh": "蓝寡妇",
+      "desc_zh": "即使产卵期结束后也能够存活下来的蓝铃鲑。在格里达尼亚是长寿的象征。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林北部林区"
     },
     {
       "id": 7700,
@@ -8148,7 +9188,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：中央森林",
       "zone_de": "Tiefer Wald",
       "zone_fr": "Forêt centrale",
-      "zone_ko": "검은장막 숲 중부삼림"
+      "zone_ko": "검은장막 숲 중부삼림",
+      "name_zh": "人面鲤",
+      "desc_zh": "每次看到这种鲤鱼都会令人感慨命运的无常。从正面看它时会看到一张人脸若隐若现，令人毛骨悚然。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林中央林区"
     },
     {
       "id": 7701,
@@ -8187,7 +9232,12 @@ const FISH_INFO = [
       "zone_ja": "グリダニア：旧市街",
       "zone_de": "Alt-Gridania",
       "zone_fr": "Vieille Gridania",
-      "zone_ko": "그리다니아 구시가지"
+      "zone_ko": "그리다니아 구시가지",
+      "name_zh": "倔强鲫鱼",
+      "desc_zh": "多年以来从未被人成功钓起来过的倔强鲫鱼，令众多尝试挑战的钓鱼好手无功而返。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "格里达尼亚旧街"
     },
     {
       "id": 7702,
@@ -8226,7 +9276,12 @@ const FISH_INFO = [
       "zone_ja": "東ザナラーン",
       "zone_de": "Östliches Thanalan",
       "zone_fr": "Thanalan oriental",
-      "zone_ko": "동부 다날란"
+      "zone_ko": "동부 다날란",
+      "name_zh": "朝圣泥鱼",
+      "desc_zh": "弹涂鱼通常在地上的旅行都不会很远，不过这条鱼为了寻找它的圣地已经走过了让所有人都惊讶不已的距离。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "东萨纳兰"
     },
     {
       "id": 7703,
@@ -8265,7 +9320,12 @@ const FISH_INFO = [
       "zone_ja": "中央ザナラーン",
       "zone_de": "Zentrales Thanalan",
       "zone_fr": "Thanalan central",
-      "zone_ko": "중부 다날란"
+      "zone_ko": "중부 다날란",
+      "name_zh": "垂暮蝲蛄",
+      "desc_zh": "与其他骨蝲蛄不同，垂暮蝲蛄的壳已经柔软到了一定境界，甚至可以在钓者认为上钩了的瞬间轻松脱身。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "中萨纳兰"
     },
     {
       "id": 7704,
@@ -8304,7 +9364,12 @@ const FISH_INFO = [
       "zone_ja": "東ザナラーン",
       "zone_de": "Östliches Thanalan",
       "zone_fr": "Thanalan oriental",
-      "zone_ko": "동부 다날란"
+      "zone_ko": "동부 다날란",
+      "name_zh": "净髓蜗牛",
+      "desc_zh": "这种净骨蜗牛最喜欢人类的骨头，看看它的尺寸，不知道牺牲了多少人……",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "东萨纳兰"
     },
     {
       "id": 7705,
@@ -8343,7 +9408,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：中央森林",
       "zone_de": "Tiefer Wald",
       "zone_fr": "Forêt centrale",
-      "zone_ko": "검은장막 숲 중부삼림"
+      "zone_ko": "검은장막 숲 중부삼림",
+      "name_zh": "外科医生",
+      "desc_zh": "螯爪锋利的深红蝲蛄，能够用利爪切开水蜥的腹部进行捕食。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林中央林区"
     },
     {
       "id": 7706,
@@ -8382,7 +9452,12 @@ const FISH_INFO = [
       "zone_ja": "西ザナラーン",
       "zone_de": "Westliches Thanalan",
       "zone_fr": "Thanalan occidental",
-      "zone_ko": "서부 다날란"
+      "zone_ko": "서부 다날란",
+      "name_zh": "泥巨蟹兵",
+      "desc_zh": "成长到了规格之外的泥软蟹，每次一动起来就让人想到简直是巨像兵在活动。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "西萨纳兰"
     },
     {
       "id": 7707,
@@ -8421,7 +9496,12 @@ const FISH_INFO = [
       "zone_ja": "リムサ・ロミンサ：下甲板層",
       "zone_de": "Untere Decks",
       "zone_fr": "Limsa Lominsa - L'Entrepont",
-      "zone_ko": "림사 로민사 하층 갑판"
+      "zone_ko": "림사 로민사 하층 갑판",
+      "name_zh": "猛犸章鱼",
+      "desc_zh": "从遥远的太古时代一直生存至今的古代章鱼，巨鲨永远的劲敌，二者一旦相遇便会展开殊死决斗。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "利姆萨·罗敏萨下层甲板"
     },
     {
       "id": 7708,
@@ -8460,7 +9540,12 @@ const FISH_INFO = [
       "zone_ja": "グリダニア：旧市街",
       "zone_de": "Alt-Gridania",
       "zone_fr": "Vieille Gridania",
-      "zone_ko": "그리다니아 구시가지"
+      "zone_ko": "그리다니아 구시가지",
+      "name_zh": "圣母鲤",
+      "desc_zh": "罗罗力特是富商的同时也是一位著名的美食家，他曾经提供了巨额的赏金寻求这种大鲤鱼。不过之后不久便因为吃腻了鱼鲜而撤回了赏金。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "格里达尼亚旧街"
     },
     {
       "id": 7709,
@@ -8499,7 +9584,12 @@ const FISH_INFO = [
       "zone_ja": "中央ラノシア",
       "zone_de": "Zentrales La Noscea",
       "zone_fr": "Noscea centrale",
-      "zone_ko": "중부 라노시아"
+      "zone_ko": "중부 라노시아",
+      "name_zh": "高刺鱼",
+      "desc_zh": "君临尼姆河的一种大型刺鱼。小小的诱饵鱼根本无法引起它的注意，曾经有人目击过它无视附近的诱饵悠闲自得地在水中游泳。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "中拉诺西亚"
     },
     {
       "id": 7710,
@@ -8538,7 +9628,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "希尔德拉",
+      "desc_zh": "一种超大型海龙。它的名字也有一定的来历：传说中曾经有一条海龙为了拯救它的女海盗朋友，将整条海盗船从大漩涡中拖了出来。能被命为这个名字也是这种海龙的荣幸吧。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 7711,
@@ -8577,7 +9672,12 @@ const FISH_INFO = [
       "zone_ja": "西ザナラーン",
       "zone_de": "Westliches Thanalan",
       "zone_fr": "Thanalan occidental",
-      "zone_ko": "서부 다날란"
+      "zone_ko": "서부 다날란",
+      "name_zh": "铆钉牡蛎",
+      "desc_zh": "能够牢固地吸附在海底岩盘上的巨大牡蛎。据说要想将它钓起来，需要能够拉开岩盘的力量。",
+      "record_zh": "海岸",
+      "region_zh": "萨纳兰",
+      "zone_zh": "西萨纳兰"
     },
     {
       "id": 7712,
@@ -8616,7 +9716,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "剪刀手雅克",
+      "desc_zh": "这种石软蟹经常将固定船身的绳索剪断，导致多条船莫名漂离港口，因此莫拉比造船厂的船工们决心联手将它驱除出去。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 7713,
@@ -8655,7 +9760,12 @@ const FISH_INFO = [
       "zone_ja": "グリダニア：新市街",
       "zone_de": "Neu-Gridania",
       "zone_fr": "Nouvelle Gridania",
-      "zone_ko": "그리다니아 신시가지"
+      "zone_ko": "그리다니아 신시가지",
+      "name_zh": "招雨王",
+      "desc_zh": "能够招来暴风雨的招雨鱼之王。曾有目击记录说在大暴雨的夜晚有条巨大的鱼跳出了湖面。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "格里达尼亚新街"
     },
     {
       "id": 7714,
@@ -8694,7 +9804,12 @@ const FISH_INFO = [
       "zone_ja": "西ザナラーン",
       "zone_de": "Westliches Thanalan",
       "zone_fr": "Thanalan occidental",
-      "zone_ko": "서부 다날란"
+      "zone_ko": "서부 다날란",
+      "name_zh": "铜镜",
+      "desc_zh": "突发变异的铜鱼，身上的鳞片都像镜面一样光洁，能够凭借耀眼的反射光将其他鱼赶走，自己独占饵食。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "西萨纳兰"
     },
     {
       "id": 7902,
@@ -8733,7 +9848,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "鱼大叔",
+      "desc_zh": "这种怪鱼的脸很像一个喝醉了酒的鲁加族大叔，有人说它是受到了十二神的惩罚变成了这个样子，所以终日栖息在不会见光的地底湖中。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 7903,
@@ -8772,7 +9892,12 @@ const FISH_INFO = [
       "zone_ja": "低地ラノシア",
       "zone_de": "Unteres La Noscea",
       "zone_fr": "Basse-Noscea",
-      "zone_ko": "저지 라노시아"
+      "zone_ko": "저지 라노시아",
+      "name_zh": "陨石幸存者",
+      "desc_zh": "钢盔在黑暗中如是所梦，在毁灭的阵阵波涛之中，抗争者与祈愿者们迎来了新生。勇敢的捕鱼人，愿钢盔指引你们。请再次集结起来，见证这陨石下的幸存之物。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚低地"
     },
     {
       "id": 7904,
@@ -8811,7 +9936,12 @@ const FISH_INFO = [
       "zone_ja": "高地ラノシア",
       "zone_de": "Oberes La Noscea",
       "zone_fr": "Haute-Noscea",
-      "zone_ko": "고지 라노시아"
+      "zone_ko": "고지 라노시아",
+      "name_zh": "圣鳟贞德",
+      "desc_zh": "被活捉之后先是被放到了滚烫的锅里蒸了一刻钟，之后又被敲晕放到了滚烫的热汤之中，可是即使这样，这条鱼仍然顽强地活了下来，最终厨师将它放回了湖水之中。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚高地"
     },
     {
       "id": 7905,
@@ -8850,7 +9980,12 @@ const FISH_INFO = [
       "zone_ja": "高地ラノシア",
       "zone_de": "Oberes La Noscea",
       "zone_fr": "Haute-Noscea",
-      "zone_ko": "고지 라노시아"
+      "zone_ko": "고지 라노시아",
+      "name_zh": "特拉玛豹鱼",
+      "desc_zh": "体格巨大牙齿尖锐的豹鱼，因为凶猛程度远超过一般的豹鱼，于是获得了特拉玛这一高级长须豹的名字。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚高地"
     },
     {
       "id": 7906,
@@ -8889,7 +10024,12 @@ const FISH_INFO = [
       "zone_ja": "西ザナラーン",
       "zone_de": "Westliches Thanalan",
       "zone_fr": "Thanalan occidental",
-      "zone_ko": "서부 다날란"
+      "zone_ko": "서부 다날란",
+      "name_zh": "断指龙虾",
+      "desc_zh": "巨大的龙虾，钳子锋利无比。已经有过很多捕鱼人因为钓上这种龙虾之后被剪断了手指，从此无法再继续握竿钓鱼了。",
+      "record_zh": "海岸",
+      "region_zh": "萨纳兰",
+      "zone_zh": "西萨纳兰"
     },
     {
       "id": 7907,
@@ -8928,7 +10068,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：東部森林",
       "zone_de": "Ostwald",
       "zone_fr": "Forêt de l'est",
-      "zone_ko": "검은장막 숲 동부삼림"
+      "zone_ko": "검은장막 숲 동부삼림",
+      "name_zh": "终结者",
+      "desc_zh": "虽然河蟹大多都是吃腐肉为生的，但这种凶猛的品种却会主动去捕食活鱼。很多被放生到自然中的观赏鱼都不幸成为了它的盘中餐。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林东部林区"
     },
     {
       "id": 7908,
@@ -8967,7 +10112,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "大蛇鳗",
+      "desc_zh": "又大又长的鳗鱼，经常被人误以为是一条蛇。有很多捕鱼人被它的外型吓得慌忙逃离钓场。据说这种大鱼经常会带着一群小跟班，一旦情况危急就将小跟班作为替死鬼顶上去。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 7909,
@@ -9006,7 +10156,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "比阿纳可大帝",
+      "desc_zh": "一种大型的比阿纳可鲷鱼，据说在遥远的东方，这种巨大的鱼会被进献给当地最有权力的人。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 7910,
@@ -9045,7 +10200,12 @@ const FISH_INFO = [
       "zone_ja": "西ザナラーン",
       "zone_de": "Westliches Thanalan",
       "zone_fr": "Thanalan occidental",
-      "zone_ko": "서부 다날란"
+      "zone_ko": "서부 다날란",
+      "name_zh": "肮脏鲱",
+      "desc_zh": "有一种狡猾的鲱鱼能够在鱼群中占据绝妙的位置，使得自己既不会受到突然的袭击，也可以确保吃到大量的食物，虽然说手段比较肮脏下流，可却是最忠实于利益的表现。",
+      "record_zh": "近海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "西萨纳兰"
     },
     {
       "id": 7911,
@@ -9084,7 +10244,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "虚空之眼",
+      "desc_zh": "蜥蜴人说这种鱼所披戴的头骨来自他们的魔装火蛟，是趁火蛟在火蜥蜴河喝水时发动的突然袭击。虽然目前这种说法是否可信仍有些争议，不过这种鱼的凶猛程度是毫无疑问的。",
+      "record_zh": "河川",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 7912,
@@ -9123,7 +10288,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：東部森林",
       "zone_de": "Ostwald",
       "zone_fr": "Forêt de l'est",
-      "zone_ko": "검은장막 숲 동부삼림"
+      "zone_ko": "검은장막 숲 동부삼림",
+      "name_zh": "妖祸鱼",
+      "desc_zh": "这种鱼的跳跃能力很强，甚至能够爬上小型瀑布。但是令人奇怪的是，它总会主动攻击飞过水面的妖精族，具体原因至今无从得知，大概仅仅是它那易碎的自尊心？",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林东部林区"
     },
     {
       "id": 7913,
@@ -9162,7 +10332,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "浮游石",
+      "desc_zh": "作为一只经常被鸟类捕食的鱼来说，只要能够活下来，任何方式都是有必要去尝试的。这种鱼便走上了一条颇为另类的道路，它发现了一种规律的饮食结构，能让自己的体重保持在即使被鸟发现也无法抓起来的重量上。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 7914,
@@ -9201,7 +10376,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "露齿鲤",
+      "desc_zh": "曾经数次被鱼钩钩上，而又数次挣脱了下来，如今这种鱼的嘴上仍然留着好几种拟饵和钓钩，仿若证明其辉煌的勋章。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 7915,
@@ -9240,7 +10420,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "金枪鲨",
+      "desc_zh": "明明只是一种金枪鱼，可是却有着鲨鱼一般的体型，让很多人都望风而逃。据说格格鲁玖甚至被吓得失禁，真是何等失态。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 7916,
@@ -9279,7 +10464,12 @@ const FISH_INFO = [
       "zone_ja": "高地ラノシア",
       "zone_de": "Oberes La Noscea",
       "zone_fr": "Haute-Noscea",
-      "zone_ko": "고지 라노시아"
+      "zone_ko": "고지 라노시아",
+      "name_zh": "尼姆蠕虫",
+      "desc_zh": "巨大的身体加上异样的绿色，使这种鳗鱼给人一种莫名的恐怖感。根据一些生物学家的调查，这种鱼好像在尼姆文明时期就已经出现了，其异样的绿色可能是因为吞下了整只的冬贝利。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚高地"
     },
     {
       "id": 7917,
@@ -9318,7 +10508,12 @@ const FISH_INFO = [
       "zone_ja": "ミスト・ヴィレッジ",
       "zone_de": "Dorf des Nebels",
       "zone_fr": "Brumée",
-      "zone_ko": "안갯빛 마을"
+      "zone_ko": "안갯빛 마을",
+      "name_zh": "抽须王",
+      "desc_zh": "根据海之都盛传的传说，大海盗雾须王会将自己的手下败将通通丢到海里喂给这只巨大的章鱼，久而久之这只章鱼的身体变得巨大无比。此外雾须王还将巨大的克拉肯放到了埋藏宝物的秘密海湾里，任何妄图侵占大海盗宝藏的人都将有去无回。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "海雾村"
     },
     {
       "id": 7918,
@@ -9357,7 +10552,12 @@ const FISH_INFO = [
       "zone_ja": "東ザナラーン",
       "zone_de": "Östliches Thanalan",
       "zone_fr": "Thanalan oriental",
-      "zone_ko": "동부 다날란"
+      "zone_ko": "동부 다날란",
+      "name_zh": "太阳神杖",
+      "desc_zh": "在拉拉菲尔族中流传着一个很有年头的故事，说曾经有一条鳗鱼坚持不懈地逆流而上最终到达了太阳与审理女神阿泽玛的宫殿之前，女神很惊讶，为了表示对其精神的敬意，女神奖励给了它一件由阳光编制而成的外衣。",
+      "record_zh": "河川",
+      "region_zh": "萨纳兰",
+      "zone_zh": "东萨纳兰"
     },
     {
       "id": 7919,
@@ -9396,7 +10596,12 @@ const FISH_INFO = [
       "zone_ja": "ゴブレットビュート",
       "zone_de": "Kelchkuppe",
       "zone_fr": "La Coupe",
-      "zone_ko": "하늘잔 마루"
+      "zone_ko": "하늘잔 마루",
+      "name_zh": "枪鼻头",
+      "desc_zh": "形状非常独特的鱼，口鼻之处好像锋利的长枪。它可以利用这种特性方便地从狭小的石缝中吸出潜藏的猎物。",
+      "record_zh": "河川",
+      "region_zh": "萨纳兰",
+      "zone_zh": "高脚孤丘"
     },
     {
       "id": 7920,
@@ -9435,7 +10640,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：中央森林",
       "zone_de": "Tiefer Wald",
       "zone_fr": "Forêt centrale",
-      "zone_ko": "검은장막 숲 중부삼림"
+      "zone_ko": "검은장막 숲 중부삼림",
+      "name_zh": "雷神光",
+      "desc_zh": "这种奇妙的鱼能够利用体内的以太发出斑纹形状的光芒，通过这种如梦似幻的光来吸引并捕食水中的小生物。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林中央林区"
     },
     {
       "id": 7921,
@@ -9474,7 +10684,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "沉川鲑",
+      "desc_zh": "与其他同胞不同，这种鱼出生之后没有返回过大海中，一直停留在内陆的河水里，从而导致几乎没有任何对手能与它争抢食物。久而久之这种鱼变得又肥又大，几乎很少活动，一直“沉”在水底。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 7922,
@@ -9513,7 +10728,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "刺鱼教父",
+      "desc_zh": "生活在艾欧泽亚的每个哥布林捕鱼人都希望有一天能够亲手钓上这只传说中的教父，可是这条路十分危险且漫长，据说那些真正将想法付诸行动的勇敢捕鱼人都消失不见了。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 7923,
@@ -9552,7 +10772,12 @@ const FISH_INFO = [
       "zone_ja": "ラベンダーベッド",
       "zone_de": "Lavendelbeete",
       "zone_fr": "Lavandière",
-      "zone_ko": "라벤더 안식처"
+      "zone_ko": "라벤더 안식처",
+      "name_zh": "芳香蝾螈",
+      "desc_zh": "一种肉食性两栖类动物，在遭到外敌袭击时会自动分泌出一种带有微弱毒性的体液。这种体液的味道芳香无比，很容易使人上瘾，尤其对猫魅一族来说更是一旦接触便无法自拔。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "薰衣草苗圃"
     },
     {
       "id": 7924,
@@ -9591,7 +10816,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "轰击泡",
+      "desc_zh": "超大型的气泡鱼，因为过于巨大导致人们都想不出起什么名字合适了。最后一些在第六星历后期见识过巨大轰击怪的人们决定将这个名字送给这条大鱼。看来它带来的震撼不亚于当年的大爆弹。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 7925,
@@ -9630,7 +10860,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "浓盐鲀",
+      "desc_zh": "这种鱼对环境的盐分浓度要求特别高，因此不会生活在同一片水域太长时间。因此对于那些想要钓到这种鱼的捕鱼人来说，不单熟悉潮汐很重要，观察天候同样也很重要。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 7926,
@@ -9669,7 +10904,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "孤独杀手",
+      "desc_zh": "锤头鲨通常都是集体行动的，但这条孤独杀手却始终走在自己不同寻常的路上，即使是暴风骤雨之中也能悠闲自得地在海中闲游，并顺便捕食一些仓惶逃窜的小鱼儿。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 7927,
@@ -9708,7 +10948,12 @@ const FISH_INFO = [
       "zone_ja": "高地ラノシア",
       "zone_de": "Oberes La Noscea",
       "zone_fr": "Haute-Noscea",
-      "zone_ko": "고지 라노시아"
+      "zone_ko": "고지 라노시아",
+      "name_zh": "温泉王",
+      "desc_zh": "在石绿湖的湖底温泉喷出口附近发现的一种鳟鱼，每天都在温水中优哉游哉地躺着，几乎不怎么游动。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚高地"
     },
     {
       "id": 7928,
@@ -9747,7 +10992,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "铁饼",
+      "desc_zh": "浑身上下都是蜥蜴人族的刺枪造成的伤痕，这种鱼的一生都在和那些尖枪斗争，不屈不挠的精神令诸多战士望而却步。",
+      "record_zh": "河川",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 7929,
@@ -9786,7 +11036,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "铁索",
+      "desc_zh": "犹如金属一般坚固的鳞片使这种带鱼在各种各样的情况下都生存了下来。长期为了生存而挣扎也使它变得非常狡猾，几乎从不会让任何人看到它换气的样子。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 7930,
@@ -9825,7 +11080,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "沙海肠虫",
+      "desc_zh": "潜藏在沙海深处的未确认生物。据目击到的乌族猎人说，这种怪物有着3张裂开的大嘴，真是十分狰狞的样子啊……",
+      "record_zh": "沙海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 7931,
@@ -9864,7 +11124,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "魔毯",
+      "desc_zh": "大型的沙丘蝠鲼。根据乌族的传说，在过去，魔法师之间为了竞争会制作出许多带有魔法的绒毯，而这种鱼便是从这些绒毯变化而来。",
+      "record_zh": "沙海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 7932,
@@ -9903,7 +11168,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "圣人标",
+      "desc_zh": "伊修加德流传着一则传说。龙骑士圣达奈芬经常在河边练习枪术，为了令自己投枪更加精准，他找到了这种长寿樱鳟做靶子，夜以继日地进行着练习。圣人标的名字就源自这则传说。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 7933,
@@ -9942,7 +11212,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "冥河灯",
+      "desc_zh": "闪耀着诡异光辉的绿灯球藻，据说是丧身于魔兽啮齿雷蛟利齿之下的亡灵汇聚到一起变化而成。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 7934,
@@ -9981,7 +11256,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：中央森林",
       "zone_de": "Tiefer Wald",
       "zone_fr": "Forêt centrale",
-      "zone_ko": "검은장막 숲 중부삼림"
+      "zone_ko": "검은장막 숲 중부삼림",
+      "name_zh": "绿小丑",
+      "desc_zh": "这种鱼的生命力之顽强甚至能够承受得住魔界花的消化液，最终得以坚持到魔界花将它排出体外。不过这趟体内之旅还是留下了一些影响，消化液使这种鱼得到了奇妙的美貌，犹如做过一次美容手术。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林中央林区"
     },
     {
       "id": 7935,
@@ -10020,7 +11300,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：中央森林",
       "zone_de": "Tiefer Wald",
       "zone_fr": "Forêt centrale",
-      "zone_ko": "검은장막 숲 중부삼림"
+      "zone_ko": "검은장막 숲 중부삼림",
+      "name_zh": "血浴",
+      "desc_zh": "为了保持青春，阿芒迪娜女士沐浴之时所使用的鲜血不单只来自妙龄的少女，还包括一切她觉得皮肤比她光滑的生物。也正是这些鲜血，导致一种蒙凯恩凯鱼发生了难以想象的变化。每当雷鸣之时，这种鱼便会开始发狂。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林中央林区"
     },
     {
       "id": 7936,
@@ -10059,7 +11344,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "雷皇子",
+      "desc_zh": "妖精族进献给雷神拉姆的供品。不过这位森中长老却认为这条鱼死在了它的命数之前，于是赐给了它一次重生的机会，并且同样视其为自己的孩子。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 7937,
@@ -10098,7 +11388,12 @@ const FISH_INFO = [
       "zone_ja": "外地ラノシア",
       "zone_de": "Äußeres La Noscea",
       "zone_fr": "Noscea extérieure",
-      "zone_ko": "외지 라노시아"
+      "zone_ko": "외지 라노시아",
+      "name_zh": "吞雷鱼",
+      "desc_zh": "据说能够吞噬雷电的奇鱼。根据地灵族的传说，拉诺西亚外地之所以极少有雷雨出现，正是因为这种鱼将雷电吞噬掉，只留下了雨水。",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "拉诺西亚外地"
     },
     {
       "id": 7938,
@@ -10137,7 +11432,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "沉溺射手",
+      "desc_zh": "世人皆知射水鱼有着非比寻常的特殊技能，不过并不是所有的射水鱼都有沉溺射手一样的精准度。据说沉溺射手从未失手过，甚至让人怀疑其是当年那位失足落入永恒川中的名射手转生而成的。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 7939,
@@ -10176,7 +11476,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "丽舞蟹",
+      "desc_zh": "在求偶期，雌性的硬毛蟹通常会根据雄性的蟹螯来选择配偶。于是某种雄性为了使自己的蟹螯看起来比实际的要大，会跳起一种独特的舞蹈，结果竟然出乎意料地好。从此，丽舞蟹便成了硬毛蟹中的花美男，导致接雨草树林地区的硬毛蟹都带有一些它的特征……",
+      "record_zh": "河川",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 7940,
@@ -10215,7 +11520,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "银镜鱼",
+      "desc_zh": "银镜鱼的鳞片美得令人窒息，很多时候甚至它会被自己反射出的光吓到。无论是鱼还是人，凡是想要捉住银镜鱼的生物，基本都会因为看到鳞片上映射出的自身倒影而惊讶吧。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 7941,
@@ -10254,7 +11564,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "翻舵手",
+      "desc_zh": "据说曾经梅尔维布提督发现通往新大陆的西方安全航线之时，正是依靠这种巨大的翻车鱼指引路线。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 7942,
@@ -10293,7 +11608,12 @@ const FISH_INFO = [
       "zone_ja": "東ザナラーン",
       "zone_de": "Östliches Thanalan",
       "zone_fr": "Thanalan oriental",
-      "zone_ko": "동부 다날란"
+      "zone_ko": "동부 다날란",
+      "name_zh": "千年殇",
+      "desc_zh": "据说这种琵琶鱼一旦开始饲养便绝对不能抛弃，否则会为饲主的家族带来千年之久的诅咒。所以养到其自然死亡是比较明智的选择，可惜这条鱼之前的那些饲主们都没有认识到这一点，最后一位饲主甚至在放生之时跌落到河里淹死了。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "东萨纳兰"
     },
     {
       "id": 7943,
@@ -10332,7 +11652,12 @@ const FISH_INFO = [
       "zone_ja": "北ザナラーン",
       "zone_de": "Nördliches Thanalan",
       "zone_fr": "Thanalan septentrional",
-      "zone_ko": "북부 다날란"
+      "zone_ko": "북부 다날란",
+      "name_zh": "汉尼拔",
+      "desc_zh": "在吃掉了同一水域的所有其他鱼类之后，汉尼拔把目光放到了它的兄弟姐妹身上。此后，在水边钓鱼的捕鱼人们变成了它的唯一目标。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "北萨纳兰"
     },
     {
       "id": 7944,
@@ -10371,7 +11696,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "黎明少女",
+      "desc_zh": "伊修加德的骑士们声称如果有人早上看到了太阳女神在亲吻黎明少女，那么这一天的天空将会万里无龙。但是没有人提过如果黎明少女被一位海川鱼神钓走了会怎么样……",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 7945,
@@ -10410,7 +11740,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "星光鳟鱼",
+      "desc_zh": "星光鳟鱼身上的斑纹犹如满天繁星一般华美。很多人都相信这种鱼得到了行星神妮美雅的恩惠，不但有着星空般的花纹，还有着很长的寿命。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 7946,
@@ -10449,7 +11784,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "一家之母",
+      "desc_zh": "伟大的公鱼之母，据说生下了超过1000个的孩子。每当有自己的孩子被捕鱼人钓走时她的愤怒便会加深一分，现在的愤怒已经激烈到足以融化寒冰的程度了。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 7947,
@@ -10488,7 +11828,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：北部森林",
       "zone_de": "Nordwald",
       "zone_fr": "Forêt du nord",
-      "zone_ko": "검은장막 숲 북부삼림"
+      "zone_ko": "검은장막 숲 북부삼림",
+      "name_zh": "影纹狗鱼",
+      "desc_zh": "这种鱼在一些当地捕鱼人之间已经成为了传说。因为它的戒备心和警觉性都非常高，一丁点风吹草动都会被察觉，所以即使只是看到它的影子都可以算得上是撞大运了。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林北部林区"
     },
     {
       "id": 7948,
@@ -10527,7 +11872,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "船长圣杯",
+      "desc_zh": "想成为一名海盗很简单，想成为一名出色的海盗也很简单，想要收集全海盗三宝也不是多困难的事，一只会说话的鹦鹉，一个独眼眼罩以及一条木制假腿都可以轻易得到。不过，一名真正有地位的海盗绝对不能缺少一个精美的酒杯，比如用一只巨大的鹦鹉螺做成的酒杯。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 7949,
@@ -10566,7 +11916,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "奇虾",
+      "desc_zh": "云海食物链的顶点。背向太阳从空中突降捕捉猎物的技术令人拍手叫绝，堪称大自然奇妙美景之一。",
+      "record_zh": "云海",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 7950,
@@ -10605,7 +11960,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "皱鳃鲨",
+      "desc_zh": "极少在近海出现的古代鱼。据说这种鱼在远古时期的祖先甚至比海洋女神还要古老。海德林召唤出古老的大蛇填满了世界上的海洋。这种鱼会利用它尖锐的牙齿捕捉巨大的章鱼等头足类动物。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 7951,
@@ -10644,7 +12004,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "以太虱",
+      "desc_zh": "一种大型节肢动物，生存在深渊的最深处。周围几乎没有任何其他的生物，因此它主要靠直接吸收水中的以太来维持能量，据说两次进食之间可以间隔多年。",
+      "record_zh": "湖泊",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 8752,
@@ -10683,7 +12048,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "皇金鱼",
+      "desc_zh": "人们经常感到奇怪，这种鱼如何能在拥有如此炫目外表的条件下从大型捕食者的嘴下生存下来。其实一切都是因为它天生小心谨慎，只要察觉到附近有丛林鲶鱼在活动，它就会保持静止状态一动不动直到危机解除。",
+      "record_zh": "湖泊",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 8753,
@@ -10722,7 +12092,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "海中老人",
+      "desc_zh": "这条巨大的枪鱼经历过了太久的岁月。据说当初它与一位技艺高超的捕鱼人缠斗了三天三夜，最终成功将捕鱼人拖入海中。每当提起这条鱼的时候，即使是资深的捕鱼人也会给出极高的评价：“一条鱼并不是生来就是要被钓起的。”",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 8754,
@@ -10761,7 +12136,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "涅普特龙",
+      "desc_zh": "第七灵灾之后，受到紊乱的以太流影响的并不仅仅是大地，海中的生物也随之发生了异变。一条小撒拉奥斯受到了影响突变成了令人难以置信的样子，犹如海中的霸王。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 8755,
@@ -10800,7 +12180,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "空棘鱼",
+      "desc_zh": "腔棘鱼的近亲。不过与腔棘鱼比起来，空棘鱼更大、更老、更加难以寻找。据传说，只有密云笼罩月亮的夜晚，这种鱼才会悄然浮到浅水区。但是由于目击情报实在是太少，大多数捕鱼人都认为这种鱼恐怕已经灭绝了。",
+      "record_zh": "海岸",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 8756,
@@ -10839,7 +12224,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "内角石",
+      "desc_zh": "一种古代种海螺，有着长枪一样的壳，极为罕见。原本人们都认为这种螺已经灭绝了，但是有一次黑涡团发现军舰的船底居然被这种螺刺穿。这对黑涡团来说是个不幸的事故，但是对捕鱼人和海洋生物学家而言却是天大的好消息。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 8757,
@@ -10878,7 +12268,12 @@ const FISH_INFO = [
       "zone_ja": "西ラノシア",
       "zone_de": "Westliches La Noscea",
       "zone_fr": "Noscea occidentale",
-      "zone_ko": "서부 라노시아"
+      "zone_ko": "서부 라노시아",
+      "name_zh": "海巫婆",
+      "desc_zh": "一种巨大的海生怪鱼，鱼人族相信这种鱼是自己祖先转生而成的。据说鱼人族有着这样一个传统，当鱼人产卵时，长老会检查新卵中是否存在虚弱的迹象。一旦认定某些新卵的健康情况不合格，这些卵便会被抛弃到大海中，成为献给海巫婆的供品。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "西拉诺西亚"
     },
     {
       "id": 8758,
@@ -10917,7 +12312,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "炼狱火角",
+      "desc_zh": "体型巨大的火狱蜗牛。因为火狱蜗牛对蜥蜴人族来说是不可多得的美味，所以通常很少能够长大。然而一旦有个体能够幸运地躲过抓捕，他们便能够成长到一个非常巨大的尺寸。",
+      "record_zh": "湖泊",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 8759,
@@ -10956,7 +12356,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "虚无鲈",
+      "desc_zh": "在艾欧泽亚的特定地区，时而会出现一种以太浓度骤然提高的“妖雾”天气。很多人都认为这些以太是从名为“虚无界”的异界泄露到艾欧泽亚来的。虚无鲈也被认为是与妖雾同源的一种异界生物。",
+      "record_zh": "湖泊",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 8760,
@@ -10995,7 +12400,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：北部森林",
       "zone_de": "Nordwald",
       "zone_fr": "Forêt du nord",
-      "zone_ko": "검은장막 숲 북부삼림"
+      "zone_ko": "검은장막 숲 북부삼림",
+      "name_zh": "科内利亚",
+      "desc_zh": "当人们提到科内利亚这个名字时，他们可能是在说享誉盛名的传说级女拳斗士，也可能是在说一条传说级的斗争琵琶鱼。这种鱼只会在一种情况下离开自己的产卵地，那就是在放倒周围所有其他斗争琵琶鱼之后。",
+      "record_zh": "河川",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林北部林区"
     },
     {
       "id": 8761,
@@ -11034,7 +12444,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "忍斗鱼",
+      "desc_zh": "这种鱼的名字来源于远东的暗杀者。无论是同类的暗斗鱼还是其他类的鱼，它对胆敢擅自闯入自己领地的鱼类只有一个回答——杀。",
+      "record_zh": "湖泊",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 8762,
@@ -11073,7 +12488,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "加诺",
+      "desc_zh": "很多水生生物（甚至包括龟类，虽然不少学者不承认龟类也属于水生生物）都只有5年左右的寿命。但这条加诺却至少活过了它们20倍的时间。至于长寿的秘诀嘛……大概是精心挑选的食物吧。",
+      "record_zh": "河川",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 8763,
@@ -11112,7 +12532,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "杀手库诺",
+      "desc_zh": "突然变异产生的白色鲶鱼，其体型巨大甚至能够生吞一个人类。为了争夺地盘，杀手库诺经常与加诺进行战斗。",
+      "record_zh": "湖泊",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 8764,
@@ -11151,7 +12576,12 @@ const FISH_INFO = [
       "zone_ja": "西ザナラーン",
       "zone_de": "Westliches Thanalan",
       "zone_fr": "Thanalan occidental",
-      "zone_ko": "서부 다날란"
+      "zone_ko": "서부 다날란",
+      "name_zh": "海盗猎人",
+      "desc_zh": "关于海盗猎人有着很多种传说，但无一不是讲述其巨大的身躯如何撞坏了海盗船的龙骨，导致整艘船带着宝物沉入海底。越来越多的人听了传说之后想要去寻找那些葬身海底的宝藏，可他们只不过是为海盗猎人的传说再加上一笔罢了。",
+      "record_zh": "近海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "西萨纳兰"
     },
     {
       "id": 8765,
@@ -11190,7 +12620,12 @@ const FISH_INFO = [
       "zone_ja": "西ザナラーン",
       "zone_de": "Westliches Thanalan",
       "zone_fr": "Thanalan occidental",
-      "zone_ko": "서부 다날란"
+      "zone_ko": "서부 다날란",
+      "name_zh": "恩登德奇",
+      "desc_zh": "凶暴而巨大的鳖。据说它曾经无意间到达过一处逃亡的百臂巨人栖身的山洞中，结果没过多久，那些可怜的百臂巨人就被吞食干净了。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "西萨纳兰"
     },
     {
       "id": 8766,
@@ -11229,7 +12664,12 @@ const FISH_INFO = [
       "zone_ja": "西ザナラーン",
       "zone_de": "Westliches Thanalan",
       "zone_fr": "Thanalan occidental",
-      "zone_ko": "서부 다날란"
+      "zone_ko": "서부 다날란",
+      "name_zh": "吸血鞭",
+      "desc_zh": "每到下雨的时候，这种八目鳗便会出现在水边，用鞭子一样的尾巴将猎物击昏，并吸干猎物的血。当雨停的时候，它会再次回到泉水中等待下一次进食的机会。",
+      "record_zh": "河川",
+      "region_zh": "萨纳兰",
+      "zone_zh": "西萨纳兰"
     },
     {
       "id": 8767,
@@ -11268,7 +12708,12 @@ const FISH_INFO = [
       "zone_ja": "北ザナラーン",
       "zone_de": "Nördliches Thanalan",
       "zone_fr": "Thanalan septentrional",
-      "zone_ko": "북부 다날란"
+      "zone_ko": "북부 다날란",
+      "name_zh": "乌兹刀背鱼·天极",
+      "desc_zh": "据说，当初有几条乌兹刀背鱼在游到一片被青磷水污染的水区时，正好赶上一位粗心的冒险者不小心将萨维奈灵药掉到了水中，于是这些鱼就获得了新的身份。不过学者们都表示坚决反对这种结论，他们声称如果这是真的，那么市场上应该到处都有牛肉干·天极了。",
+      "record_zh": "湖泊",
+      "region_zh": "萨纳兰",
+      "zone_zh": "北萨纳兰"
     },
     {
       "id": 8768,
@@ -11307,7 +12752,12 @@ const FISH_INFO = [
       "zone_ja": "南ザナラーン",
       "zone_de": "Südliches Thanalan",
       "zone_fr": "Thanalan méridional",
-      "zone_ko": "남부 다날란"
+      "zone_ko": "남부 다날란",
+      "name_zh": "旋齿鲨",
+      "desc_zh": "与艾欧泽亚的其他大部分生物都有所不同，旋齿鲨的牙齿至死都不会停止生长。于是导致这种鲨鱼的下颚变成了奇妙的齿轮形状。每当沙海的浓雾散去，旋齿鲨便会出来开始狩猎它的猎物了。",
+      "record_zh": "沙海",
+      "region_zh": "萨纳兰",
+      "zone_zh": "南萨纳兰"
     },
     {
       "id": 8769,
@@ -11346,7 +12796,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "暗星",
+      "desc_zh": "这种狗鱼既狡猾又谨慎，一生都将自己处于黑暗之中。即使是绿灯球藻发出的微弱光芒都会刺激到它那极其敏感的眼睛。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 8770,
@@ -11385,7 +12840,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "蓝尸",
+      "desc_zh": "每当白雪飘扬在库尔札斯的山地上空时，蓝尸便会停止自己的一切生理活动，像尸体一样沉到水底，直到再次放晴才会重新开始进行微量的活动。这种极端减少代谢的方法或许也是它长寿的秘诀。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 8771,
@@ -11424,7 +12884,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "马哈尔",
+      "desc_zh": "一种巨大的喙嘴龙，能够和雪云一同移动，并在猎物被暴风雪所困的时候发动攻击。据说它能够利用精神波来支配其他同族。",
+      "record_zh": "云海",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 8772,
@@ -11463,7 +12928,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス中央高地",
       "zone_de": "Zentrales Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas central",
-      "zone_ko": "커르다스 중앙고지"
+      "zone_ko": "커르다스 중앙고지",
+      "name_zh": "秀尼鱼龙",
+      "desc_zh": "云海的帝王，甚至马哈尔都是它的嘴下猎物。在最近的一次博物研讨会上，博物学家马尔塞特发表演讲声称这种生物并非属于云海鱼类，而是甲鳞纲的一种，结果她遭到了所有人的嘲笑。",
+      "record_zh": "云海",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯中央高地"
     },
     {
       "id": 8773,
@@ -11502,7 +12972,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：東部森林",
       "zone_de": "Ostwald",
       "zone_fr": "Forêt de l'est",
-      "zone_ko": "검은장막 숲 동부삼림"
+      "zone_ko": "검은장막 숲 동부삼림",
+      "name_zh": "魔幻蘑菇蟹",
+      "desc_zh": "这种蘑菇蟹身上的蘑菇致幻性特别强烈，据说吃下去之后会产生“这个队伍一定能过”“这把就该出我的东西了”“我已经出圈了”之类不知所谓的幻觉。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林东部林区"
     },
     {
       "id": 8774,
@@ -11541,7 +13016,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "大泷太郎",
+      "desc_zh": "在黑衣森林曾经流传过一条巨大泷太郎的传闻，吸引了诸多优秀捕鱼人前去一探究竟。结果他们发现传闻的来源其实是一位喝醉了的猎猪人在兀尔德泉撞到头之后产生的幻觉……",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 8775,
@@ -11580,7 +13060,12 @@ const FISH_INFO = [
       "zone_ja": "黒衣森：南部森林",
       "zone_de": "Südwald",
       "zone_fr": "Forêt du sud",
-      "zone_ko": "검은장막 숲 남부삼림"
+      "zone_ko": "검은장막 숲 남부삼림",
+      "name_zh": "波太郎",
+      "desc_zh": "极为罕见的大鱼，据说其只需轻轻一摆鱼鳍便能够引发大浪。为了争夺兀尔德恩惠地的王者宝座而一直在与大泷太郎进行无尽的较量。",
+      "record_zh": "湖泊",
+      "region_zh": "黑衣森林",
+      "zone_zh": "黑衣森林南部林区"
     },
     {
       "id": 8776,
@@ -11619,7 +13104,12 @@ const FISH_INFO = [
       "zone_ja": "モードゥナ",
       "zone_de": "Mor Dhona",
       "zone_fr": "Mor Dhona",
-      "zone_ko": "모르도나"
+      "zone_ko": "모르도나",
+      "name_zh": "血红龙",
+      "desc_zh": "红色的鳞片犹如鲜血一般赤红，它也知道自己的颜色过于显眼，于是总是在浓雾的天气进行捕猎。",
+      "record_zh": "湖泊",
+      "region_zh": "摩杜纳",
+      "zone_zh": "摩杜纳"
     },
     {
       "id": 10123,
@@ -11658,7 +13148,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "大愿贝",
+      "desc_zh": "一种非常巨大的愿贝，因为体型过于巨大导致人们曾认为这种贝能够直接将人类活活吞下，所以也给其取了一个“吃人贝”的别名，虽然后来证实了这其实是一个误会，但在误会打消之前已经有很多只大愿贝被人们给捕走了。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 12713,
@@ -11697,7 +13192,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "碎冰鱼",
+      "desc_zh": "公鱼的变种，适应灵灾后异常寒冷的库尔札斯西部高地的气候。它那细长的嘴可以轻而易举戳碎薄冰。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12714,
@@ -11736,7 +13236,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "白云珊瑚",
+      "desc_zh": "栖息在云海的生物，形似珊瑚。因其色泽白皙且十分轻巧而被当地人称为“云骨”。",
+      "record_zh": "云海",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12715,
@@ -11775,7 +13280,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "冰战神",
+      "desc_zh": "一种十分美丽的卷贝。因其捕食的身姿如战争神哈罗妮一般勇猛而得名。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12716,
@@ -11814,7 +13324,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "天虫",
+      "desc_zh": "在云海飞来飞去的虫型浮游生物。筒状的身体利用风属性以太，乘风自由飞翔。",
+      "record_zh": "云海",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12718,
@@ -11853,7 +13368,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "山峰蟹",
+      "desc_zh": "相传原产于北阿巴拉提亚山脉的高山地带，灵灾后由于寒冷化加剧而扩大了生存范围。其肉十分紧实，甚是鲜美。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12719,
@@ -11892,7 +13412,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "利齿蛤蜊",
+      "desc_zh": "上下两片贝壳有如利齿一般，可以轻易咬碎厚厚的冰块。要是不小心把手指伸了进去，后果不堪设想。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12720,
@@ -11931,7 +13456,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "湖胆",
+      "desc_zh": "浑身长满尖刺的恐怖生物。如果将它放在冰面上，它的刺就会灵巧地钻出冰洞，为其制造逃生的机会。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12721,
@@ -11970,7 +13500,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "赤刺",
+      "desc_zh": "鲶鱼的一种，鱼身显赤褐色。其胸鳍及背鳍上长满了尖刺，钓上来的时候要小心伤到手。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12722,
@@ -12009,7 +13544,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "蓝螯虾",
+      "desc_zh": "钳子又长又壮，可以轻易撬开石蚌的外壳将其捕食，甚至连壳里面的贝柱都不放过，吃得别提有多干净。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12723,
@@ -12048,7 +13588,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "星花",
+      "desc_zh": "一种软体生物，青色的飞膜有如花瓣一般。利用风属性以太在空中飞翔。虽然外表很梦幻，却释放出很强烈的恶臭。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12724,
@@ -12087,7 +13632,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "冰川核",
+      "desc_zh": "散发着凉气的核状生物。有人说它是冰元精的幼体，也有人说它根本不是生物，而是一种以太结晶。",
+      "record_zh": "云海",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12725,
@@ -12126,7 +13676,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "魔角蜗牛",
+      "desc_zh": "被比喻为妖异食人魔角的卷贝。由于寒冷化的影响而濒临灭绝，一小部分残存在温泉口附近。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12726,
@@ -12165,7 +13720,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "黑巫鱼",
+      "desc_zh": "黑巫鱼天生拥有控制火属性以太的能力，它能够将自身周围的水温提高，从而保证在第七灵灾后的寒冷环境中也能够正常生存。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12727,
@@ -12204,7 +13764,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "热破",
+      "desc_zh": "鲶鱼的同伴，长有能够释放高温的胡须。在捕食时，它会用胡须触碰适应了低水温的其它鱼，利用热冲击捕食猎物。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12728,
@@ -12243,7 +13808,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "麻伊博伊",
+      "desc_zh": "一种淡水鱼，名字在瓦努语中是“贫弱”的意思。对视肥满为美的瓦努族来说，显然贫弱这个词是带有贬义的。",
+      "record_zh": "湖泊",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12729,
@@ -12282,7 +13852,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "三唇鲤",
+      "desc_zh": "完全以食鱼为生，长有波浪形的三折嘴，不放过任何一条进入它口中的鱼。是皮皮拉皮拉鱼唯一的天敌。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12730,
@@ -12321,7 +13896,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "牛蛙",
+      "desc_zh": "一种叫声极像牛的蛙，可以用来作为以小钓大的鱼饵。不过对瓦努族来说，牛蛙要比那些水里的鱼好吃多了。",
+      "record_zh": "湖泊",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12731,
@@ -12360,7 +13940,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "云鱼",
+      "desc_zh": "在瓦努族的传说中，这种淡水鱼出生于云彩之中。在它们活着的时候身体是半透明的，死后会渐渐变成白色。",
+      "record_zh": "河川",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12732,
@@ -12399,7 +13984,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "马湖瓦伊",
+      "desc_zh": "附着在浮岛的岩壁上的软体动物，张开大口吞食一切飞来的生物。其名在瓦努语中是“贪婪”的意思。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12733,
@@ -12438,7 +14028,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "石蚌",
+      "desc_zh": "像石头一样的贝，肉虽少但也不是不能吃。当地的猎人有时会用它来煮汤。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12734,
@@ -12477,7 +14072,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "飘浮蛋",
+      "desc_zh": "漂浮在云海中的卵状生物。身体的大部分是为其提供浮力的气囊，其生态至今仍是未解之谜。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12735,
@@ -12516,7 +14116,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "白影",
+      "desc_zh": "一种在空中飞行的云海鱼，外形酷似蘑菇。据说哈佩亚鸟妖很喜欢吃这种鱼，有人曾见到过好几十只哈佩亚鸟妖一起捕猎的场景。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12736,
@@ -12555,7 +14160,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "蓝天珊瑚",
+      "desc_zh": "碧蓝色的珊瑚，让人联想到云海碧蓝色的天空。瓦努族自古用其制作颜料。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12737,
@@ -12594,7 +14204,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "显贵樱鳟",
+      "desc_zh": "在寒冷的水域中生长，其肉紧实又肥美，是伊修加德贵族们的最爱。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12738,
@@ -12633,7 +14248,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "角菊石",
+      "desc_zh": "据说是生活在内陆水域的鹦鹉螺的近亲。甲壳的内壁中含有魔力，为其提供生存用的热源。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12739,
@@ -12672,7 +14292,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "凸眼金鱼",
+      "desc_zh": "大得快要掉下来的眼睛是它的特征。据说是为了警戒空中的天敌眼睛才进化到如此巨大。",
+      "record_zh": "河川",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12740,
@@ -12711,7 +14336,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "草鱼",
+      "desc_zh": "外形有一点像鲤鱼，但背鳍比鲤鱼短，身体也又大又长。因只吃水草而得名。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12741,
@@ -12750,7 +14380,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "皮皮拉皮拉鱼",
+      "desc_zh": "皮皮拉鱼的原种，十分凶猛。听说曾有陆行鸟在过河时遭其成群袭击，不过几分钟就变成了一堆鸟骨头。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12742,
@@ -12789,7 +14424,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "倒仰鲶鱼",
+      "desc_zh": "一种倒仰着游泳的淡水鱼，不仅行为古怪，就连身上的奇异花纹也能让捕食者目瞪口呆。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12743,
@@ -12828,7 +14468,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "亲吻鱼",
+      "desc_zh": "一种奇妙的鱼，会与同族不停地亲吻。不过这种行为可不是表达喜爱之情的，而是包含着一种威吓的意义。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12744,
@@ -12867,7 +14512,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "法冠蛞蝓",
+      "desc_zh": "一种近些年才发现的云海鱼。艾因哈特家的骑兵们觉得它长得很像教皇的法冠，因此才为它起了这么一个名字。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12745,
@@ -12906,7 +14556,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "熔岩鲎",
+      "desc_zh": "这种鲎拥有耐高温的外壳。目前只知道其在利用熔岩的热源。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12746,
@@ -12945,7 +14600,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "风暴核",
+      "desc_zh": "据说是冰川核的近亲。瓦努族称之为雷云之源，用它来进行照明。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12747,
@@ -12984,7 +14644,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "知识神杜父鱼",
+      "desc_zh": "相传司掌河流与知识的男神沙利亚克曾用这种鱼进行传令。据说它与山岳神杜父鱼是近亲。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 12748,
@@ -13023,7 +14688,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "基迦石斑鱼",
+      "desc_zh": "这种鱼会用强而有力的牙齿割碎冰面，以此捕食在冰上行走的动物。有人曾看见过它与极地熊殊死搏斗。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12749,
@@ -13062,7 +14732,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "瓦努头",
+      "desc_zh": "一种头部长有巨大肉瘤的淡水鱼。由于它圆滚滚的身子像极了瓦努族，因而得此名。",
+      "record_zh": "河川",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12750,
@@ -13101,7 +14776,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "图丽鱼",
+      "desc_zh": "鲜艳的橙色花纹和优美的尾鳍是这种鱼的一大特征。骨颌族把它当做是武神罗波那的使徒。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12751,
@@ -13140,7 +14820,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "肺鱼",
+      "desc_zh": "用肺进行呼吸的鱼。就算湖水干涸，它也只是进入假死状态，并能够在此基础上活数年之久。",
+      "record_zh": "湖泊",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12752,
@@ -13179,7 +14864,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "虎鱼",
+      "desc_zh": "十分凶猛的淡水鱼。据说是豹鱼的近亲，身上长着和近东原产猛兽“老虎”一样的花纹。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 12753,
@@ -13218,7 +14908,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "夕月天女",
+      "desc_zh": "小小的云海生物，美如小仙子。但它似乎并不符合瓦努族的审美，在瓦努族眼中，这种鱼简直丑到没朋友。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12754,
@@ -13257,7 +14952,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "花岗蟹",
+      "desc_zh": "这种蟹会用炙热的钳子夹着坚硬的熔岩虫吃，简直是个熔岩美食家。它的外壳十分坚硬，就像精金制的甲胄。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12755,
@@ -13296,7 +14996,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "火妖小马",
+      "desc_zh": "据说是传说中的火妖马埃驮恩的孩子，表面被晶化的矿物所覆盖。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12756,
@@ -13335,7 +15040,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "船虫",
+      "desc_zh": "以食木为生，经常附着在木制船上，将船底蛀出一个大洞。相传萨雷安的许多船只就是这样被它们蛀沉的。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 12757,
@@ -13374,7 +15084,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "蝼蛄",
+      "desc_zh": "水陆两栖昆虫。由于在水里和陆地上都能生存，因此肩负着两边食物链最下层的重任。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 12758,
@@ -13413,7 +15128,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "莫古球球",
+      "desc_zh": "绿灯球藻的近亲。在莫古力族之间流传着这样一个传说：莫古力族死后，头上的绒球会飘散在云海上空。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12759,
@@ -13452,7 +15172,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "岩浆树",
+      "desc_zh": "乍看很像是珊瑚，实际上是结晶状的小生物的集合。和矿爬虫一样，它也会熔化矿物为自己提供养分。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12760,
@@ -13491,7 +15216,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "云上骑士",
+      "desc_zh": "一种破云飞鱼，能够适应极高的高度。为了从云中的狩猎者手下逃命，它会在云上跳着移动。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12761,
@@ -13530,7 +15260,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "龙堡鲈",
+      "desc_zh": "栖息在龙堡参天高地的大型鲈鱼，拉力十分强劲，深受当地捕鱼人的喜爱。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12762,
@@ -13569,7 +15304,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "山地鲀",
+      "desc_zh": "一种适应严寒气候的珍贵淡水鲀。在伊修加德，它被视作财富的象征，因此在贵族之间很流行饲养它作为观赏鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12763,
@@ -13608,7 +15348,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "求雪鱼",
+      "desc_zh": "这种鱼平时潜身于湖底。等到下雪时便出来捕食一些因水温变低而行动缓慢的鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12764,
@@ -13647,7 +15392,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "龙骨鱼",
+      "desc_zh": "相传它的身上包裹着龙骨，不过事实表明那只是蜻蜓飞蜥的骨头而已。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12765,
@@ -13686,7 +15436,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "冰神鱼",
+      "desc_zh": "这种鱼会在暴风雪的天气里出来捕食，因此又被称为“吹雪鱼”。有人怀疑它和雷神鱼是同一品种。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12766,
@@ -13725,7 +15480,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "食冰水母",
+      "desc_zh": "以冰川核为食的水母，象征着暴风雪已经过去。因此深受库尔札斯人的喜爱。",
+      "record_zh": "云海",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12767,
@@ -13764,7 +15524,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "多鳍鱼",
+      "desc_zh": "一种古代鱼，其菱形的鱼鳞会在阳光下闪闪发光。但由于它以昆虫为食，因此受到骨颌族厌恶。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12768,
@@ -13803,7 +15568,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "白丽鱼",
+      "desc_zh": "高山图丽鱼，拥有长长的鳍和洁白的身体。但这样的外表在自然界里实在是太显眼了，很容易就会被捕食，因此这种鱼极为稀少。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12769,
@@ -13842,7 +15612,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "暗影须",
+      "desc_zh": "一种凶暴的巨大鲶鱼，又名食人鱼。虽然实际上它并没有吃过人，不过却扫平过整个渔场。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12770,
@@ -13881,7 +15656,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "哥布面具",
+      "desc_zh": "神秘浮游章鱼，由于形似哥布林族的面具，因此在冒险者之间得此爱称。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12771,
@@ -13920,7 +15700,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "蓝色美杜莎",
+      "desc_zh": "附着在浮岛的岩壁上，如同海葵一般的生物。外形酷似传说中的妖异美杜莎的头部。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12772,
@@ -13959,7 +15744,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "鳞匠螺",
+      "desc_zh": "熔岩性螺，鳞具有极强的耐热性。虽然与鳞脚螺生存的地域不同，但两者之间有着不少类似之处。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12773,
@@ -13998,7 +15788,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "黑鞭",
+      "desc_zh": "这种鱼的双目已经完全退化，对光不做任何反应。其丑陋的姿态总能让人联想到虚无界的妖异。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12774,
@@ -14037,7 +15832,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "小钝口螈",
+      "desc_zh": "长相可爱的两栖类生物。也有人说它是蝾螈的一种，但真相如何并没有人知晓。",
+      "record_zh": "湖泊",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12775,
@@ -14076,7 +15876,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "亚拉戈高位钢盔鲎",
+      "desc_zh": "据亚拉戈神典石的解析表明，这种鱼的甲壳适用于制作装甲，因此对其甲壳硬度进行了强化。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12776,
@@ -14115,7 +15920,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "白金鱼",
+      "desc_zh": "闪耀着超越金鱼光芒的魔泉鱼，其美丽的外表无不令见者为之屏息。但想要饲养它必须要用魔泉的水槽，条件十分苛刻。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12777,
@@ -14154,7 +15964,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "以太之眼",
+      "desc_zh": "对光没有反应，却能精准地捕到猎物。这种鱼身上长有独特的器官，能够感知到以太的浓度。",
+      "record_zh": "河川",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12778,
@@ -14193,7 +16008,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "阿济兹鱼",
+      "desc_zh": "一种含有剧毒的小型魔泉鱼。身上的颜色十分鲜艳，一看就不能吃。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12779,
@@ -14232,7 +16052,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "水晶鳍",
+      "desc_zh": "有些像玻璃刺鱼，不过并不是每一条的身体都是透明的。个体差明显是这种鱼的特征之一。",
+      "record_zh": "河川",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12780,
@@ -14271,7 +16096,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "香鱼",
+      "desc_zh": "香味诱人的鱼，深受萨雷安人喜爱。目前其生存正在受到哥布林族带来的外来种威胁。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 12781,
@@ -14310,7 +16140,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "蝴蝶鱼",
+      "desc_zh": "一种胸鳍很大的古代鱼，从上面看去就好像蝴蝶一样。萨雷安人曾经将这种鱼养在庭院的池塘中观赏。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 12782,
@@ -14349,7 +16184,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "百鳍",
+      "desc_zh": "一种古代鱼，头上长有如鬣毛一般的器官。对于喜欢圆圆绒球的莫古力族来说，这种鱼实在是太难看了。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12783,
@@ -14388,7 +16228,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "秋叶鱼",
+      "desc_zh": "外表像枯叶一样的鱼。它会混在漂浮在水面上的落叶中接近小鱼，并迅速将小鱼捕食。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 12784,
@@ -14427,7 +16272,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "魔帆",
+      "desc_zh": "一种借助风属性以太在高空飞行的云海鱼，长有如船帆一样的鳍。它那飞行的姿势简直可以用骁勇来形容。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12785,
@@ -14466,7 +16316,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "天空清道夫",
+      "desc_zh": "一种寄居在大型云海鱼身上飞行的鱼。会帮宿主吃掉背上的害虫。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12786,
@@ -14505,7 +16360,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "岩浆虱",
+      "desc_zh": "与以太虱一样，几乎吃不到饵食，只能靠摄取岩浆中的火属性以太和土属性以太为生。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12787,
@@ -14544,7 +16404,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "陨龟",
+      "desc_zh": "一种适应高温的龟。曾有人看见这种龟被爆发的火山喷上天空，然后又像陨石一般砸向地面。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12788,
@@ -14583,7 +16448,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "魔科学物质123",
+      "desc_zh": "长有无数触手的神秘物质，它会用这些触手捕食周围的昆虫。其表面十分光滑，触感有如人类的皮肤。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12789,
@@ -14622,7 +16492,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "褐飞刀",
+      "desc_zh": "平时会老老实实地贴在浮岛的岩壁上，一旦发现云海鱼就会一跃而起，然后再利用头部的飞膜滑行回岩壁。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12790,
@@ -14661,7 +16536,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "学士贝",
+      "desc_zh": "粉色双壳贝，在萨雷安是幸运的象征。据说考生在考名牌魔法大学时会带上这种贝当护身符。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 12791,
@@ -14700,7 +16580,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "水剑鱼",
+      "desc_zh": "这种鱼会朝着龙族喷射高压水，以此割破龙族的皮肉，吸食它们的血。实在是一种恐怖的生物。",
+      "record_zh": "湖泊",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12792,
@@ -14739,7 +16624,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "西水弓鳍鱼",
+      "desc_zh": "在部分喜爱垂钓的莫古力间十分抢手。他们似乎很喜欢吃这种鱼的鱼卵。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12793,
@@ -14778,7 +16668,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "气球鲀",
+      "desc_zh": "一种有毒的梦幻云海鱼。该鱼会将体内的气囊膨胀起来浮游前进。由于它们十分美味，曾有一段时间遭到胡乱捕杀。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12794,
@@ -14817,7 +16712,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "朝日天女",
+      "desc_zh": "夕月天女的近亲，不同的是朝日天女的身体显红色。这种差别主要来源于它们吃的饵食不同。",
+      "record_zh": "云海",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12795,
@@ -14856,7 +16756,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "黄昏珊瑚",
+      "desc_zh": "附着在浮岛上的珊瑚。莫古力族的艺术家将其磨碎制成颜料画彩石。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12796,
@@ -14895,7 +16800,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "白章鱼",
+      "desc_zh": "用触手捕食贝类的淡水章鱼。偶尔会在雪地上爬行，在大脚雪人眼中是一顿美餐。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12797,
@@ -14934,7 +16844,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "龙魂",
+      "desc_zh": "长有如同枝叶一般的飞膜，在云海中飘来飘去好不自在。只是有时会被少见多怪的莫古力族当成龙族，闹出很大笑话。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12798,
@@ -14973,7 +16888,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "龙卷鲨",
+      "desc_zh": "可以操纵风属性的以太，乘着自己制造出的龙卷风移动。除此之外并没有什么厉害之处。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12799,
@@ -15012,7 +16932,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "高风水母",
+      "desc_zh": "一种气囊很大的水母。相传鸟人族就是看了它才发明出的气球。",
+      "record_zh": "云海",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12800,
@@ -15051,7 +16976,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "化石骨舌鱼",
+      "desc_zh": "为耐高温而用金属制鳞片包裹住自己的熔岩鱼。其外形和岩石无异，因此经常被误认为是化石。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12801,
@@ -15090,7 +17020,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "原型洛浦肯",
+      "desc_zh": "它那摆动的鱼鳍远看就像人类的四肢，说白了就是有点像水栖种族洛浦肯，很是恶心。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12802,
@@ -15129,7 +17064,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "凯门鳄",
+      "desc_zh": "凶猛的捕食者，身处河边生态系统中的最高级。当然这个生态系统中并不包括龙族。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12803,
@@ -15168,7 +17108,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "真光层巨骨舌鱼",
+      "desc_zh": "经魔科学进行品种改良的鱼，常用作龙族的饵食。这种鱼不但营养丰富，而且繁殖能力也十分强。",
+      "record_zh": "湖泊",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12804,
@@ -15207,7 +17152,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "青蓝之手刺鱼",
+      "desc_zh": "科学家组织青蓝之手进行过品种改良的哥布林刺鱼。又臭又腥非常难吃，不过对哥布林族来说是人间美味。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 12805,
@@ -15246,7 +17196,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "高天鱼",
+      "desc_zh": "一种飞行速度极快的云海鱼。据说龙族幼崽都是用这种鱼锻炼身手的。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12806,
@@ -15285,7 +17240,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "瓦斯鲀",
+      "desc_zh": "独自在阿济兹拉周边空域完成进化的云海鱼。受到刺激时会从身体里的刺中喷出毒雾。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12807,
@@ -15324,7 +17284,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "魔鱼",
+      "desc_zh": "据说是腐鱼的原种。会生成一种透明的胶状外膜，保护自身不受魔泉毒素伤害。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12808,
@@ -15363,7 +17328,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "不明飞行物",
+      "desc_zh": "外表和比阿纳可蛤蜊十分相近，但其外壳异常柔软，一按一个坑。没人知道它是怎么在天上飞的，十分神秘。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12809,
@@ -15402,7 +17372,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "温泉医生鱼",
+      "desc_zh": "一种喜温水的鱼，能够吃掉人类皮肤上的角质。也因此十分受伊修加德的贵妇们欢迎。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12810,
@@ -15441,7 +17416,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "蛉蝎",
+      "desc_zh": "在浮岛之间穿梭的飞虾。在空中用一对大钳捕捉云海鱼，随后将其带到浮岛上趁鲜享用。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12811,
@@ -15480,7 +17460,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "攀岩鱼",
+      "desc_zh": "利用腹部的吸盘和鳍攀岩的鱼。时而会跳离岩壁捕食飞行的昆虫，然后华丽地掉进水里。",
+      "record_zh": "湖泊",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12812,
@@ -15519,7 +17504,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "鲜血跳鱼",
+      "desc_zh": "利用鱼鳍在魔泉间移动的鱼。虽然在移动时它十分显眼，但因为其体内含有剧毒，也就不会有捕食者愿意来吃它了。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12813,
@@ -15558,7 +17548,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "眼镜蛇鱼",
+      "desc_zh": "背鳍又细又长的云海鱼。捕捉风属性以太飞行，利用锋利的牙齿袭击猎物。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12814,
@@ -15597,7 +17592,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "飞灵",
+      "desc_zh": "飞蝠鲼的近亲，能够悄无声息地在云海中滑行。瓦努族认为它是死者的灵魂。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12815,
@@ -15636,7 +17636,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "油鳗",
+      "desc_zh": "一感受到危险就会分泌黏糊糊的油状分泌物，想徒手抓住它简直比登天还难。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12816,
@@ -15675,7 +17680,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "宝石水母",
+      "desc_zh": "这种水母会用宝石般发光的触手吸引其它鱼并将其捕食。其身体内含有剧毒，可不能轻易触碰。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12817,
@@ -15714,7 +17724,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "战舰鱼",
+      "desc_zh": "一种冲刺速度极快的鱼。如果将这种鱼比喻成一艘战舰，那么尖锐的鼻头就是它的撞角，巨大的鳍就是它的桨。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12818,
@@ -15753,7 +17768,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "星码龙虾",
+      "desc_zh": "最长可以长到1星码的大型蝲蛄。萨雷安曾举办过品评会，来专门评比最大的星码龙虾。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 12819,
@@ -15792,7 +17812,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "内陆刺鱼",
+      "desc_zh": "栖息在龙堡内陆低地的特有品种，与哥布林族带来的外来种展开着激烈的生存竞争。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 12820,
@@ -15831,7 +17856,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "熔岩鲶鱼",
+      "desc_zh": "一种很像鲶鱼的熔岩鱼。在一些传说中，它是火山喷火的源头，然而并没有多少人见过它。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12821,
@@ -15870,7 +17900,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "无齿翼龙",
+      "desc_zh": "维持着自古以来的形象的甲鳞纲生物。很多人将它误认为龙族，不过它可比龙族笨多了。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12822,
@@ -15909,7 +17944,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "飞翼鲂",
+      "desc_zh": "这种云海鱼的以太翼十分发达。而纤细的鳍就好像是它的腿一样，帮助它趴在浮岛的岩壁上。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12823,
@@ -15948,7 +17988,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "温泉胆",
+      "desc_zh": "一种栖息在喷涌而出的热水周围的胆，来泡温泉的大脚雪人曾因踩到它而精神错乱。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12824,
@@ -15987,7 +18032,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "樱鳟鱼",
+      "desc_zh": "栖息在温泉地的鳟鱼。由于水温较高使得身体略显嫩粉色，也便因此得名。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 12825,
@@ -16026,7 +18076,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "惊龟",
+      "desc_zh": "这种龟的甲壳上含有风之水晶，因此可以在空中飞翔，实属罕见。不过只要甲壳受一点伤它就会从天上掉下来。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12826,
@@ -16065,7 +18120,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "黑魔法鱼",
+      "desc_zh": "一种神奇的鱼，可以用魔力释放出强劲的凉气驱赶熔岩的炙热。名字来源于传说中的黑魔法师。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12827,
@@ -16104,7 +18164,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "桶眼鱼",
+      "desc_zh": "头部被透明的半球状薄膜覆盖，眼球成桶状，简直就像一个机器。据说是合成兽实验的产物。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12828,
@@ -16143,7 +18208,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "落雷鳗",
+      "desc_zh": "一种狡猾的鱼，会放电探索周遭，捕捉猎物。虽然长得有点像鳗鱼，不过是异种生物。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12829,
@@ -16182,7 +18252,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "飞猫杀手",
+      "desc_zh": "阿巴拉提亚云海的特有品种，能够利用柔软的身体跃上天空，捕食空中的风筝猫。",
+      "record_zh": "湖泊",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12830,
@@ -16221,7 +18296,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "哲学骨舌鱼",
+      "desc_zh": "龙堡内陆低地特有的骨舌鱼。其体型庞大，性格温和，悠闲在水中游来游去，就好像哲学家一样。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 12831,
@@ -16260,7 +18340,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "沙利亚克鳄",
+      "desc_zh": "鳞片有如铠甲一般坚硬的鳄鱼。会大量捕食青蓝之手刺鱼，因此是科学家组织青蓝之手的眼中钉肉中刺。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 12832,
@@ -16299,7 +18384,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "熔岩王",
+      "desc_zh": "栖息于地底熔岩潭中的梦幻熔岩鱼。自古以来人们一直以为它只是传说中的虚构生物，因此它的发现震惊了整个学术界。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 12833,
@@ -16338,7 +18428,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "妖精翼龙",
+      "desc_zh": "保存在博物战舰里的活体样本。疑似古代的翼龙或以翼龙为基础改良出的品种。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 12834,
@@ -16377,7 +18472,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "吸血魔毯",
+      "desc_zh": "利用巨大的翼膜翱翔于浮岛的章鱼。瓦努族十分害怕这种章鱼，认为它们是吸血鬼。但实际上它们并不会吸血。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 12835,
@@ -16416,7 +18516,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "风暴骑士",
+      "desc_zh": "平时会利用飞膜在空中飘浮，一旦发现猎物就会从体内喷射出气体，以惊人的速度飞向猎物。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 12836,
@@ -16455,7 +18560,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "狂斗鱼",
+      "desc_zh": "沙利亚克河特有的斗鱼。由于它实在是太好斗了，经常有勇无谋地去挑战大型鱼类，因此数量极为稀少。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 12837,
@@ -16494,7 +18604,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "毛鳞鱼",
+      "desc_zh": "每到繁殖期都可以捕捉到满满一肚子鱼卵的母鱼。虽说美味是美味，但由于数量稀少，很难在市面上买得到。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 13727,
@@ -16533,7 +18648,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "欧洛浦肯",
+      "desc_zh": "一种长相酷似鱼人欧浦肯的魔泉鱼。将它钓上来的时候，它会用充满知性的眼睛深邃地望着捕鱼人。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 13728,
@@ -16572,7 +18692,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "库尔札斯海若螺",
+      "desc_zh": "栖息在寒冷地带的无壳软体动物。会出动6条触手一起捕食小型生物，那光景简直如同噩梦一般。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 13729,
@@ -16611,7 +18736,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "龙堡公鱼",
+      "desc_zh": "栖息在龙堡参天高地，是阿巴拉提亚公鱼的近亲。生来只为填饱蜻蜓飞蜥的肚子。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 13730,
@@ -16650,7 +18780,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "天空珊瑚",
+      "desc_zh": "栖息在阿巴拉提亚云海高空层，是蓝天珊瑚的近亲。由于环境以太的浓度不同，颜色要比蓝天珊瑚淡一些。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 13731,
@@ -16689,7 +18824,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "太阳帆",
+      "desc_zh": "魔帆的近亲。平时附着在浮岛底部藏身，到了傍晚则会成群结队地出来觅食。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 13732,
@@ -16728,7 +18868,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "哥布林鲈",
+      "desc_zh": "近年开始在沙利亚克河繁殖的外来种。听说是哥布林族的捕鱼人为了享受钓鱼的乐趣而故意放养在沙利亚克河里的。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 14215,
@@ -16767,7 +18912,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "熔岩蜗牛",
+      "desc_zh": "在龙堡参天高地发现的熔岩性蜗牛，壳上附着着熔岩，以此从高温下保护自身。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 14211,
@@ -16806,7 +18956,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "琥珀蝾螈",
+      "desc_zh": "拥有琥珀般斑纹的两栖类动物。平时以捕食蜘蛛和昆虫为生，饿急了也会捕食同族。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 14212,
@@ -16845,7 +19000,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "沼鯥",
+      "desc_zh": "生活在水流平缓的水域的小型鱼。是虎鱼的最爱。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 14213,
@@ -16884,7 +19044,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "棉云魟",
+      "desc_zh": "拥有圆盘形的身体，是一种受风属性以太影响的浮游性云海鱼。当它们聚集成群在空中漂浮时很像流动的浮云，因此得名。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 14214,
@@ -16923,7 +19088,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "夜翼鱼龙",
+      "desc_zh": "在新品种辈出的翻云雾海发现的一种新型翼龙。虽长有又长又大的鸡冠，但并没有人知道那是做什么用的。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 14216,
@@ -16962,7 +19132,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "祭司鱼",
+      "desc_zh": "用会发光的突起吸引小鱼捕食。由于该突起很像祭司宝冠上镶嵌的美丽宝石，因此得名祭司鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 14217,
@@ -17001,7 +19176,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "库尔札斯牡蛎",
+      "desc_zh": "分布于库尔札斯湖沼的大型牡蛎。由于其会顽固地附着在岩壁上，因此皇都的人们将其比喻为战神钢。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 14218,
@@ -17040,7 +19220,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "古象鼻鱼",
+      "desc_zh": "一种嘴像是角牙古象的鼻子一般的魔泉鱼。会释放微弱的电气寻找周边的猎物。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 14219,
@@ -17079,7 +19264,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "妖祸克拉肯",
+      "desc_zh": "一直以来，人们都只当圣达奈芬退治湖中妖怪克拉肯的故事是个虚构的传说，直到近年这种墨鱼被发现。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 14220,
@@ -17118,7 +19308,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "鳞鲶",
+      "desc_zh": "这种鱼身上的鳞状花纹引起了萨雷安的学士之间的激烈讨论，部分学士认为它是一种因退化失去了腿的甲鳞纲生物。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 15439,
@@ -17157,7 +19352,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "魔法水桶",
+      "desc_zh": "用魔法人偶技术制造出的水桶，可以自由移动。原本是懒惰的钓鱼人为了搬运垂钓成果而制，结果却因粗心把桶掉进了湖底。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 15626,
@@ -17196,7 +19396,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "鼓钱袋",
+      "desc_zh": "一种巨型山地鲀，象征着积蓄财富。由于它那肥大的体型有如贵族塞满金币的钱袋，因而得此名。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 15627,
@@ -17235,7 +19440,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "雪人杀手",
+      "desc_zh": "一种大型温泉胆，专门瞄准来泡温泉的大脚雪人，刺伤它们的脚。听说一些大脚雪人就是因此丧命的。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 15628,
@@ -17274,7 +19484,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "拉·雷亚尔",
+      "desc_zh": "一种大型战舰鱼，以伊修加德传说中的战舰“拉·雷亚尔号”命名。几乎没有猎物能够从它的冲刺攻击下逃生。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 15629,
@@ -17313,7 +19528,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "龙鳞撕裂者",
+      "desc_zh": "无所畏惧的暗影须，相传它们会狠狠咬住来喝水的龙族的脚，然后剥下它们的鳞片将其吃掉。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 15630,
@@ -17352,7 +19572,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "噩梦之种",
+      "desc_zh": "自由脑窟穴的胆子大每晚都会梦见这种怪鱼。不知道他与这条鱼到底有怎样的故事。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 15631,
@@ -17391,7 +19616,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "巨陨龟",
+      "desc_zh": "一种巨型陨龟，它那炙热到发光的龟壳、逼近猎物时迅猛的样子，简直就像传说中的破坏魔法“陨石”一样。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 15632,
@@ -17430,7 +19660,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "水瓶王",
+      "desc_zh": "人们常把沙利亚克河比喻为知识之神的水瓶，而君临于那里的钓场之王，便是这种内陆刺鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 15633,
@@ -17469,7 +19704,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "维德弗尼尔",
+      "desc_zh": "一种身形巨大的高山图丽鱼，人们常把它比喻为白翼巨龙维德弗尼尔，它也因此而得名。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 15634,
@@ -17508,7 +19748,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "拉塔托斯克之魂",
+      "desc_zh": "一种巨型龙魂，其身形之巨大，让莫古力族误以为是天龙拉塔托斯克重生了。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 15635,
@@ -17547,7 +19792,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "水墨鱼",
+      "desc_zh": "一种美丽的凸眼金鱼，它在浮岛的岸边优雅地游荡，那样子就好像是在水中扩散开的墨滴一般，十分独特。",
+      "record_zh": "河川",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 15636,
@@ -17586,7 +19836,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "卷风鲨",
+      "desc_zh": "那乘龙卷风而至，凶暴的飞空食人鲨又回来了！龙卷风的瞬时风速之快，简直史无前例，不过除了这点就没别的特色了。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 15637,
@@ -17625,7 +19880,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "进化型亚拉戈高位钢盔鲎",
+      "desc_zh": "一种外壳十分坚硬的亚拉戈高位钢盔鲎，龙族也拿它无可奈何。它会边贴在岩石上将其溶化，边吸收由此获得的岩石成分，以提高自身甲壳的坚硬程度。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 15638,
@@ -17664,7 +19924,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "无光层巨骨舌鱼",
+      "desc_zh": "成长后的真光层巨骨舌鱼，连龙族都无法轻易将它吞食。不过它的身体十分坚硬，想吃也没法吃。",
+      "record_zh": "湖泊",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 16745,
@@ -17703,7 +19968,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "吞冰水母",
+      "desc_zh": "吞噬了大量冰川核而急速成长的食冰水母。神殿骑士团曾摸索方法，想要将其用于对抗希瓦的防卫对策。",
+      "record_zh": "云海",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 16746,
@@ -17742,7 +20012,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "核爆鱼",
+      "desc_zh": "能够释放出极高热量的黑巫鱼。有传言说，不冻池之所以不会结冰就是因为有这种鱼在。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 16747,
@@ -17781,7 +20056,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "叉舌鱼",
+      "desc_zh": "传言说这种鱼不仅长有波浪形的三折嘴，而且舌头还分叉成两条。十分狡猾，很难钓上来。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 16748,
@@ -17820,7 +20100,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "蝴蝶夫人",
+      "desc_zh": "有种虚幻缥缈之感的美丽蝴蝶鱼。当初一位萨雷安学者饲养了一对蝴蝶鱼，在“大撤退”时，这位学者的仆从为了便于携带而将这两条鱼分开装到了不同的容器里。然而在运输的时候，他们却遗落了雌性的蝴蝶鱼……蝴蝶夫人至今仍在等待被带走的丈夫。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 16749,
@@ -17859,7 +20144,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "莫古尔古球球",
+      "desc_zh": "一种巨大的莫古球球。在莫古力族之间流传的传说中，这只巨大的球球不是来自一个普通的同伴，而是莫古力之家初代长老莫古尔古脑袋上的绒球演变而来的。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 16750,
@@ -17898,7 +20188,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "卷层云魟",
+      "desc_zh": "虽然体型巨大，但轻薄的身体依然可以在云海间自由飞翔。经常被比喻成云体轻薄无暗影的卷层云，并由此得名。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 16751,
@@ -17937,7 +20232,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "圣龙泪",
+      "desc_zh": "结晶化的矿物以十分绝妙的比例叠加覆盖在其身体表面，使其带有十分美丽的光辉。极具观赏价值。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 16752,
@@ -17976,7 +20276,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "魔科学物质666",
+      "desc_zh": "长有如同人类手指般触手的神秘生物。在研究过程中，得知了其制作手法的圣寇伊纳克财团职员惊声尖叫甚至昏了过去。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 16753,
@@ -18015,7 +20320,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "百目螈",
+      "desc_zh": "小钝口螈的突然变异体。身上的斑纹看上去就好像是无数的眼睛一般，并以此来恐吓捕食者从而逃避猎杀。",
+      "record_zh": "湖泊",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 16754,
@@ -18054,7 +20364,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "万事通鲈",
+      "desc_zh": "曾经从青蓝之手的统帅奎克辛克斯手上逃走的大家伙，它也因此得到了“万事通”的称号。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 16756,
@@ -18093,7 +20408,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "冰之巫女",
+      "desc_zh": "体型巨大的冰神鱼。它会以优雅的姿态在闪耀着钻石星尘的寒空下游曳，因而得名。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 16742,
@@ -18132,7 +20452,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "双型齿翼龙",
+      "desc_zh": "拥有异常巨大的发达头部和奇怪牙齿的翼龙。经常会从浮岛的边缘划空飞行捕食云海鱼。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 16743,
@@ -18171,7 +20496,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "姥鲨",
+      "desc_zh": "张开血盆大口后能够捕食整群云海鱼的魔物。它能够通过张嘴增大空气的阻力，以此在前进时急刹车。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 16744,
@@ -18210,7 +20540,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "亚拉戈剑鲨",
+      "desc_zh": "亚拉戈帝国创造出的合成生物。最初是作为投射型生物武器被开发出来的，剑状的嘴部能够发出高频震动，将敌兵斩裂。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 17577,
@@ -18249,7 +20584,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "大祭司鱼",
+      "desc_zh": "一种巨大的祭司鱼。用于吸引猎物的突起部分光亮比一般的祭司鱼更强，可以吸引到更多的猎物，因此被称为了比祭司更高级别的大祭司。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 17578,
@@ -18288,7 +20628,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "尼摩船长",
+      "desc_zh": "寿命很长的角菊石。利用积蓄在甲壳内的魔力让触手变得炽热，以此来斩碎猎物进食。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 17579,
@@ -18327,7 +20672,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "猴面雀杀手",
+      "desc_zh": "一种巨大的飞猫杀手。不仅将风筝猫作为自己的猎物，甚至有人看到它袭击了前来饮水的猴面雀。",
+      "record_zh": "湖泊",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 17580,
@@ -18366,7 +20716,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "赛缇",
+      "desc_zh": "嘴部巨大且十分发达的古象鼻鱼。具有非常优秀的探知能力，据说可以接收到行星的话语。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 17581,
@@ -18405,7 +20760,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "水晶飞鸽",
+      "desc_zh": "通过解析生态园的记录，发现惊龟在亚拉戈时代是用于竞技射击的靶子而创造出来的生物。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 17582,
@@ -18444,7 +20804,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "雷鳞蝾螈",
+      "desc_zh": "因长期食用雷龙剥落下的鳞片，导致浑身带电。钓上来的时候还噼里啪啦的。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 17583,
@@ -18483,7 +20848,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "里德尔",
+      "desc_zh": "岩浆虱本身就是一种不怎么爱动的生物，而这个个体将这一特性发挥到了极致。甚至不知道它是死是活。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 17584,
@@ -18522,7 +20892,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "熔岩帝王",
+      "desc_zh": "在同类相残的斗争中存活下来的巨大熔岩王。经研究结果表明，这是雄性为了追求雌性，而在彼此之间展开的你死我活的杀戮。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 17585,
@@ -18561,7 +20936,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "能言者",
+      "desc_zh": "因为捕食了使魔智蛙，在魔法的作用下获得了智慧。会用人类语言恳求捕鱼人不要杀了自己。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 17586,
@@ -18600,7 +20980,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "千鳍",
+      "desc_zh": "鸡冠状的器官是肉刺。它的样子会引起莫古力族极度不适，应该很适合当做礼物送给他们。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 17587,
@@ -18639,7 +21024,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "风暴血骑士",
+      "desc_zh": "拥有血红色鱼鳍的风暴骑士。因为它会快速在云海间穿梭，所以会出现在很多地方。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 17588,
@@ -18678,7 +21068,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "莫名熔岩鱼",
+      "desc_zh": "因为最初发现的标本太过巨大，所以围绕其真伪，学会展开了激烈的讨论，甚至大打出手。其名字包含着“存在问题”的意思。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 17589,
@@ -18717,7 +21112,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "欧巴宾海蝎",
+      "desc_zh": "拥有触手状器官和五只眼睛，看上去有点瘆人。这或许是出于亚拉戈魔科学者的恶趣味恶作剧而创造出来的产物。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 17590,
@@ -18756,7 +21156,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "铠鱼",
+      "desc_zh": "因为受到寄宿在体内的细菌影响，浑身散发着淡淡的光芒。据说有一位萨雷安的穷学生用它来当做灯笼秉烛夜读，这一故事也传为佳话。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 17591,
@@ -18795,7 +21200,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "云海蝴蝶螺",
+      "desc_zh": "适应云海的浮游螺。如同蝴蝶般优美，因为极为罕见，所以据说看到它就会有好事发生。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 17592,
@@ -18834,7 +21244,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "沙里贝涅",
+      "desc_zh": "称霸清澈池的冰战神。因为会疯狂捕食同类，因此被比作了那位残忍的异端审问官。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 17593,
@@ -18873,7 +21288,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "兰代勒翼龙",
+      "desc_zh": "翼龙中的王者。因为是在«兰代勒鸟兽图鉴»出版200周年纪念调查中发现，故以此命名。",
+      "record_zh": "浮岛",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 17562,
@@ -18912,7 +21332,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "萨维奈秋叶鱼",
+      "desc_zh": "原产于近东萨维奈岛的淡水鱼。比一般的秋叶鱼体色更为鲜艳，因此作为观赏鱼的价值很高。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 17563,
@@ -18951,7 +21376,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "清澈冰战神",
+      "desc_zh": "这种冰战神因为一直栖息在清澈池的清水里，身体和鳍都变得无比透明。收藏家们认为这种鱼越透明价值越高。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 17564,
@@ -18990,7 +21420,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "云海红珊瑚",
+      "desc_zh": "生活在云海的红珊瑚近亲。学者们一直在研究到底是什么原因才让它们的栖息地从大海延伸到了云海。",
+      "record_zh": "湖泊",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 17565,
@@ -19029,7 +21464,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "心贝",
+      "desc_zh": "有着淡粉色美丽贝壳的双壳贝。因为用两片贝壳可以拼出一个心型，所以经常被用于拼拼看游戏。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 17566,
@@ -19068,7 +21508,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "河虾",
+      "desc_zh": "生活在淡水里的小虾。虽然很小但很美味，尤其油炸后作为小孩子的晚餐大受欢迎。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 20026,
@@ -19107,7 +21552,12 @@ const FISH_INFO = [
       "zone_ja": "ラールガーズリーチ",
       "zone_de": "Rhalgrs Wacht",
       "zone_fr": "L'Étendue de Rhalgr",
-      "zone_ko": "랄거의 손길"
+      "zone_ko": "랄거의 손길",
+      "name_zh": "彗星鲦",
+      "desc_zh": "一种鱼鳞呈黄褐色的淡水鱼，其生存地区认为彗星是降临世间的神之使者。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "神拳痕"
     },
     {
       "id": 20029,
@@ -19146,7 +21596,12 @@ const FISH_INFO = [
       "zone_ja": "ラールガーズリーチ",
       "zone_de": "Rhalgrs Wacht",
       "zone_fr": "L'Étendue de Rhalgr",
-      "zone_ko": "랄거의 손길"
+      "zone_ko": "랄거의 손길",
+      "name_zh": "金丽鱼",
+      "desc_zh": "闪着金光的淡水鱼，不过只有迎来发情期的公鱼才会呈黄金色，幼鱼不论公母都是蓝色的。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "神拳痕"
     },
     {
       "id": 20042,
@@ -19185,7 +21640,12 @@ const FISH_INFO = [
       "zone_ja": "ラールガーズリーチ",
       "zone_de": "Rhalgrs Wacht",
       "zone_fr": "L'Étendue de Rhalgr",
-      "zone_ko": "랄거의 손길"
+      "zone_ko": "랄거의 손길",
+      "name_zh": "阿巴拉提亚苦鱼",
+      "desc_zh": "被认为是苦鱼的变异个体，虽然体色很淡但并不是图丽鱼。它那与川底砂砾相近的体色是它的保护色。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "神拳痕"
     },
     {
       "id": 20045,
@@ -19224,7 +21684,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "暗缟虾虎",
+      "desc_zh": "这种鱼会在水流缓慢的慢水涤中静静等待猎物从眼前经过。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20049,
@@ -19263,7 +21728,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "头铁鳟",
+      "desc_zh": "这种鱼成长后会游至汽水水域，随后再回到上游产卵。它的移动代表着季节的变化。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20055,
@@ -19302,7 +21772,12 @@ const FISH_INFO = [
       "zone_ja": "ラールガーズリーチ",
       "zone_de": "Rhalgrs Wacht",
       "zone_fr": "L'Étendue de Rhalgr",
-      "zone_ko": "랄거의 손길"
+      "zone_ko": "랄거의 손길",
+      "name_zh": "破损蟹",
+      "desc_zh": "以坚硬甲壳为自豪的傲慢螃蟹，没想到那坚硬的外壳却被破坏神拉尔戈一拳击碎了。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "神拳痕"
     },
     {
       "id": 20058,
@@ -19341,7 +21816,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "缪恩鱼",
+      "desc_zh": "将黑衣森林的皮皮拉鱼作为食用鱼放养后，它们最终在基拉巴尼亚安家落户。之所以起了个冒险者行会负责人的名字，是因为缪恩对放养活动做出了贡献。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20062,
@@ -19380,7 +21860,12 @@ const FISH_INFO = [
       "zone_ja": "ラールガーズリーチ",
       "zone_de": "Rhalgrs Wacht",
       "zone_fr": "L'Étendue de Rhalgr",
-      "zone_ko": "랄거의 손길"
+      "zone_ko": "랄거의 손길",
+      "name_zh": "寺院鲫鱼",
+      "desc_zh": "该鱼是星导寺的武僧为守城战而放养的鲫鱼。在过去，徒手抓鱼是武僧们修行的一个项目。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "神拳痕"
     },
     {
       "id": 20064,
@@ -19419,7 +21904,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "气球蛙",
+      "desc_zh": "这种蛙只要一受到惊吓就会鼓起嘴巴，因此得名。那圆滚滚的样子也挺惹人喜爱。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20065,
@@ -19458,7 +21948,12 @@ const FISH_INFO = [
       "zone_ja": "ラールガーズリーチ",
       "zone_de": "Rhalgrs Wacht",
       "zone_fr": "L'Étendue de Rhalgr",
-      "zone_ko": "랄거의 손길"
+      "zone_ko": "랄거의 손길",
+      "name_zh": "灯笼球藻",
+      "desc_zh": "被比喻为照亮星导寺的灯笼的球藻。过去曾有武僧在其光亮下冥想。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "神拳痕"
     },
     {
       "id": 20070,
@@ -19497,7 +21992,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "逆流鱼",
+      "desc_zh": "逆流而游是这种鱼的特征，不过慢水涤的水流十分缓慢，所以逆流游也没什么了不起的。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20072,
@@ -19536,7 +22036,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "精金多鳍鱼",
+      "desc_zh": "长有独特菱形硬鳞的古代鱼，曾有姆德斯德被这硬鳞崩断了牙。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20082,
@@ -19575,7 +22080,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "溶骨蜗牛",
+      "desc_zh": "这是一种喜欢聚集在野兽的尸骸上，连其骨头一并溶化掉的恐怖蜗牛。然而森林里的猎人却将其贝壳作为护身符携带，祈祷能多遇到一些猎物。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20083,
@@ -19614,7 +22124,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "落叶鱼",
+      "desc_zh": "民间盛传是昏暗林的树木上落下的树叶被亡灵附体，变为了这种鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20087,
@@ -19653,7 +22168,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "威罗迪纳草鱼",
+      "desc_zh": "威罗迪纳河中草鱼的近亲，是体型更大的鱼的美味诱饵，在食物链中处最下层地位。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20090,
@@ -19692,7 +22212,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "高地刺鱼",
+      "desc_zh": "对于这种鱼与内陆刺鱼是否同种的问题，学术界争论不休。甚至会令博物学家们一言不合就大打出手。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20033,
@@ -19731,7 +22256,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "谷爬鱼",
+      "desc_zh": "扁平的身体是这种鱼的特征，它会把胸鳍当做吸盘将身体贴在岩石上。那在激流中也毫不动摇的身躯是坚定不屈的象征。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20047,
@@ -19770,7 +22300,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "幻象鲢鱼",
+      "desc_zh": "这种鱼平时身体为银色，在特定季节会长出红色的条纹。这种如幻影般时隐时现的条纹其实是预示着繁殖期到来的婚姻色。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20136,
@@ -19809,7 +22344,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "角尊鳅",
+      "desc_zh": "由于这种鱼只吃海藻，因此它的肉里不带泥臭味，十分美味。在格里达尼亚，这种鱼是高级的食材，也是献给角尊的供品。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20056,
@@ -19848,7 +22388,12 @@ const FISH_INFO = [
       "zone_ja": "ラールガーズリーチ",
       "zone_de": "Rhalgrs Wacht",
       "zone_fr": "L'Étendue de Rhalgr",
-      "zone_ko": "랄거의 손길"
+      "zone_ko": "랄거의 손길",
+      "name_zh": "基拉巴尼亚鳟",
+      "desc_zh": "广泛分布于基拉巴尼亚地区的一种鱼，对于当地人来说，它是一种常见的食材，常用于家乡菜的制作。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "神拳痕"
     },
     {
       "id": 20057,
@@ -19887,7 +22432,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "唾血龙虾",
+      "desc_zh": "相传它会用钳子夹伤野兽，再吸食野兽流出的血，然而这些都只是谣传，想必是它全身血红的颜色激发了人们的想象力。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20059,
@@ -19926,7 +22476,12 @@ const FISH_INFO = [
       "zone_ja": "ラールガーズリーチ",
       "zone_de": "Rhalgrs Wacht",
       "zone_fr": "L'Étendue de Rhalgr",
-      "zone_ko": "랄거의 손길"
+      "zone_ko": "랄거의 손길",
+      "name_zh": "武斗鱼",
+      "desc_zh": "这种鱼有着如武僧一般热血沸腾的心，同族之间每天都进行着争夺地盘的残酷斗争。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "神拳痕"
     },
     {
       "id": 20063,
@@ -19965,7 +22520,12 @@ const FISH_INFO = [
       "zone_ja": "ラールガーズリーチ",
       "zone_de": "Rhalgrs Wacht",
       "zone_fr": "L'Étendue de Rhalgr",
-      "zone_ko": "랄거의 손길"
+      "zone_ko": "랄거의 손길",
+      "name_zh": "银币鱼",
+      "desc_zh": "这种鱼闪闪发光的样子很像掉落在水中的银币，因而得名。它甚至让不少贪得无厌的人溺水身亡。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "神拳痕"
     },
     {
       "id": 20084,
@@ -20004,7 +22564,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "小流星",
+      "desc_zh": "散发着淡紫色光芒的球藻集合体，相传，这光芒是破坏神向雷天投掷军星时产生的。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20085,
@@ -20043,7 +22608,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "倾仰鲶鱼",
+      "desc_zh": "一种和倒仰鲶鱼很像的鱼。它们虽然都倒仰着游泳，但尚未明确是否属于同一种鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20086,
@@ -20082,7 +22652,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "涅槃蟹",
+      "desc_zh": "曾经有个厌恶修行的武僧只花了一夜便顿悟了。人们在他的屋里发现了这种螃蟹。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20091,
@@ -20121,7 +22696,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "砂砾鱼",
+      "desc_zh": "为了与从上空捉鱼的狮鹫对抗，这种鱼学会了潜入水底的砂砾中躲避的本领。但也因此它的鱼鳞总是伤痕累累的。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20092,
@@ -20160,7 +22740,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "鳀鱼",
+      "desc_zh": "这是一种嘴偏向一侧的鱼。在远东之国，人们将其煮熟后干燥，再去制作汤汁。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20093,
@@ -20199,7 +22784,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "琉璃鲱",
+      "desc_zh": "顺着洋流从琉璃洋漂来的洄游鱼。这种鱼不光肉质鲜美，鱼籽在腌制后也别有一番风味。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20094,
@@ -20238,7 +22828,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "地狱水母",
+      "desc_zh": "穿越地狱之门，与死者灵魂耳语的水母。身上带有剧毒，千万不要让它刺到。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20095,
@@ -20277,7 +22872,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "红玉珊瑚",
+      "desc_zh": "有如红宝石般的珊瑚，加以打磨便会闪耀出钻石般的光辉，因此其在远东之国是制作装饰品的材料。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20096,
@@ -20316,7 +22916,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "苍玉珊瑚",
+      "desc_zh": "有如蓝宝石般的珊瑚，和红玉珊瑚一样，加以打磨便会闪耀出美丽的光辉，但在远东之国并不太受欢迎。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20097,
@@ -20355,7 +22960,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "白骨珊瑚",
+      "desc_zh": "由于其质感酷似骨头，因此漂浮在海面上的珊瑚经常引起人们的恐慌。对东方的船员们来说，它是不祥的象征。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20112,
@@ -20394,7 +23004,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "红玉虾",
+      "desc_zh": "原产于红玉海的小型虾，自古就是奥萨德次大陆和远东之国人民的盘中美味。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20037,
@@ -20433,7 +23048,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "黑斑花蛇鳗",
+      "desc_zh": "长有圆形黑斑的大型海蛇。还有一个名字叫作“硬骨篡”，但是为什么这样叫就不得而知了。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20050,
@@ -20472,7 +23092,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "石楠嘉鱼",
+      "desc_zh": "这种鱼会迅速吃掉被瀑布卷落的昆虫。在基拉巴尼亚，人们常常采取撒上盐之后烤制的方法料理这种鱼。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20060,
@@ -20511,7 +23136,12 @@ const FISH_INFO = [
       "zone_ja": "ラールガーズリーチ",
       "zone_de": "Rhalgrs Wacht",
       "zone_fr": "L'Étendue de Rhalgr",
-      "zone_ko": "랄거의 손길"
+      "zone_ko": "랄거의 손길",
+      "name_zh": "电鲶鱼",
+      "desc_zh": "会释放强烈电流的鲶鱼。相传，由于它十分虔诚，因此从破坏神拉尔戈那里获得了雷之神力。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "神拳痕"
     },
     {
       "id": 20066,
@@ -20550,7 +23180,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "死亡鳅",
+      "desc_zh": "由于这种鱼太过美味，故而引发了围绕着其捕鱼权的争斗，据说造成了近100人死伤，它也因此得名。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20067,
@@ -20589,7 +23224,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "夫蟹",
+      "desc_zh": "曾经有一对夫妇不幸在第六灵灾的洪水中遇难，这种螃蟹便是死在池塘中的丈夫的化身。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20069,
@@ -20628,7 +23268,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "素面蝲蛄",
+      "desc_zh": "甲壳呈白色的蝲蛄，基拉巴尼亚有一个童话，讲其外壳洁白是因为被慢水涤的水流洗褪色的。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20071,
@@ -20667,7 +23312,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "阿巴拉提亚蝾螈",
+      "desc_zh": "水栖纲魔物的一种，与近亲们相比体型略小，肉过于富有弹力，因此不适合食用。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20081,
@@ -20706,7 +23356,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "洞穴鳉",
+      "desc_zh": "偶尔出现在洞窟中水塘边的小鱼，即使是在偏属性的水中也能适应环境活下去。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20089,
@@ -20745,7 +23400,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "拉尔戈落雷",
+      "desc_zh": "落雷鳗的近亲，靠自身发电捕捉猎物，因而被誉为破坏神拉尔戈的落雷。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20098,
@@ -20784,7 +23444,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "东洲蝴蝶鱼",
+      "desc_zh": "这种鱼原本生存在南方的海里，但也有那么一两只会乘着洋流漂到红玉海中。其翩翩的身姿让人联想到蝴蝶。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20099,
@@ -20823,7 +23488,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "鱼大夫",
+      "desc_zh": "一种大型翻车鱼。所谓“大夫”是指远东之国的高级神职人员及演员。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20101,
@@ -20862,7 +23532,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "木叶龙",
+      "desc_zh": "拥有奇妙突起的海藻般生物，它产卵后会将卵藏在海藻之中。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20102,
@@ -20901,7 +23576,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "琉璃鲽鱼",
+      "desc_zh": "奇妙的扁平鱼，炖煮后十分美味，是海贼众最爱的下酒菜。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20106,
@@ -20940,7 +23620,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "滑翔鱼",
+      "desc_zh": "一种用鱼鳍当翅膀在海面滑翔的鱼。有时会因为躲避肉食鱼类而自己滑进渔船里。",
+      "record_zh": "海岸",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20107,
@@ -20979,7 +23664,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "刺鲀",
+      "desc_zh": "这种鱼遇到危险时会胀起身体，并立起无数的刺，通过伪装成刺球爆弹怪来恐吓捕食者。",
+      "record_zh": "海岸",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20108,
@@ -21018,7 +23708,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "圆扇贝",
+      "desc_zh": "形如圆扇的双壳贝。在渔村，人们经常把它放在汤里提味，也可以晾干后以备不时之需。",
+      "record_zh": "海岸",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20113,
@@ -21057,7 +23752,12 @@ const FISH_INFO = [
       "zone_ja": "クガネ",
       "zone_de": "Kugane",
       "zone_fr": "Kugane",
-      "zone_ko": "쿠가네"
+      "zone_ko": "쿠가네",
+      "name_zh": "虎纹河豚",
+      "desc_zh": "这种鱼的肝脏和卵巢中含有剧毒，但鱼肉却是美味佳肴。虽然每年都有人因食用河豚丧命，但即使如此也无法阻止人们的食欲。",
+      "record_zh": "近海",
+      "region_zh": "远东之国",
+      "zone_zh": "黄金港"
     },
     {
       "id": 20032,
@@ -21096,7 +23796,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "白姑鱼",
+      "desc_zh": "栖息在沿岸浅水区域的海鱼，由于味美又容易烹调，因此很受渔村的捕鱼人们青睐。",
+      "record_zh": "海岸",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20046,
@@ -21135,7 +23840,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "河红眼鲈",
+      "desc_zh": "这种鱼虽然有个“红眼鲈”的名字，但并不是延夏红眼鲈的同类，它更近似于鲤鱼。对苍鹭等鸟类来说也是十分珍贵的食物。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20137,
@@ -21174,7 +23884,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "野鲤",
+      "desc_zh": "一种繁殖力旺盛的鱼，在延夏随处可见。它们以长寿闻名，有的个体还能够长得十分巨大。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20061,
@@ -21213,7 +23928,12 @@ const FISH_INFO = [
       "zone_ja": "ラールガーズリーチ",
       "zone_de": "Rhalgrs Wacht",
       "zone_fr": "L'Étendue de Rhalgr",
-      "zone_ko": "랄거의 손길"
+      "zone_ko": "랄거의 손길",
+      "name_zh": "非信仰巨骨舌鱼",
+      "desc_zh": "与电鲶鱼不同，这种鱼并不虔诚，因此没有得到雷之神力。为此至今它也在自食其力。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "神拳痕"
     },
     {
       "id": 20068,
@@ -21252,7 +23972,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "妇虾",
+      "desc_zh": "夫妇池中代表妻子的虾。这对夫妻是因口渴至极，喝水过多而死的。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20088,
@@ -21291,7 +24016,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "威罗迪纳黑鲤",
+      "desc_zh": "威罗迪纳、哈希瓦水系中很常见的一种鱼。其中，也许是因为食物的影响，栖息于威罗迪纳河的个体呈黑色。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20118,
@@ -21330,7 +24060,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "延夏鲤",
+      "desc_zh": "一种在无二江中很常见的鱼，虽然肉腥刺也多，但含有丰富的营养。百姓们一般都将其煮熟再以酒与砂糖调味食用。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20120,
@@ -21369,7 +24104,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "长须鲶鱼",
+      "desc_zh": "一种在无二江水底活得悠闲自得的大型鱼。它那长长的胡须让人联想到仙人，故又名“仙人鱼”。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20123,
@@ -21408,7 +24148,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "多玛鳟",
+      "desc_zh": "一种在延夏地区的河川中很常见的鱼，为此价格也很便宜，人称“猫不闻”，但实际上对猫来说是一顿美味佳肴。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20020,
@@ -21447,7 +24192,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "延夏红眼鲈",
+      "desc_zh": "一种栖息在无二江的大型肉食鱼。成长后比人族成人男性还要高大。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20023,
@@ -21486,7 +24236,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "红翅鱼",
+      "desc_zh": "以红色鱼鳍为特征的淡水鱼，既漂亮又好养活，因此是一种很受欢迎的观赏鱼。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20036,
@@ -21525,7 +24280,12 @@ const FISH_INFO = [
       "zone_ja": "シロガネ",
       "zone_de": "Shirogane",
       "zone_fr": "Shirogane",
-      "zone_ko": "시로가네"
+      "zone_ko": "시로가네",
+      "name_zh": "青鳉",
+      "desc_zh": "栖息在东方河川中的小型淡水鱼，很容易饲养，自古至今都是远东之国受欢迎的一种观赏鱼。",
+      "record_zh": "河川",
+      "region_zh": "远东之国",
+      "zone_zh": "白银乡"
     },
     {
       "id": 20111,
@@ -21564,7 +24324,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "多玛蝲蛄",
+      "desc_zh": "多出现于延夏田园地带的甲壳类生物，很容易上钩，是当地孩子们的好玩具。                                                                                                                                                                                                                                                                                                                                                                                                             ",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20126,
@@ -21603,7 +24368,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "东洲鳟",
+      "desc_zh": "出现于奥萨德次大陆各地的淡水鱼，每个地区都有不同的烹饪方法。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20127,
@@ -21642,7 +24412,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "嘎牙子",
+      "desc_zh": "一种太阳神草原很常见的鱼，对太阳神草原的游牧民来说，这种鱼便是鱼的代表。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20128,
@@ -21681,7 +24456,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "草跳鱼",
+      "desc_zh": "这种鱼绿色的鱼鳍很像茂盛的牧草。对于游牧民族暮晖之民来说，它是吉祥的象征。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20130,
@@ -21720,7 +24500,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "太阳鲈",
+      "desc_zh": "这种鱼是太阳神的最爱，普通人吃了它可能会因寄生虫染上疾病，据说这是偷吃了神的食物的惩罚。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20132,
@@ -21759,7 +24544,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "晨曦蝲蛄",
+      "desc_zh": "生存在太阳神草原河川中的蝲蛄，与暮晖蝲蛄争夺着生存地盘，也被称为“晨曦之父的手下”。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20138,
@@ -21798,7 +24588,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "天幕鱼",
+      "desc_zh": "这种鱼后背上长有天幕般的巨大背鳍，也被称为“游牧鱼”。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20031,
@@ -21837,7 +24632,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "亚特虾虎",
+      "desc_zh": "长相可爱的小型淡水鱼，它能够灵巧地使用鱼鳍钻入河底的泥里藏身，水里的沉积物是它的主食。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20080,
@@ -21876,7 +24676,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "月神恩惠",
+      "desc_zh": "相传这种鱼是月神为了生存在沙漠中的人民创造的。虽然味道平平，但也是一种贵重的食材。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20124,
@@ -21915,7 +24720,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "多玛鳗",
+      "desc_zh": "自古至今，这种鱼都是多玛人不可或缺的食材，对多玛的饮食文化也产生了莫大的影响。人们尝试过多次人工养殖这种鱼，但都没有成功。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20125,
@@ -21954,7 +24764,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "黄铜鱼",
+      "desc_zh": "色如黄铜的一种鱼，远东之国在这种鱼的基础上进行品种改良，创造出了五颜六色的观赏鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20129,
@@ -21993,7 +24808,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "枯草跳鱼",
+      "desc_zh": "这种鱼虽与草跳鱼是同一种，但由于生存环境不同，颜色也有所不同。由于它看上去像是一团枯草，因此对游牧民来说是不吉利的象征。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20131,
@@ -22032,7 +24852,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "青空泪",
+      "desc_zh": "一种被暮晖之民称为青空之泪的小鱼，呈现如青空滴落下来一样的颜色。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20133,
@@ -22071,7 +24896,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "暮晖蝲蛄",
+      "desc_zh": "生存在太阳神草原河川中的蝲蛄，与晨曦蝲蛄争夺着生存地盘，也被称为“暮晖之母的手下”。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20134,
@@ -22110,7 +24940,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "弓鱼",
+      "desc_zh": "这种鱼弯弯的背就好像弓一样，暮晖之民的猎人们在狩猎前时常会将这种鱼供献给神明。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20135,
@@ -22149,7 +24984,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "翡翠河鹿鱼",
+      "desc_zh": "这种鱼并不会像鹿一样叫，而是因为长得像河鹿蛙才得此名。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20140,
@@ -22188,7 +25028,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "硬鳞鱼",
+      "desc_zh": "这种鱼的身体被坚硬的菱形鳞片所覆盖，即使想用渔叉戳都会被它弹开。它经常在水草茂盛的地方悠闲狩猎。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20027,
@@ -22227,7 +25072,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "无二草鱼",
+      "desc_zh": "栖息在无二江中的一种草鱼。由于它大量吞食水草，当地人都亲切地称它为河底清洁工。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20028,
@@ -22266,7 +25116,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "武士鱼",
+      "desc_zh": "这种鱼因身上紫色的花纹而被誉为身穿高贵正装的武士。它们的领地意识很强，公鱼具有攻击性，这一点也与名字相符。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20044,
@@ -22305,7 +25160,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "塔奥苦鱼",
+      "desc_zh": "身体呈淡紫色是这种鱼的特征，虽然很少被食用，却因模儿部遵从神谕的原因，经常被毫无意义地钓上来。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20115,
@@ -22344,7 +25204,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "白纸鱼",
+      "desc_zh": "一种周身洁白的鱼，甚至要比多玛最高级的纸还要白。在当地，它是一种吉祥的象征。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20116,
@@ -22383,7 +25248,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "龙鱼",
+      "desc_zh": "被比喻为传说中的生物——龙的一种鱼。龙象征着富贵与权力，因此这种观赏鱼在商人间大受欢迎。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20117,
@@ -22422,7 +25292,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "王室鲑",
+      "desc_zh": "多玛的开国国王岩燕最喜欢吃的鱼，多玛曾经有一种习俗，那就是将当年捕获的第一条鱼献给国君。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20052,
@@ -22461,7 +25336,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "黄彩鱼",
+      "desc_zh": "由于不断饮用七彩沟黄色的水，这种鲤鱼长出了黄金色的鱼鳞，不过它的肉很腥。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20053,
@@ -22500,7 +25380,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "青彩鱼",
+      "desc_zh": "一种青色的鲤鱼，这种体色既是属性之力所致，也是为了适应七彩沟环境而生长的保护色。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20076,
@@ -22539,7 +25424,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "猛牛口食",
+      "desc_zh": "相传这是阿拉米格猛牛劳班小时候当零食吃的鱼，不过劳班本人并不承认。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20077,
@@ -22578,7 +25468,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "窥视鱼",
+      "desc_zh": "这种鱼长有大得出奇的眼睛，因此总被人叫“偷窥狂”，实际上它是在用这大眼睛望水面。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20079,
@@ -22617,7 +25512,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "基迦鲈",
+      "desc_zh": "体型巨大的淡水鱼，据基拉巴尼亚的捕鱼人称，能否钓上这种鱼是捕鱼人手艺的一个重要指标。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20104,
@@ -22656,7 +25556,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "大王乌贼",
+      "desc_zh": "偶尔现身的巨大乌贼。一般认为它们生活在深海，但其生活形态却是个谜。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20105,
@@ -22695,7 +25600,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "毯子章鱼",
+      "desc_zh": "虽然平时看着个头小小的，但古老的传说中说，一旦有船只靠近，它就会像一条巨大的毯子一样张开身体，连同水手一起拖入海中。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20110,
@@ -22734,7 +25644,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "琉璃金枪鱼",
+      "desc_zh": "非常适合用来做生鱼片和寿司。据寿司师傅三昧说，这种鱼尝起来口感之通透细腻犹如琉璃入口，所以才会叫这个名字。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20114,
@@ -22773,7 +25688,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "雷遁鱼",
+      "desc_zh": "击退了许多捕鱼人的大型鱼。不过，某个忍者因为在施放雷遁之术的时候失误，让雷电击落在河中，然后这条鱼就浮上来了。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20141,
@@ -22812,7 +25732,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "东方刺鱼",
+      "desc_zh": "虽然栖息地不同，不过与北方狗鱼是近亲。据说会像阿拉米格传统的尖枪兵那样，用敏锐的一击捕获到猎物。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20025,
@@ -22851,7 +25776,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア湖畔地帯",
       "zone_de": "Das Fenn",
       "zone_fr": "Les Lacs",
-      "zone_ko": "기라바니아 호반지대"
+      "zone_ko": "기라바니아 호반지대",
+      "name_zh": "岩盐咸鱼",
+      "desc_zh": "适应盐水的鱼。背鳍上的刺有剧毒，据说有头不小心踩到了它的弥诺陶洛斯都被毒死了。",
+      "record_zh": "盐湖",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚湖区"
     },
     {
       "id": 20034,
@@ -22890,7 +25820,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "大天竺鱼",
+      "desc_zh": "拥有圆筒形身体和扁平脑袋的鲨鱼。在甲人族之中，如果有人能够一下刺中这种鲨鱼则证明他能够独当一面。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20038,
@@ -22929,7 +25864,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "赤点石斑鱼",
+      "desc_zh": "一种小型鱼，大多栖息在浅滩。烹调的方法多种多样，煎炒烹炸生鱼片，样样美味可口。在远东之国被当做高级食材。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20039,
@@ -22968,7 +25908,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア湖畔地帯",
       "zone_de": "Das Fenn",
       "zone_fr": "Les Lacs",
-      "zone_ko": "기라바니아 호반지대"
+      "zone_ko": "기라바니아 호반지대",
+      "name_zh": "盐盾",
+      "desc_zh": "适应盐湖环境的鳖。其背部柔软异常，但因为附着上一层层的盐而变得十分坚固，可以以此来保护柔软的身躯。",
+      "record_zh": "盐湖",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚湖区"
     },
     {
       "id": 20073,
@@ -23007,7 +25952,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "冥想鱼",
+      "desc_zh": "因为这种鱼处于假死状态，所以能够扛过旱季。其姿态如同正在集中精神冥想的武僧一样。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20075,
@@ -23046,7 +25996,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "高山骨舌鱼",
+      "desc_zh": "栖息在基拉巴尼亚山区的骨舌鱼。形状奇怪的鳃可以有效捕获到小鱼和小虫。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20078,
@@ -23085,7 +26040,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "弯刀鱼",
+      "desc_zh": "身体呈弯曲状的鱼，如同基拉巴尼亚自古使用的弯刀一般。只不过，比起用它来砍人，还是用拍的更有力一些。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20109,
@@ -23124,7 +26084,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "石头鱼",
+      "desc_zh": "这种鱼全身覆盖着结实的甲壳，尤其头部异常坚硬。如果它全力冲刺，估计能够撞翻一艘小船。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20119,
@@ -23163,7 +26128,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "东洲巨骨舌鱼",
+      "desc_zh": "这种鱼的舌头之中长有一根坚硬的骨头，可以捣碎食物。因此被冠名骨舌。随着其成长，会从尾部开始变成红色。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20122,
@@ -23202,7 +26172,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "熊猫蝶尾鱼",
+      "desc_zh": "黑白的体色如同珍兽熊猫一般。因为尾鳍形似蝴蝶的双翅，因此被称作蝶尾。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20018,
@@ -23241,7 +26216,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "鳍龙",
+      "desc_zh": "一种甲鳞纲魔物，其形态自古至今从未改变过。是一种极为凶猛的捕猎者，站在红玉海的食物链顶端。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20019,
@@ -23280,7 +26260,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "阿拉米格缎带鱼",
+      "desc_zh": "红色的鱼鳍随波摇摆，不禁让人联想到身着阿拉米格传统服饰进行歌舞表演的女性。在基拉巴尼亚被当做是胜利的象征。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20021,
@@ -23319,7 +26304,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "天女鱼",
+      "desc_zh": "十分美丽的鱼，被人们称为天女。其游在水中的优雅姿态的确就像是身着轻纱的仙女在起舞。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20022,
@@ -23358,7 +26348,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "扇贝海蛇",
+      "desc_zh": "藏身于海底砂石之中的一种海蛇，靠捕食小型的甲壳类生物为生。虽然身上刺很多，不太好烹饪，不过也是可以吃的。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20024,
@@ -23397,7 +26392,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "汗鱼",
+      "desc_zh": "天女鱼的近亲。金色的花纹象征着晨曦之父，黑色的花纹象征着暮晖之母，据说是从二者交战时流下的汗水中诞生的。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20030,
@@ -23436,7 +26436,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "哈克苦鱼",
+      "desc_zh": "可以在太阳神草原的河川中发现的小型淡水鱼。拥有奇特的习性，会将卵产在贝壳中。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 20035,
@@ -23475,7 +26480,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア湖畔地帯",
       "zone_de": "Das Fenn",
       "zone_fr": "Les Lacs",
-      "zone_ko": "기라바니아 호반지대"
+      "zone_ko": "기라바니아 호반지대",
+      "name_zh": "白马",
+      "desc_zh": "适应盐湖环境的海马。为了能够在严酷的环境中繁殖，由拥有育儿囊的雄性来守护、孵化卵。",
+      "record_zh": "盐湖",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚湖区"
     },
     {
       "id": 20040,
@@ -23514,7 +26524,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア湖畔地帯",
       "zone_de": "Das Fenn",
       "zone_fr": "Les Lacs",
-      "zone_ko": "기라바니아 호반지대"
+      "zone_ko": "기라바니아 호반지대",
+      "name_zh": "雕塑家",
+      "desc_zh": "传说这种鱼会使用锯齿状的上颚来雕刻岩盐制作盐雕像。据说雕刻出来的就是魔物弗巴德。",
+      "record_zh": "盐湖",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚湖区"
     },
     {
       "id": 20041,
@@ -23553,7 +26568,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア湖畔地帯",
       "zone_de": "Das Fenn",
       "zone_fr": "Les Lacs",
-      "zone_ko": "기라바니아 호반지대"
+      "zone_ko": "기라바니아 호반지대",
+      "name_zh": "珍珠眼",
+      "desc_zh": "这种鱼的眼睛是纯白色的，就像珍珠一样。因为盐湖中鲜有它的天敌，所以自古以来一直保持着同样的外形。",
+      "record_zh": "盐湖",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚湖区"
     },
     {
       "id": 20043,
@@ -23592,7 +26612,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "白钢鲨",
+      "desc_zh": "体色如同白钢一般的淡水鱼。虽然体型较小，但形似鲨鱼，故因此得名。当然并不是真正的鲨鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20048,
@@ -23631,7 +26656,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "迎春鱼",
+      "desc_zh": "初春时节在红玉海产卵，之后孵化出的鱼苗会乘着海流回游到苍茫洋。鱼人族称它们为“海流星”。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20051,
@@ -23670,7 +26700,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "绢鲤",
+      "desc_zh": "富有光泽感的白色鳞片如同高级的绢布一般。尚未判明为何只有梅泉乡的鲤鱼会有这种色泽。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20054,
@@ -23709,7 +26744,12 @@ const FISH_INFO = [
       "zone_ja": "クガネ",
       "zone_de": "Kugane",
       "zone_fr": "Kugane",
-      "zone_ko": "쿠가네"
+      "zone_ko": "쿠가네",
+      "name_zh": "花海马",
+      "desc_zh": "背上的树枝状突起被认为是为了能够隐藏在珊瑚之中而进化出来的。也被冠以“游动的珊瑚”之名出售。",
+      "record_zh": "近海",
+      "region_zh": "远东之国",
+      "zone_zh": "黄金港"
     },
     {
       "id": 20074,
@@ -23748,7 +26788,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "裁定鱼",
+      "desc_zh": "以异常巨大的体型著称的怪鱼。曾经会以是否能够举起这种鱼来判断作为佣兵的潜质。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 20100,
@@ -23787,7 +26832,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "剑旗鱼",
+      "desc_zh": "用来做炖菜或生鱼片十分美味。但是命丧它尖锐长嘴下的捕鱼人也不在少数。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20121,
@@ -23826,7 +26876,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "赏梅鱼",
+      "desc_zh": "只有在梅泉乡才能看到的品种。当地的居民称，这种鱼会游到山上去赏梅。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20103,
@@ -23865,7 +26920,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "绝鬼鳄",
+      "desc_zh": "非常凶猛的鲨鱼，甚至被比喻为吃人的恶鬼“绝鬼”。另外，紫州的一些地区会把鲨鱼叫做鳄鱼。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20142,
@@ -23904,7 +26964,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "幽灵鱼",
+      "desc_zh": "传说，有一个捕鱼人的妻子在得知丈夫的不忠后，夜晚在森林里上吊自杀了。从此之后，附近的河边就会出现鱼姿态的亡灵。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20524,
@@ -23943,7 +27008,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "巧儿海陆行鸟",
+      "desc_zh": "能够横渡大海的陆行鸟之子。某个陆行鸟饲养员在多次尝试后，终于孵化出这种陆行鸟。但是这只雏鸟却在进行游泳训练之前就离家出走了。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 20143,
@@ -23982,7 +27052,12 @@ const FISH_INFO = [
       "zone_ja": "東ラノシア",
       "zone_de": "Östliches La Noscea",
       "zone_fr": "Noscea orientale",
-      "zone_ko": "동부 라노시아"
+      "zone_ko": "동부 라노시아",
+      "name_zh": "小珀琉喀斯",
+      "desc_zh": "被比喻为珀琉喀斯——和撒拉奥斯一起被海神利姆莱茵解放出来的传说中的海蛇。其凶猛程度甚至可以匹敌小撒拉奥斯。",
+      "record_zh": "近海",
+      "region_zh": "拉诺西亚",
+      "zone_zh": "东拉诺西亚"
     },
     {
       "id": 20785,
@@ -24021,7 +27096,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "基拉巴尼亚鲢鱼",
+      "desc_zh": "据说进入产卵期之后头部和尾鳍部分开始变得色彩斑斓。吃起来的味道也变得更美味。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20786,
@@ -24060,7 +27140,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "珊瑚海马",
+      "desc_zh": "花海马的近亲，外表长得更加像珊瑚。因其巧妙的拟态能力，又被称为海中忍者。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 20787,
@@ -24099,7 +27184,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "恋心球藻",
+      "desc_zh": "据传说曾经有一对因为身份地位的差距而没能终成眷属的恋人，在绝望之下两人跳水殉情。此后两人的灵魂就变成了球藻。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 20788,
@@ -24138,7 +27228,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "威罗迪纳鲑鱼",
+      "desc_zh": "在威罗迪纳河、哈希瓦河水系产卵的鲑鱼。基拉巴尼亚的人民通过这种鱼逆流产卵的时期，来感知季节的变化。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 20789,
@@ -24177,7 +27272,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "紫圆盾",
+      "desc_zh": "在基拉巴尼亚从古至今就一直被人们作为滋补的食材、药剂所珍重。名字也是来源于守护生命之盾的含义。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 21174,
@@ -24216,7 +27316,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "枢机鱼",
+      "desc_zh": "特征是黑白条纹的淡水鱼。外观颜色很像伊修加德正教的枢机所穿的法衣，因而得此命名。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 21175,
@@ -24255,7 +27360,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "岩石鱼",
+      "desc_zh": "因为有着瘤状凸起的外表以及用吸盘状的腹鳍吸附在河底的习性，所以又被称为岩石鱼。但实际上并不是看上去那么硬。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 21176,
@@ -24294,7 +27404,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "浮木鱼",
+      "desc_zh": "栖息在红玉海的一种翻车鱼。因为像浮木般在波浪间漂浮，所以又被当地渔民称为浮木鱼。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 21177,
@@ -24333,7 +27448,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "紫彩鱼",
+      "desc_zh": "紫色的鲤鱼，具有雷属性之力。在察觉到危险时会释放微弱电流。钓到此鱼时谨防触电。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 21178,
@@ -24372,7 +27492,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "虹鳉",
+      "desc_zh": "一种观赏用的淡水鱼，有着彩虹般光泽的鳞片，十分受人欢迎。据说这种鱼是由萨雷安出身的博物学者发现并命名的。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 22392,
@@ -24411,7 +27536,12 @@ const FISH_INFO = [
       "zone_ja": "ラールガーズリーチ",
       "zone_de": "Rhalgrs Wacht",
       "zone_fr": "L'Étendue de Rhalgr",
-      "zone_ko": "랄거의 손길"
+      "zone_ko": "랄거의 손길",
+      "name_zh": "红尾鲶",
+      "desc_zh": "拥有红色鱼尾的鲶鱼，是巨鲶鱼的近亲。因胃口巨大从而有大胃王的别名，有时也会因试图吞下比自己身体还大的猎物导致窒息而死。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "神拳痕"
     },
     {
       "id": 22389,
@@ -24450,7 +27580,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "幻河鲯",
+      "desc_zh": "拥有着黄金般美丽闪耀鳞片的淡水鱼。性情极其好斗，当地居民又称其为“河中长须豹”。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 22391,
@@ -24489,7 +27624,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "鳄龟",
+      "desc_zh": "拥有强劲下颌的陆龟。在基拉巴尼亚的佣兵之间流行着这样一种游戏，用手指去戳鳄龟鼻子来测试胆量。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 22394,
@@ -24528,7 +27668,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア湖畔地帯",
       "zone_de": "Das Fenn",
       "zone_fr": "Les Lacs",
-      "zone_ko": "기라바니아 호반지대"
+      "zone_ko": "기라바니아 호반지대",
+      "name_zh": "盐磨鲨",
+      "desc_zh": "其齿轮状的牙齿可以粉碎岩盐，捕食隙缝中的小鱼。在盐村的制盐业工作人员之间被视为幸运的象征。",
+      "record_zh": "盐湖",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚湖区"
     },
     {
       "id": 22396,
@@ -24567,7 +27712,12 @@ const FISH_INFO = [
       "zone_ja": "クガネ",
       "zone_de": "Kugane",
       "zone_fr": "Kugane",
-      "zone_ko": "쿠가네"
+      "zone_ko": "쿠가네",
+      "name_zh": "花须鯙",
+      "desc_zh": "鼻头处有着花瓣一样的胡须，故得名花须鯙。幼鱼时期身体呈黑色，随着身体成长会逐渐显现鲜艳的青色和黄色。",
+      "record_zh": "近海",
+      "region_zh": "远东之国",
+      "zone_zh": "黄金港"
     },
     {
       "id": 22395,
@@ -24606,7 +27756,12 @@ const FISH_INFO = [
       "zone_ja": "シロガネ",
       "zone_de": "Shirogane",
       "zone_fr": "Shirogane",
-      "zone_ko": "시로가네"
+      "zone_ko": "시로가네",
+      "name_zh": "盆栽鱼",
+      "desc_zh": "将自身拟态成经水面映射下来的树枝或者树叶，由此来躲避鸟类。其长相很像袖珍的盆栽，因此得名盆栽鱼。",
+      "record_zh": "河川",
+      "region_zh": "远东之国",
+      "zone_zh": "白银乡"
     },
     {
       "id": 22390,
@@ -24645,7 +27800,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "仿麻鱼",
+      "desc_zh": "在背鳍和胸鳍分别拥有坚硬的棘刺。触摸鱼身时能有很粗糙的感觉，因此得名仿麻鱼。",
+      "record_zh": "海岸",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 22393,
@@ -24684,7 +27844,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "薄毯章鱼",
+      "desc_zh": "因体色较淡又是大毯子章鱼的近亲，所以被称为薄毯章鱼。肉质弹性十足且味道浓厚，是十分受人喜欢的食材。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 22397,
@@ -24723,7 +27888,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "红彩鱼",
+      "desc_zh": "红色的鲤鱼，具有火属性之力。在察觉到危险时会发热进行威慑。如果直接放入锅中，估计它会把自己煮熟。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 22398,
@@ -24762,7 +27932,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "河中长老",
+      "desc_zh": "因其从腹部伸出的鱼鳍看上去就像留着胡子的长老，所以游牧民们都喜欢称其为河中长老。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 23054,
@@ -24801,7 +27976,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "尖叫者",
+      "desc_zh": "在进行东方贸易的水手之间流传着的一种未确认生物。有着与沙海生物沙海肠虫相似的外貌。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 23055,
@@ -24840,7 +28020,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "白彩鱼",
+      "desc_zh": "一种白色的鲤鱼。栖息于七彩沟的特殊环境中，却很罕见的没有携带任何的属性之力。拥有纯白色的鱼鳞。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 23056,
@@ -24879,7 +28064,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "橙彩鱼",
+      "desc_zh": "一种橙色的鲤鱼。由于不断饮用七彩沟的水，导致体内的属性平衡被打破。因此据说此鱼非常短命。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 23057,
@@ -24918,7 +28108,12 @@ const FISH_INFO = [
       "zone_ja": "ラールガーズリーチ",
       "zone_de": "Rhalgrs Wacht",
       "zone_fr": "L'Étendue de Rhalgr",
-      "zone_ko": "랄거의 손길"
+      "zone_ko": "랄거의 손길",
+      "name_zh": "吞钩苦鱼",
+      "desc_zh": "不管用尽任何方法都会在被钓起前咬断鱼线而存活下来。因此体内残存着无数的钓钩。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "神拳痕"
     },
     {
       "id": 23058,
@@ -24957,7 +28152,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "蓝宝石扇鳉",
+      "desc_zh": "拥有特别美丽背鳍的个体。其背鳍看起来就像装饰有蓝宝石的扇子一样美丽。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 23059,
@@ -24996,7 +28196,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "教皇鱼",
+      "desc_zh": "大型的枢机鱼。因其君临在由枢机卿而命名的同族之上。因此被称为教皇鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 23060,
@@ -25035,7 +28240,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "怨妇虾",
+      "desc_zh": "大型的妇虾。传说时常摆动的虾钳是为了切断夫妇之间的感情。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 23061,
@@ -25074,7 +28284,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "不定鱼",
+      "desc_zh": "逆流而上登顶后会顺流而下，然后又再次向上游。重复着这种目的不明的行动。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 23062,
@@ -25113,7 +28328,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア湖畔地帯",
       "zone_de": "Das Fenn",
       "zone_fr": "Les Lacs",
-      "zone_ko": "기라바니아 호반지대"
+      "zone_ko": "기라바니아 호반지대",
+      "name_zh": "钻石眼",
+      "desc_zh": "因为有盐结晶的附着，其眼睛散发着独特的光辉。因此被称为钻石眼。",
+      "record_zh": "盐湖",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚湖区"
     },
     {
       "id": 23063,
@@ -25152,7 +28372,12 @@ const FISH_INFO = [
       "zone_ja": "クガネ",
       "zone_de": "Kugane",
       "zone_fr": "Kugane",
-      "zone_ko": "쿠가네"
+      "zone_ko": "쿠가네",
+      "name_zh": "花海龙",
+      "desc_zh": "以前东方把大型的花海马当做是龙，并作为万能药进行交易。只不过实际上并没有太大的药效。",
+      "record_zh": "近海",
+      "region_zh": "远东之国",
+      "zone_zh": "黄金港"
     },
     {
       "id": 23064,
@@ -25191,7 +28416,12 @@ const FISH_INFO = [
       "zone_ja": "シロガネ",
       "zone_de": "Shirogane",
       "zone_fr": "Shirogane",
-      "zone_ko": "시로가네"
+      "zone_ko": "시로가네",
+      "name_zh": "赌命河豚",
+      "desc_zh": "虽然肉质极其鲜美，但是哪怕是运用特殊的烹饪方法也只有一半的几率能够剔除其毒素。如果没有赌命的觉悟是无法吃到此鱼的。",
+      "record_zh": "近海",
+      "region_zh": "远东之国",
+      "zone_zh": "白银乡"
     },
     {
       "id": 23065,
@@ -25230,7 +28460,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "春不知",
+      "desc_zh": "即使是季节轮转，也绝不洄游，仍留在红玉海并在生存竞争中赢到最后的个体。到底何时才能知道春天的到来……",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 23066,
@@ -25269,7 +28504,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "速疾鬼鳄",
+      "desc_zh": "迅速游向猎物并在瞬间完成狩猎，因此有速疾鬼之称。有好几位翠水之民都因为它遭到了不测。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 23067,
@@ -25308,7 +28548,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "卜传",
+      "desc_zh": "在与众多武士鱼的争斗中获胜，一直维持着自己在多玛城前的地盘。因此被冠以传说中剑豪的名字。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 23068,
@@ -25347,7 +28592,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "天女鲤",
+      "desc_zh": "其拥有的白色鱼鳞有如天女的羽衣一样美丽发光。有一种说法说是这种鱼乃是和凡人相恋的天女下凡尘转世而变化的。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 23069,
@@ -25386,7 +28636,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "神谕苦鱼",
+      "desc_zh": "聆听到神谕的模儿部一直不断努力发起挑战想要钓到的一种鱼。因为被冒险者抢先钓到了，模儿部可能会受到神罚。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 23070,
@@ -25425,7 +28680,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "亚特可汗",
+      "desc_zh": "在亚特卡勒河唯我独尊的大家伙。因其尊大的身姿，而被冠以暮晖之民的一位君主的名号。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 23071,
@@ -25464,7 +28724,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "康复鱼",
+      "desc_zh": "套着小动物头骨的珍稀淡水鱼。相传其鱼骨具有药效，所以以一种治疗魔法的名字命名。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 23072,
@@ -25503,7 +28768,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "释法来豹鱼",
+      "desc_zh": "豹鱼的亚种，名字来源于传说中的斗器释法来。其牙齿比真正的长须豹还要坚硬锐利。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 23073,
@@ -25542,7 +28812,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "热鳍鱼",
+      "desc_zh": "通过将魔力注入巨大的背鳍进行发热，从而适应了寒冷化的环境。其背鳍可以作为防寒用具使用。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 23074,
@@ -25581,7 +28856,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "白银贝",
+      "desc_zh": "除了能够产出美丽的珍珠，其贝壳内侧还带有幻想般的光泽。作为制作螺钿工艺品的材料拥有无与伦比的价值。",
+      "record_zh": "海岸",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 23075,
@@ -25620,7 +28900,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "青蓝之面",
+      "desc_zh": "哥布面具的亚种，因为其颜色而有着来源于科学家组织青蓝之手的爱称。并且会吐出群青色的墨汁而非常出名。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 24203,
@@ -25659,7 +28944,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "蓝彩鱼",
+      "desc_zh": "一种蓝色的鲤鱼。据说其深邃的体色是因为青彩鱼和紫彩鱼杂交后诞生的结果。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 24204,
@@ -25698,7 +28988,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "绿彩鱼",
+      "desc_zh": "一种绿色的鲤鱼，具有风属性之力。据说这种鱼会利用这种力量击落飞虫进行捕食。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 24205,
@@ -25737,7 +29032,12 @@ const FISH_INFO = [
       "zone_ja": "ラールガーズリーチ",
       "zone_de": "Rhalgrs Wacht",
       "zone_fr": "L'Étendue de Rhalgr",
-      "zone_ko": "랄거의 손길"
+      "zone_ko": "랄거의 손길",
+      "name_zh": "拉尔戈鲶鱼",
+      "desc_zh": "在电鲶鱼之中拥有特别强烈电力的个体。被称为鲶鱼中的“紫电维达盖尔特”。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "神拳痕"
     },
     {
       "id": 24206,
@@ -25776,7 +29076,12 @@ const FISH_INFO = [
       "zone_ja": "ラールガーズリーチ",
       "zone_de": "Rhalgrs Wacht",
       "zone_fr": "L'Étendue de Rhalgr",
-      "zone_ko": "랄거의 손길"
+      "zone_ko": "랄거의 손길",
+      "name_zh": "红尾僵尸鱼",
+      "desc_zh": "因为曾想一口气吞下大型猎物而窒息身亡，却又奇迹般活过来，有如僵尸一样的生物。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "神拳痕"
     },
     {
       "id": 24207,
@@ -25815,7 +29120,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "硬头鳟",
+      "desc_zh": "用头槌赶跑同族登上了王者之位。其头部的硬度堪比帝国生产的超硬陶瓷。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 24208,
@@ -25854,7 +29164,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "下游鱼",
+      "desc_zh": "大型的谷爬鱼。在攀登岩壁后会一口气像从空中滑落一样飞降捕食甲壳类生物。其通过这种方法成长为巨大的个体。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 24209,
@@ -25893,7 +29208,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "骸鲢鱼",
+      "desc_zh": "喜欢独占食物，导致众多同族饿死的钓场之王。其生态让人想起曾经的骸旅团，因此被称为骸鲢鱼。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 24210,
@@ -25932,7 +29252,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "最后一滴泪",
+      "desc_zh": "大型的阿巴拉提亚蝾螈。据说此鱼会吃掉来到藏泪丘悼念死者之人的悲伤与泪水。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 24211,
@@ -25971,7 +29296,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "黑蒙鱼",
+      "desc_zh": "拥有巨大眼睛的窥视鱼。顺便一提，黑蒙指的是当初偷窥王妃入浴而被暴君泰奥德里克处刑的传说中的人物。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 24212,
@@ -26010,7 +29340,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "解脱鱼",
+      "desc_zh": "在第七灵灾的时候进入了假死状态，在经过了5年的岁月之后复苏过来的冥想鱼。其精神已经超越鱼类，到达了顿悟后的僧侣的境界。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 24213,
@@ -26049,7 +29384,12 @@ const FISH_INFO = [
       "zone_ja": "シロガネ",
       "zone_de": "Shirogane",
       "zone_fr": "Shirogane",
-      "zone_ko": "시로가네"
+      "zone_ko": "시로가네",
+      "name_zh": "公主青鳉",
+      "desc_zh": "发生突然变异的青鳉。比起通常的品种，其体色略带黄色，很具有观赏价值。",
+      "record_zh": "河川",
+      "region_zh": "远东之国",
+      "zone_zh": "白银乡"
     },
     {
       "id": 24214,
@@ -26088,7 +29428,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "苦尔鳗",
+      "desc_zh": "其独特的名称来自东方口音中的长须豹一词。体表的纹样因为与长须豹相似，因而得此名。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 24215,
@@ -26127,7 +29472,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "大海蛇",
+      "desc_zh": "在生存竞争中存活下来，并成长为巨大体型的扇贝海蛇。据说其味道与鳗鱼相似，因此东方的美食家们争先恐后地想一尝味道。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 24216,
@@ -26166,7 +29516,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "羽衣美人",
+      "desc_zh": "因其拥有宛如羽衣般美丽的鱼鳍，当地的渔民借用传说中天女的名字称呼其为“羽衣美人”。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 24217,
@@ -26205,7 +29560,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "暮辉鱼",
+      "desc_zh": "大型的硬鳞鱼。相传是最初的男性敖龙族晨曦之父的鳞片掉进水里创造了它。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 24218,
@@ -26244,7 +29604,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "刀片跳鱼",
+      "desc_zh": "相传它跃过被称为刃海的广阔草原，最终抵达了亚特卡勒河上游成为王者。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 24881,
@@ -26283,7 +29648,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "阿拉米格面纱鱼",
+      "desc_zh": "它那覆盖着头部的大大的红色的鳍，宛如贵人头戴的面纱一般，因此而得名。在基拉巴尼亚地区，这种鱼作为吉祥的象征在宴会中很受欢迎。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 24882,
@@ -26322,7 +29692,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "菜食王",
+      "desc_zh": "根据渔民们的传说，鳍龙曾以鲶鱼精为主食，有一天，吃腻了鲶鱼精的鳍龙想要吞食一位正在裸身沐浴的肥胖拉拉菲尔族国王，但因为它的嘴张得不够大，不但没有成功，上唇还被王冠割伤了。五千年后，那只鳍龙的后代们嘴部得到了大幅进化，现在可以把拉拉菲尔族人给整个吞下去了。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 24883,
@@ -26361,7 +29736,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "七星",
+      "desc_zh": "因体表的星形伤痕而得名的个体。这些伤痕证明了它曾七次被渔叉刺到，却仍存活了下来。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 24884,
@@ -26400,7 +29780,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "万刺鲀",
+      "desc_zh": "全身长满了非常尖细的刺。根据捕鱼人们的口耳相传，紫水宫的女官们会用这些刺当做针来缝制羽衣。",
+      "record_zh": "海岸",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 24885,
@@ -26439,7 +29824,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "石榴海",
+      "desc_zh": "这种鱼鲜艳的红色鱼卵有着宝石一般的价值。渔民们之间常会为它发生争执，有时甚至会因此引发流血事件。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 24886,
@@ -26478,7 +29868,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "鬼视",
+      "desc_zh": "这种鱼大大的红色眼球被称作鬼之瞳，能用作药的材料，还曾被伪装成妖异之眼出口到近东地区而引发骚动。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 24887,
@@ -26517,7 +29912,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "仙寿翁",
+      "desc_zh": "深受茨菰村的人们喜爱的水塘之王。传说是活够了的仙人所化成的鱼的形态。大概不太好吃。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 24888,
@@ -26556,7 +29956,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "水天一碧",
+      "desc_zh": "这种鱼身上闪耀的鳞片宛如清澈的江水。古代的诗人曾如此形容它：“当它游弋在蓝天映照下的无二江中时，此时仿佛与蓝天碧水都融为了一体”。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 24889,
@@ -26595,7 +30000,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "车轴鱼",
+      "desc_zh": "它巨大的身躯仿佛能够吞下货车的车轴，但实际上这种鱼得名的原因是因为它曾吞下过一位名叫车轴的青年。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 24890,
@@ -26634,7 +30044,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "一束彩虹",
+      "desc_zh": "拥有翡翠色的外观，用来做蒲烧会让人觉得有些浪费的鳗鱼。传说这种鱼原本是映照在溪谷的彩虹当中的绿色光芒，是天女给予了它生命。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 24891,
@@ -26673,7 +30088,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "月神的爱宠",
+      "desc_zh": "被认为是月神娜玛送给最爱的民众的鱼。在朵塔儿部的庆典活动中会举行将其作为奖品的神前弓箭比赛。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 24892,
@@ -26712,7 +30132,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "菜叶跳鱼",
+      "desc_zh": "它大大的鱼鳍就像是蔬菜的叶子，游牧民将其看做是放弃游牧转向农耕与人生转机的象征。热爱游牧的草原之民并不希望钓到这种鱼。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 24893,
@@ -26751,7 +30176,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "晨曦旗鱼",
+      "desc_zh": "深受奥罗尼部喜爱的一种鱼。它那大大的飘动的背鳍，被喻为从草原到晨曦王座的旗帜。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 24557,
@@ -26790,7 +30220,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "北境生蚝",
+      "desc_zh": "为了从严寒中保护身体而进化出厚重的壳的双壳贝类。在伊修加德菜系中，它除了直接食用以外，还被用来熬汤。",
+      "record_zh": "河川",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 24558,
@@ -26829,7 +30264,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "红玉海藻",
+      "desc_zh": "红玉海沿岸的渔民们饮食生活中不可或缺的一种海藻。除了能用来熬制汤汁以外，据说把它腌在酒里，劣质的酒也能变成好酒。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 24559,
@@ -26868,7 +30308,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "脉轮鲶",
+      "desc_zh": "成长到惊人大小的个体。它的肉质肥嫩而醇厚，据说还能使修行遇到瓶颈的僧侣打开脉轮。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 24560,
@@ -26907,7 +30352,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "狱卒鮟鱇",
+      "desc_zh": "长着一张令人毛骨悚然的脸，甚至被喻为在地狱看守亡者灵魂的狱卒。富含油脂，因而被用作鱼油的原料。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 24561,
@@ -26946,7 +30396,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "奥萨德鲑鱼",
+      "desc_zh": "这种鱼肥瘦均衡，在延夏的各种菜中都能看到它的身影，特别是作为下酒菜而深受人们喜爱。不知是为了喝酒而吃菜，还是为了吃菜而喝酒。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 24994,
@@ -26985,7 +30440,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "七彩天主",
+      "desc_zh": "因七彩的身躯而被称作天主的鲤鱼。出生时还是纯白色的，因为长时间生活在七彩沟中而将彩虹的光芒寄宿于身。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 24990,
@@ -27024,7 +30484,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "异刺鲨",
+      "desc_zh": "异刺鲨的头部长有一根向后生长的刺，会影响捕猎的效率。经过长期的研究，人们依然没有弄清那根刺到底起什么作用。有人认为那是退化的毒刺，也有人认为那是一种感觉器官。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 24991,
@@ -27063,7 +30528,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア山岳地帯",
       "zone_de": "Die Zinnen",
       "zone_fr": "Les Pics",
-      "zone_ko": "기라바니아 산악지대"
+      "zone_ko": "기라바니아 산악지대",
+      "name_zh": "镰甲鱼",
+      "desc_zh": "因为没有下颚而无法闭上的嘴，会把水底的微生物连同淤泥一同吸食。对活动的物体没什么兴趣，因而很难钓到它。",
+      "record_zh": "湖泊",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚山区"
     },
     {
       "id": 24992,
@@ -27102,7 +30572,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア湖畔地帯",
       "zone_de": "Das Fenn",
       "zone_fr": "Les Lacs",
-      "zone_ko": "기라바니아 호반지대"
+      "zone_ko": "기라바니아 호반지대",
+      "name_zh": "胸脊鲨",
+      "desc_zh": "拥有会使盐分在背鳍上结晶化，并以此竞争个体间的优位的奇特的习性。据说有的个体还会因为背上的岩块过于沉重而无法自由活动身体。",
+      "record_zh": "盐湖",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚湖区"
     },
     {
       "id": 24993,
@@ -27141,7 +30616,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "红龙",
+      "desc_zh": "在红玉海沿岸地区的民间传说中登场的传说中的生物。有种说法称其为因活了千年之久而荒魂失控的鱼所化成的瑞兽。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 24995,
@@ -27180,7 +30660,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "众神之爱",
+      "desc_zh": "有着如同月亮一般的背鳍和如同太阳一般的尾鳍，看起来非常神秘的鱼。在游牧民们之间被当做是月神娜玛和太阳神阿吉木爱的证明而受到尊崇。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 26746,
@@ -27219,7 +30704,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "八眼鳗",
+      "desc_zh": "1对眼睛和并排的7对鳃的身体构造让人相信它其实有8对眼睛。据说来自于其身体的特殊分泌物对眼病很有效。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 27417,
@@ -27258,7 +30748,12 @@ const FISH_INFO = [
       "zone_ja": "クリスタリウム",
       "zone_de": "Crystarium",
       "zone_fr": "Cristarium",
-      "zone_ko": "크리스타리움"
+      "zone_ko": "크리스타리움",
+      "name_zh": "水晶刀鱼",
+      "desc_zh": "因身体很薄如水晶般晶莹剔透而得名。据说水晶公使用的裁信刀就设计成了这种鱼的形状。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "水晶都"
     },
     {
       "id": 27411,
@@ -27297,7 +30792,12 @@ const FISH_INFO = [
       "zone_ja": "クリスタリウム",
       "zone_de": "Crystarium",
       "zone_fr": "Cristarium",
-      "zone_ko": "크리스타리움"
+      "zone_ko": "크리스타리움",
+      "name_zh": "拉克汕鲤",
+      "desc_zh": "曾在古代广泛分布于雷克兰德，但在光之泛滥后一度濒临灭绝。目前正在水晶都内进行繁殖实验。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "水晶都"
     },
     {
       "id": 27412,
@@ -27336,7 +30836,12 @@ const FISH_INFO = [
       "zone_ja": "クリスタリウム",
       "zone_de": "Crystarium",
       "zone_fr": "Cristarium",
-      "zone_ko": "크리스타리움"
+      "zone_ko": "크리스타리움",
+      "name_zh": "蓝色公主海星",
+      "desc_zh": "鲜艳蓝色的海星。在水晶都曾用作教育孩子们什么叫做“星星”的教材。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "水晶都"
     },
     {
       "id": 27425,
@@ -27375,7 +30880,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "硬糖藻",
+      "desc_zh": "因就像大型野兽把糖球含在口中舔舐一样而得名，实际上非常柔软。另外只有藻类的味道。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 27427,
@@ -27414,7 +30924,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "紫角蜗牛",
+      "desc_zh": "因以雷克兰德的植物叶子为主食，因此外壳呈现紫色。因其外壳形似魔物的角而得名。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 27428,
@@ -27453,7 +30968,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "净碟鱼",
+      "desc_zh": "白色扁平的身体，被比作放平的白色碟子。腹部表面是极具雷克兰德特色的时尚纯紫色。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 27429,
@@ -27492,7 +31012,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "兔跳鱼",
+      "desc_zh": "白色身体搭配红色的眼睛和巨大的背鳍，因此被比作了可爱的兔子的模样。在湖面上不断跳跃的样子大概也是得名的原因之一。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 27426,
@@ -27531,7 +31056,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "水球鱼",
+      "desc_zh": "以白色圆圆的身体为特征的淡水鱼。据推测应该是白化珍珠鳞转移到雷克兰德后，为了适应环境进化而成的。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 27430,
@@ -27570,7 +31100,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "黄体鲈",
+      "desc_zh": "因色素异常导致鳞和鳍都变成了黄色的鲈鱼。在光之泛滥导致的无尽光下，这反倒变成了保护色。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 27436,
@@ -27609,7 +31144,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "白化雀鳝",
+      "desc_zh": "栖息在贤岛附近的白色巨大鱼类。也被称作贤岛的守护者，对于胆敢靠近它的领地的外来物种，会以锐利的牙齿击退。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 27431,
@@ -27648,7 +31188,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "白化鳄",
+      "desc_zh": "会在谷底静静等待猎物的凶猛的白色捕食者。在猎物的血泊之中浮现的白色身姿，会令见者为之震撼。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 27438,
@@ -27687,7 +31232,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "食骨虾",
+      "desc_zh": "拥有巨大身体和钳子的白色甲壳类。为了猎食腐肉，会栖息于动物的头盖骨中，因此才会有这样可怕的名字。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27439,
@@ -27726,7 +31276,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "太妃蜗牛",
+      "desc_zh": "因珂露西亚岛的居民制作的朴素的点心而得名。身体可供食用，可以与香草一同搭配享用。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27440,
@@ -27765,7 +31320,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "沃茨鳟",
+      "desc_zh": "作为当地的特色鱼而受到沃茨河流域的居民青睐。对于矮人族来说是贵重的蛋白质摄入来源。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27449,
@@ -27804,7 +31364,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "南珂露西亚鳕鱼",
+      "desc_zh": "自古便是广受珂露西亚岛居民青睐的食用鱼。另外北珂露西亚鳕鱼已经因光之泛滥而灭绝。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27448,
@@ -27843,7 +31408,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "珂露西亚鲽鱼",
+      "desc_zh": "栖息于海底砂石之中的鱼。一直有一个传说，说是未能抵达游末邦的瘦削的村民，生无可恋投身大海变成了这种鱼。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27446,
@@ -27882,7 +31452,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "碎贝海带",
+      "desc_zh": "以碎贝海岸为中心分布于珂露西亚岛沿岸。很久以前人们就将这种海带肉厚的叶子用于包住贝壳，以方便将其敲碎并取出里面的东西。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27447,
@@ -27921,7 +31496,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "血色气球鱼",
+      "desc_zh": "漂在海中的姿态，就如同气球被放飞到了空中。触手的刺孢子毒性非常强，所以千万不要当成气球线一样去抓它。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27451,
@@ -27960,7 +31540,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "蔷薇虾",
+      "desc_zh": "拥有蔷薇色的清澈外壳，非常美味的物种，是饭菜成功的保证。集体游泳的姿态被人称赞就像蔷薇花丛一般美丽。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27462,
@@ -27999,7 +31584,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "沙卵",
+      "desc_zh": "看起来就像砂兽的卵一样，已确认会自律移动。如同被热砂加热过的卵一样，有类似熏制过的味道。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 27414,
@@ -28038,7 +31628,12 @@ const FISH_INFO = [
       "zone_ja": "クリスタリウム",
       "zone_de": "Crystarium",
       "zone_fr": "Cristarium",
-      "zone_ko": "크리스타리움"
+      "zone_ko": "크리스타리움",
+      "name_zh": "爱人之花",
+      "desc_zh": "利用如鳍状般发达的淡粉色的膜浮游于水中的海参的一种。虽然被比作恋人之间互赠的花那般浪漫，但其实是个凶猛异常的肉食性动物。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "水晶都"
     },
     {
       "id": 27410,
@@ -28077,7 +31672,12 @@ const FISH_INFO = [
       "zone_ja": "クリスタリウム",
       "zone_de": "Crystarium",
       "zone_fr": "Cristarium",
-      "zone_ko": "크리스타리움"
+      "zone_ko": "크리스타리움",
+      "name_zh": "水晶都脂鲤",
+      "desc_zh": "发出蓝色清澈光辉的美丽的鱼。其鱼鳞的色泽似乎是为了融入水晶都街道所散发的蓝色光芒而进化的。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "水晶都"
     },
     {
       "id": 27415,
@@ -28116,7 +31716,12 @@ const FISH_INFO = [
       "zone_ja": "クリスタリウム",
       "zone_de": "Crystarium",
       "zone_fr": "Cristarium",
-      "zone_ko": "크리스타리움"
+      "zone_ko": "크리스타리움",
+      "name_zh": "吐罪鱼",
+      "desc_zh": "由于白色的鱼鳞和翼状的鱼鳍与食罪灵很像，因此曾一度遭到水晶都市民的滥捕。就是为了解除这个误会，才取了这样的名字。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "水晶都"
     },
     {
       "id": 27413,
@@ -28155,7 +31760,12 @@ const FISH_INFO = [
       "zone_ja": "クリスタリウム",
       "zone_de": "Crystarium",
       "zone_fr": "Cristarium",
-      "zone_ko": "크리스타리움"
+      "zone_ko": "크리스타리움",
+      "name_zh": "外套蜗牛",
+      "desc_zh": "类似于豹纹的斑纹部位其实并不是外壳，而是被称作外套的外膜。就像换外套一样，纹样也会经常改变。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "水晶都"
     },
     {
       "id": 27419,
@@ -28194,7 +31804,12 @@ const FISH_INFO = [
       "zone_ja": "ユールモア",
       "zone_de": "Eulmore",
       "zone_fr": "Eulmore",
-      "zone_ko": "율모어"
+      "zone_ko": "율모어",
+      "name_zh": "乳白珊瑚",
+      "desc_zh": "光之泛滥后开始在游末邦近海进行繁殖的珊瑚。还能用于加工宝石饰品。有人说它像硬化了的妙料，但真相不明。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "游末邦"
     },
     {
       "id": 27420,
@@ -28233,7 +31848,12 @@ const FISH_INFO = [
       "zone_ja": "ユールモア",
       "zone_de": "Eulmore",
       "zone_fr": "Eulmore",
-      "zone_ko": "율모어"
+      "zone_ko": "율모어",
+      "name_zh": "砂砾贝",
+      "desc_zh": "被比作砂砾的小黑贝。虽然肉非常少，但要是好好煮的话也能煮出不错的汤汁，所以如果不怕花时间的话会是个很好的食材。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "游末邦"
     },
     {
       "id": 27422,
@@ -28272,7 +31892,12 @@ const FISH_INFO = [
       "zone_ja": "ユールモア",
       "zone_de": "Eulmore",
       "zone_fr": "Eulmore",
-      "zone_ko": "율모어"
+      "zone_ko": "율모어",
+      "name_zh": "骨鳀鱼",
+      "desc_zh": "由于骨头多肉少味道淡，因此被认为是面向贫民的食材。伴随着妙料配给的开始，食用的人数似乎逐步减少。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "游末邦"
     },
     {
       "id": 27433,
@@ -28311,7 +31936,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "雾鳉",
+      "desc_zh": "能让人想到浓雾的乳白色身体中，隐隐能看到红色的内脏。作为观赏性动物养在水槽中的话，据说红色会加深。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 27435,
@@ -28350,7 +31980,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "蛇斑盘丽鱼",
+      "desc_zh": "拥有着能让人联想到蛇一样纹样的扁平小型鱼。从幼体成长到成体的过程中，虽然圆点的数量会增加，但是大小不会发生改变。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 27434,
@@ -28389,7 +32024,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "白色石软蟹",
+      "desc_zh": "受到水中以太的影响，体色变为了白色的石蟹。烹煮后外壳会变为鲜红色，但壳内的肉依然能保持纯白色，吃起来很有弹性十分美味。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 27443,
@@ -28428,7 +32068,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "贵族圆扇鱼",
+      "desc_zh": "拥有绿宝石般皮肤的鱼。据传是游末邦的贵妇人手中的扇子拥有了意识而跑了出来变成了鱼。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27444,
@@ -28467,7 +32112,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "斑纹鲶",
+      "desc_zh": "以黑白相间的美丽斑纹为特征的淡水鱼。因其纹样与神话中的“斑马”相似，因而得名。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27445,
@@ -28506,7 +32156,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "深褐鳎",
+      "desc_zh": "看起来就像穿久了褪色的鞋底。将其晒干使其变硬变薄之后，会变成饼干形状，非常美味。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27457,
@@ -28545,7 +32200,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "尖枪乌贼",
+      "desc_zh": "从身体到墨汁，全都可以用于烹饪，因此广受青睐。由于和枪头很像，所以有的士兵为了战功会一口气吃很多。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27452,
@@ -28584,7 +32244,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "变形鱼",
+      "desc_zh": "从鱼到海星和岩石，可以模仿各种生物。有种说法是这样并不是为了方便捕食，而是纯粹出于享受。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27454,
@@ -28623,7 +32288,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "珂露西亚隆头鱼",
+      "desc_zh": "前头部有瘤的全部是雄性。雌性先成熟，幼体时期全都是雌性并产下卵，伴随着瘤和鱼身的成长，开始拥有雄性的功能。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27450,
@@ -28662,7 +32332,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "剃刀鱼",
+      "desc_zh": "尖锐的鱼身就像剃刀刀刃一样发出银色的光辉。虽然也可以像普通的鱼一样横着身子游泳，但却有自己的坚持。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27455,
@@ -28701,7 +32376,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "枯叶海龙",
+      "desc_zh": "拥有形似枯叶的鱼鳍和橙色的鱼身。似乎是为了融入分布在附近的碎贝海带才发生了进化。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27458,
@@ -28740,7 +32420,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "比朗螃蟹",
+      "desc_zh": "平时只以露出眼的状态藏在沙子中，猎物一旦靠近就用硕大的钳子进行攻击。其名字来源于古代隆索族的伟人。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 27459,
@@ -28779,7 +32464,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "沙遁鱼",
+      "desc_zh": "由于在沙子中长时间活动的缘故，体内存有大量的水和养分。即使在沙海中迷了路，只要能找到一条这种鱼据说就能得救。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 27463,
@@ -28818,7 +32508,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "琥珀八目鳗",
+      "desc_zh": "会吸附在迷失于沙海中的人和动物身上吸血。据说其吸血越多皮肤颜色越深，因此越是凶残的个体红色越重。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 27416,
@@ -28857,7 +32552,12 @@ const FISH_INFO = [
       "zone_ja": "クリスタリウム",
       "zone_de": "Crystarium",
       "zone_fr": "Cristarium",
-      "zone_ko": "크리스타리움"
+      "zone_ko": "크리스타리움",
+      "name_zh": "徘徊鲶鱼",
+      "desc_zh": "在彷徨阶梯亭附近，与喝醉后前后不分的客人一起慢悠悠地游来游去。从客人们那里获得的口粮会全部被它那大口吃得一干二净。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "水晶都"
     },
     {
       "id": 27418,
@@ -28896,7 +32596,12 @@ const FISH_INFO = [
       "zone_ja": "クリスタリウム",
       "zone_de": "Crystarium",
       "zone_fr": "Cristarium",
-      "zone_ko": "크리스타리움"
+      "zone_ko": "크리스타리움",
+      "name_zh": "骸骨鱼",
+      "desc_zh": "拥有几乎可以看到对侧的极高透明度的鱼身。死后身体会结晶化，变成美丽的水晶鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "水晶都"
     },
     {
       "id": 27421,
@@ -28935,7 +32640,12 @@ const FISH_INFO = [
       "zone_ja": "ユールモア",
       "zone_de": "Eulmore",
       "zone_fr": "Eulmore",
-      "zone_ko": "율모어"
+      "zone_ko": "율모어",
+      "name_zh": "赤色海蜘蛛",
+      "desc_zh": "具备独特的造型，身体几乎全部由腿构成。拥有在海中很醒目的红色体色，在游末邦的收藏家当中用于观赏也广受好评。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "游末邦"
     },
     {
       "id": 27437,
@@ -28974,7 +32684,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "贤岛巨鱼",
+      "desc_zh": "原始的甲胄鱼的一种，在古代鱼中属于大型的种类。拥有强韧的下颚和牙齿以及坚硬的外皮，君临于食物链的顶端。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 26747,
@@ -29013,7 +32728,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "奶蚝",
+      "desc_zh": "不仅有乳白色的外壳和身体，还含有丰富的脂肪和营养素，因此被称作奶油的牡蛎。能够有效缓解异食症的症状。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27453,
@@ -29052,7 +32772,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "艺术鱼",
+      "desc_zh": "菱形头部为特征的鳐鱼。以远古时代造访珂露西亚岛的某位吟游诗人手中的弦乐器的形状而得名。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27460,
@@ -29091,7 +32816,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "角骨鱼",
+      "desc_zh": "长在后方的巨大的角是为了方便在热砂中游走而由背鳍进化成的。其力量之强，曾在其栖息地一带称王。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 27461,
@@ -29130,7 +32860,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "沙蹼壁虎",
+      "desc_zh": "在其四肢的趾头之间有很发达的小脚蹼状的皮膜。即使在热砂之中也不会被沙子淹没，也很擅长游泳。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 27470,
@@ -29169,7 +32904,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "灰跳鱼",
+      "desc_zh": "在妖灵乡中有着罕见的体色不起眼的鱼类，原产于孚布特。据说是由于忠于其已逝的国王所以拒绝了妖灵们的魔咒。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 27479,
@@ -29208,7 +32948,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "青蓝鳅",
+      "desc_zh": "据说是天空被光覆盖之前，将曾经的天空的颜色转移到自己身上后从天上掉落下来的鱼。特征在于眼角的黑色星星纹样。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 27471,
@@ -29247,7 +32992,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "仙子鱼",
+      "desc_zh": "据某位恩莫族所说，这种鱼以前是仙子族。原本为了在湖中游泳而变成了鱼，结果变不回来了。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 27469,
@@ -29286,7 +33036,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "珍珠鳞",
+      "desc_zh": "红白色的鱼鳞和圆圆的鱼身很可爱的淡水鱼。水妖族为了练习水中的球技，似乎将其当作球来进行练习。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 27473,
@@ -29325,7 +33080,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "樱桃鲱鱼",
+      "desc_zh": "雄性为粉色，雌性为黄色，一眼就能辨认出来。繁殖期时粉色会变得更重，雌性也会产出樱桃般的卵。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 27423,
@@ -29364,7 +33124,12 @@ const FISH_INFO = [
       "zone_ja": "ユールモア",
       "zone_de": "Eulmore",
       "zone_fr": "Eulmore",
-      "zone_ko": "율모어"
+      "zone_ko": "율모어",
+      "name_zh": "游末邦蝴蝶鱼",
+      "desc_zh": "因其美丽的外表而在游末邦的富裕阶层颇有人气。似乎还有人只因有能钓到这种鱼的本事，而成为了劳动民。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "游末邦"
     },
     {
       "id": 27424,
@@ -29403,7 +33168,12 @@ const FISH_INFO = [
       "zone_ja": "ユールモア",
       "zone_de": "Eulmore",
       "zone_fr": "Eulmore",
-      "zone_ko": "율모어"
+      "zone_ko": "율모어",
+      "name_zh": "红锤头鲨",
+      "desc_zh": "以如同被加热过的头部和体色为特征的鲨鱼。据传是从游末邦上层被扔下来的锻铁匠，因过于愤怒而变成了鱼的模样。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "游末邦"
     },
     {
       "id": 27472,
@@ -29442,7 +33212,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "血眼蛙",
+      "desc_zh": "鲜艳的绿色身体搭配如血般的红色眼睛。似乎被水妖族当小弟一般爱护。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 27468,
@@ -29481,7 +33256,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "蝴蝶彩虹鳉",
+      "desc_zh": "体型较小的淡水鱼，特征在于金色的鱼鳞和巨大透明的鱼鳍。会在水中啪嗒啪嗒地扇动鱼鳍，像蝴蝶一样游泳。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 27475,
@@ -29520,7 +33300,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "柠檬鱼",
+      "desc_zh": "因黄色圆形的鱼身而被比作柠檬。因具有酸性剧毒，不仅味道惊人地酸，企图尝试的话也会付出巨大的代价。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 27476,
@@ -29559,7 +33344,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "叛逆鱼",
+      "desc_zh": "鱼身并不大，喜欢逆流而行的鱼。逆流的彼岸究竟能得到什么，谁也不知道。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 27477,
@@ -29598,7 +33388,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "狂野红斗鱼",
+      "desc_zh": "拥有红黑相间的体色，性情极为暴躁。据说即使面对喜欢恶作剧的水妖族也会奋不顾身地冲过去进行反击。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 27480,
@@ -29637,7 +33432,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "黄金龙虾",
+      "desc_zh": "闪耀着金色光辉的龙虾。游末邦的富商曾派遣多人前往伊尔美格进行捕获，结果大家都被变成了草人。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 27482,
@@ -29676,7 +33476,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "弧边招潮蟹",
+      "desc_zh": "与石蟹同等程度的小型螃蟹，巨大的左手钳很吸引眼球。名字有用左手拉弓射箭的射手的含义。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 27486,
@@ -29715,7 +33520,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "黄色皮皮拉鱼",
+      "desc_zh": "在皮皮拉鱼当中属于比较老实的类型，牙齿不大却具有麻痹性剧毒。会借此使得猎物的动作变得迟钝，从而进行捕食，属于头脑派猎人。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 27487,
@@ -29754,7 +33564,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "忠义鱼",
+      "desc_zh": "非常平凡的鱼。只栖息在结誓洞窟附近，在永暗之子仪式中被烧成炭进行食用。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 26748,
@@ -29793,7 +33608,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "大王镜贝",
+      "desc_zh": "自古便分布于孚布特王国领土内的贝壳。其肉有很好的滋养强身效果，因其威风凛凛的硕大体型和绿色的外壳而被称赞为王者。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 27474,
@@ -29832,7 +33652,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "胭脂鱼",
+      "desc_zh": "特征在于拥有白黑相间的宽广竖纹。有传言说是妖灵们在白色鱼身上用墨水乱涂乱画，结果就诞生了这种鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 27478,
@@ -29871,7 +33696,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "斑点攀鲈",
+      "desc_zh": "由于茶色的斑点纹样让人联想到了隆索族，因此在第一世界的一部分地区似乎还会用“隆索之鱼”的别名来称呼它。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 27489,
@@ -29910,7 +33740,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "拉凯提卡鳟",
+      "desc_zh": "洄游于诺弗兰特全领域，某段时期会回到森林中。会在上游产卵，能果敢攀登洛查特尔大阶梯的瀑布，很有毅力的鱼。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 27485,
@@ -29949,7 +33784,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "黑根鳗",
+      "desc_zh": "拥有黑色细长的鱼身，会在暗处一动不动地生活。因为其长相就像是给予黑暗的树木的根一样，因此受到永暗之子垂青。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 27488,
@@ -29988,7 +33828,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "骑士鲈",
+      "desc_zh": "迁入的夜之民以食用为目的带来的物种。繁殖力很强，因此也有人担心这样会危害到森林的生态系统。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 27484,
@@ -30027,7 +33872,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "强盗蟹",
+      "desc_zh": "有种说法是因为它会爬上树偷取果实，所以才这样叫，不过这是毫无事实根据的胡说。它是杂食性动物，从树上的果实到动物的腐肉，它都会贪婪地吃掉。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 27465,
@@ -30066,7 +33916,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "迦利克螃蟹",
+      "desc_zh": "特征在于长有绒毛的巨大钳子。就像矿山劳动者们的作业手套一样，被视为迦利克村的象征。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 27490,
@@ -30105,7 +33960,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "王冠脂鲤",
+      "desc_zh": "特征在于如同在褐色的鱼鳞上用黑墨落笔过一样厚重的体色。幼体时橙色较重，随着它的成长就能联想到其长大后时髦华丽的样子。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 27491,
@@ -30144,7 +34004,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "引螈",
+      "desc_zh": "在隆索语中的名字中有“被拉长的脸”的含义。在隆卡文明中，被视为神兽之一、子孙繁荣的守护者。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 27492,
@@ -30183,7 +34048,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "钻石皮皮拉鱼",
+      "desc_zh": "黄色皮皮拉鱼的变异物种。银白色的美丽鱼身虽然让永暗之子非常嫉妒，可是不论怎么驱除最终都会回到水池里。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 27441,
@@ -30222,7 +34092,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "哲罗鱼",
+      "desc_zh": "细长的鱼身如同细线一般。虽然外表看起来非常老实，但以贪吃而闻名，甚至吞下过与自己同体型的猎物。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27466,
@@ -30261,7 +34136,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "拿巴示蝠鲼",
+      "desc_zh": "鱼鳍横向发达，在琥珀丘的溪谷中滑翔移动。曾经是拿巴示家贵人们的狩猎对象。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 27493,
@@ -30300,7 +34180,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "银鲶",
+      "desc_zh": "银色的鱼身，嘴角还有胡须，在河底一动不动的样子就像银白色的猫一样。瞄准目标鱼时动作非常敏捷。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 27483,
@@ -30339,7 +34224,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "黑色三连星",
+      "desc_zh": "特征在于看起来就像黑星相连的纹样的鱼。古代隆卡的神官们会根据星星的大小来占卜当年的捕鱼量。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 27497,
@@ -30378,7 +34268,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "黑风鱼",
+      "desc_zh": "在黑风海洄游的鱼，是鳍人族们的主食之一。由于有时会成群在海面附近制造漩涡，因此被水手们视作不吉利的象征。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27496,
@@ -30417,7 +34312,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "西考拉克斯贝",
+      "desc_zh": "富含以太的贝壳，进行光反射后会发出彩虹般的光芒。因其魔力丰富，因此以古代魔女的名字命名。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27442,
@@ -30456,7 +34356,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "斧鱼",
+      "desc_zh": "拥有硕大而又隆起的腹部，因其身形而被比作成手斧。对于矮人族们来说，这种鱼能够保佑锻冶工作顺利进行，因此很受青睐。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 26749,
@@ -30495,7 +34400,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "琥珀鮟鱇",
+      "desc_zh": "在琥珀色沙漠中游泳的沙海鱼。为了能够在严苛的环境下生存而积蓄脂肪，尤其是肝部滋养得很不错。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 27464,
@@ -30534,7 +34444,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "沙漠锯",
+      "desc_zh": "背部有8枚尖尖的鱼鳍，像劈开沙子一般向前游泳的沙海鱼。遇到巨大的猎物，也用那鱼鳍将猎物进行肢解捕食。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 27511,
@@ -30573,7 +34488,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "食人贝",
+      "desc_zh": "有着形似牙齿的外壳，因其可怕的外表而被称作食人贝。不过贝壳关闭缓慢，因此不会袭击人类。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27513,
@@ -30612,7 +34532,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "食用蚝",
+      "desc_zh": "被像厚厚的岩石一样的外壳覆盖的双壳贝。其肉以味道浓厚而闻名，自古便被视为适合食用的贝类。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27498,
@@ -30651,7 +34576,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "青色海蜘蛛",
+      "desc_zh": "虽然形似陆地上的蜘蛛，但二者其实没什么关系。体内活动大都集中在腿上，就连呼吸器官和心脏都是腿的一部分。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27495,
@@ -30690,7 +34620,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "暗紫珊瑚",
+      "desc_zh": "栖息于深海中的暗紫色珊瑚。在地面上被称作传说中的珊瑚，偶尔打捞上来的都会进贡给王侯贵族。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27499,
@@ -30729,7 +34664,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "卡利班骨头鱼",
+      "desc_zh": "古代鱼的一种。按照鳍人族之间流传的说法，这是从传说中的怪物卡利班剥落鱼鳞中诞生的鱼。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27506,
@@ -30768,7 +34708,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "古代虾",
+      "desc_zh": "会将细长的钳子伸入岩石间进行捕食。是龙虾的近亲，经过深海水压的浓缩，其肉非常美味。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27509,
@@ -30807,7 +34752,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "青色海恶魔",
+      "desc_zh": "被水手们视为海底的妖异而一直惧怕的生物。其实很容易接受人类，据说它会用触手将人的全身包裹起来并分泌墨状粘液以示友好。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27504,
@@ -30846,7 +34796,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "斑点鳗",
+      "desc_zh": "颜色和大小均不统一的斑点纹样覆盖全身的大型鳗鱼。会根据纹样的美丑来决定地盘的顺序。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27432,
@@ -30885,7 +34840,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "白金虹鳉",
+      "desc_zh": "拥有白虹色美丽鱼鳍的淡水鱼。据传是水晶公亲自将村里博物学家那里获得的名字赋予了这种鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 27456,
@@ -30924,7 +34884,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "剑齿龙鳖",
+      "desc_zh": "拥有横向扩展的扁平身体，与龟很像的古代野兽。名字的含义为单一的牙齿，上下两侧各有一颗牙。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 27467,
@@ -30963,7 +34928,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "刺棘蜥蜴",
+      "desc_zh": "因全身覆盖有坚硬的刺，所以还会被称作铠甲蜥蜴。会将身体整个蜷缩顺着流沙移动。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 27481,
@@ -31002,7 +34972,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "水泡眼",
+      "desc_zh": "眼睛处像水泡一样的白色鼓起，乍一看就像个大眼球。真正的眼睛附着在那上面，后方的视野很狭窄。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 27494,
@@ -31041,7 +35016,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "永暗鱼",
+      "desc_zh": "栖息于黑暗的洞窟内，眼睛被鱼鳞覆盖而无法得到视野。被永暗之子们视为理想的姿态。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 27500,
@@ -31080,7 +35060,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "骗子鱼",
+      "desc_zh": "用圆圆的鱼身慢慢游泳的沉稳的鱼。外表看上去人畜无害，但是一旦猎食者将它当成目标发动袭击，它便会用尾鳍整体使出强力的拍击。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27501,
@@ -31119,7 +35104,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "巨型鮟鱇",
+      "desc_zh": "半透明的身体整个膨胀，身体如同肥皂泡一般。至于为何如此拼命地膨胀，理由未知。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27507,
@@ -31158,7 +35148,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "绒毛女神虾",
+      "desc_zh": "特征在于如毛皮般的白色绒毛。由于眼睛已经极度退化，似乎是依靠绒毛来感受海中的以太，从而把握周围的状况。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27514,
@@ -31197,7 +35192,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "彩虹虾",
+      "desc_zh": "快速拍打如钥匙般的前脚，从而让猎物瞬间毙命的可怕生物。人们常会议论其彩虹色的美丽外壳究竟是不是警戒色。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27503,
@@ -31236,7 +35236,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "鳍人族的宿敌",
+      "desc_zh": "此种鲨鱼的特征在于鲜艳的蓝色体色。在鳍人族当中，向这种鲨鱼挑战被视为战士的试炼。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27505,
@@ -31275,7 +35280,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "海洋陷阱",
+      "desc_zh": "看似在海中摇曳的花，是海葵的一种。对于靠近的鱼，会用大口的触角将其困住进行消化。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27512,
@@ -31314,7 +35324,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "观星鱼",
+      "desc_zh": "潜藏于沙中的身姿，被比作遥望星空之人。鳍人族通过这种鱼的名字，了解到曾经的夜空中有星星。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27510,
@@ -31353,7 +35368,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "薄饼章鱼",
+      "desc_zh": "栖息于深海之中的小章鱼。外形非常可爱，从水中捞出来时会支撑不住自身的重量而软成一团。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27515,
@@ -31392,7 +35412,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "猎手鱼",
+      "desc_zh": "平时都是闭着嘴，安静待在岩石后面的老实的鱼。可一旦发现猎物，便会把嘴张大得像风筝一般进行捕食。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27502,
@@ -31431,7 +35456,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "鳍人族的渔叉",
+      "desc_zh": "尖锐细长的鱼身被比作鳍人族的渔叉。其实是鳍人族从这种鲨鱼身上得到启发，在远古时代制作了渔叉。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 27508,
@@ -31470,7 +35500,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "斑斓菊石螺",
+      "desc_zh": "拥有如彩虹般多种颜色的宝石化外壳。据说捕到这个物种的渔夫会得到永恒的财富。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 28719,
@@ -31509,7 +35544,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "贻贝",
+      "desc_zh": "黑色细长的双壳贝。在珂露西亚岛自古便作为食用贝而闻名，用它和小麦一起煮出来的饭菜非常有名。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 28065,
@@ -31548,7 +35588,12 @@ const FISH_INFO = [
       "zone_ja": "クリスタリウム",
       "zone_de": "Crystarium",
       "zone_fr": "Cristarium",
-      "zone_ko": "크리스타리움"
+      "zone_ko": "크리스타리움",
+      "name_zh": "悬挂脂鲤",
+      "desc_zh": "闪耀着美丽光辉的鱼。据说曾有工匠误把它当成了水晶碎片，想把它捡起来做成首饰，结果掉进了水里险些溺亡。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "水晶都"
     },
     {
       "id": 28066,
@@ -31587,7 +35632,12 @@ const FISH_INFO = [
       "zone_ja": "ユールモア",
       "zone_de": "Eulmore",
       "zone_fr": "Eulmore",
-      "zone_ko": "율모어"
+      "zone_ko": "율모어",
+      "name_zh": "贵妇蝴蝶鱼",
+      "desc_zh": "原本是养在贵族客厅里的鱼，结果却从鱼缸中跑了出来逃到了海里。因长期身处上层社会所形成的优雅泳姿，使得它与其他鱼类有明显的不同。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "游末邦"
     },
     {
       "id": 28067,
@@ -31626,7 +35676,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "重罪石软蟹",
+      "desc_zh": "因纯白的外壳，甚至曾一度让人怀疑它是食罪灵。虽然事实上并非食罪灵，但是面对渔夫们的挑战却能一次次成功逃脱，实力的确非同小可。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 28068,
@@ -31665,7 +35720,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "铜褐鳎",
+      "desc_zh": "可以在水中来去自如，但为了保护自身，其表面其实非常坚硬。如果把它当成普通的深褐鳎而一口咬下去的话，很有可能会把牙咬碎。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 28069,
@@ -31704,7 +35764,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "冠骨鱼",
+      "desc_zh": "坚硬的角状背鳍拥有着媲美宝石的价值。拿巴示艾兰的王太子为了自己的成人仪式，特地捕杀了这种鱼来装点自己的王冠。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 28070,
@@ -31743,7 +35808,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "狂怒斗鱼",
+      "desc_zh": "性格暴戾，身上的红色鱼鳞仿佛被怒火点燃了一般。它们在水中群游的景象，连水妖族见了都要退让三分。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 28071,
@@ -31782,7 +35852,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "洛克瓦卫兵",
+      "desc_zh": "被司掌水的隆卡神明委托守护水中神殿的古代兽。据传其主要目的就是盯着对蛇水湖图谋不轨的人。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 28072,
@@ -31821,7 +35896,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "猎星鱼",
+      "desc_zh": "但凡从沙中冒头的鱼类定会被其捕食的狩猎高手。鳍人族称其速度堪比流星。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 28189,
@@ -31860,7 +35940,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "拉克汕墨螺",
+      "desc_zh": "其体液可作为天然染料，因此自古便很受重视。在雷克兰德联邦，它被称作知识之壶，被视作贤者们的象征。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 28190,
@@ -31899,7 +35984,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "白油刺鱼",
+      "desc_zh": "喜欢平稳水流的鱼。身体淡白柔软，在珂露西亚岛经常被加工成炸食和鱼干食用。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 28191,
@@ -31938,7 +36028,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "仙女贝",
+      "desc_zh": "可以从中采集到非常美丽的彩虹色珍珠。可是在某位工匠完成首饰之前，据传有远超珍珠数量的人消失在了妖灵乡。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 28192,
@@ -31977,7 +36072,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "艾兰凶龟",
+      "desc_zh": "其名字在拿巴示艾兰的语言中是“大地之盾”的意思。其外壳轻盈和结实兼备，因此常被用于制作王国骑士的盾和铠甲。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 28193,
@@ -32016,7 +36116,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "珂露西亚帝王蟹",
+      "desc_zh": "其肉质细腻且甘甜。光之泛滥后虽然没有经历长期捕杀，但伴随着近海渔业回暖的浪潮，其越发地引起了关注。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 28925,
@@ -32055,7 +36160,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "不朽巨鱼",
+      "desc_zh": "其筑的巢穴被研究员们称之为“要塞”，自身在眷属的鱼群中也是坐落顶点。生性凶猛，会撕裂所有靠近巢穴的生物。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 28926,
@@ -32094,7 +36204,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "白色隆索",
+      "desc_zh": "因其体表有着隆索族中极少数人才有的黑白色花纹而得名。进行威吓时的表情与隆索凶猛的样子很像，非常有趣。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 28927,
@@ -32133,7 +36248,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "刺钉蜥蜴",
+      "desc_zh": "经过年龄增长，皮肤更加坚硬了的刺棘蜥蜴。在拿巴示艾兰王国，甚至有将其皮革缝在衣服内侧给犯人穿，以作惩罚。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 28928,
@@ -32172,7 +36292,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "仙子彩虹鳉",
+      "desc_zh": "有人说这是仙子不经意间经过群树馆时，遭受了比死还要可怕的折磨，为逃避现实，最后变成了这种鱼。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 28929,
@@ -32211,7 +36336,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "黑色喷气乱流",
+      "desc_zh": "在激战中存活下来的黑色三连星。据说三条这种鱼在一起时，它们强而有力的摆尾甚至能改变河川流向。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 28930,
@@ -32250,7 +36380,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "鳍人叹息",
+      "desc_zh": "变得异常巨大的巨型鮟鱇。有人说这是怀念水中生活的鳍人族，把脸伸入水坑后吐气而形成的生物。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 28937,
@@ -32289,7 +36424,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "加拉迪翁虾虎",
+      "desc_zh": "栖息在这一带的虾虎中的一种，喜欢聚集在加拉迪翁湾外海。比梅尔托尔虾虎的背鳍要稍大一些。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 28938,
@@ -32328,7 +36468,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "加拉迪翁鳀鱼",
+      "desc_zh": "虽然与罗敏萨鳀鱼属于同一品种，但在加拉迪翁湾外海的个体因吃的不同所以骨头较粗，很适合熬汤。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29739,
@@ -32367,7 +36512,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "拉诺西亚水母",
+      "desc_zh": "刺孢子毒性微弱的水母。第七灵灾后因环境以太紊乱使其大量繁殖，埋没了拉诺西亚的海岸。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29722,
@@ -32406,7 +36556,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "尸鬼梭鱼",
+      "desc_zh": "因喜欢吃死鱼的肉，所以也被人们称为食尸鬼。虽然是食肉生物，但是几乎不会对活鱼下嘴。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29723,
@@ -32445,7 +36600,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "猎豹鳗",
+      "desc_zh": "据说是因为花纹与猎豹很像而得到的名字。可实际的猎豹并没有这种花纹。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 28941,
@@ -32484,7 +36644,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "阳光蝴蝶鱼",
+      "desc_zh": "成群游动时的样子有如海中出现了光照的花田。因为此鱼过于胆小，所以很难近距离欣赏这美丽的场景。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29728,
@@ -32523,7 +36688,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "罗塔诺梭子鰆",
+      "desc_zh": "一种梭子鰆，在罗塔诺海洄游的个体因捕捉的食物不同，所以带有微弱毒性。这也使得它们非常适合拿来制作药剂。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29729,
@@ -32562,7 +36732,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "罗塔诺沙丁鱼",
+      "desc_zh": "海都市民人人皆知的美食。虽然不是什么山珍海味，但因能大量捕捉，所以价格很便宜。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29730,
@@ -32601,7 +36776,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "深海平鱼",
+      "desc_zh": "该鱼本来是喜欢50星码以下的浅海域，但最近连水深200星码的海域都能捉到了，也许是因为近几年大量繁殖所以扩张了生存区域吧。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29736,
@@ -32640,7 +36820,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "浮冰鱼",
+      "desc_zh": "与库尔札斯地区山脉上融化的冰水一同进入大海的小鱼。在温暖且鱼饵丰富的大海中，逐渐变得肥大起来。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29737,
@@ -32679,7 +36864,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "巨乌贼",
+      "desc_zh": "令人惧怕的巨大乌贼。据说只要缠上船只，就会劈开甲板、折断帆柱，最后将船只一分为二。是船员们非常忌讳的生物。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29738,
@@ -32718,7 +36908,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "放浪神之石",
+      "desc_zh": "传闻说这是山神奥修昂玩耍时扔入海中的石头获得生命后的姿态。直到现在，它都不曾忘记自己是石块时的样子。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29719,
@@ -32757,7 +36952,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "碧玉头",
+      "desc_zh": "前额有脓肿般的突起物。能将微生物在体内石化，是喜欢独特石头的收藏家们喜爱的一种鱼。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 28942,
@@ -32796,7 +36996,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "暗淡鲨",
+      "desc_zh": "栖息在加拉迪翁湾的银鲨的亚种。经常在水温与海流各不相同的海域来往，使得与生俱来的银色鱼皮变成了黑色。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 28939,
@@ -32835,7 +37040,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "玫瑰鲷鱼",
+      "desc_zh": "属于阿纳可鲷鱼，因产卵期所以体色较浓。鲜红色的鱼卵也有很高营养价值。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29724,
@@ -32874,7 +37084,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "海中爆弹",
+      "desc_zh": "气泡鱼的亚种，膨胀的身体是常态，不会缩小。有人说它是一直在生气。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 28940,
@@ -32913,7 +37128,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "三角刺鱼",
+      "desc_zh": "因为背鳍和胸鳍非常发达，所以就算被钓上岸也依旧能保持笔直的姿势。从正面看，可以看到美丽的等边三角形。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29725,
@@ -32952,7 +37172,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "莫莫拉·莫拉",
+      "desc_zh": "上代乌尔达哈王曾将该鱼的名字误以为是女性拉拉菲尔的名字。为了不让国王丢脸，就继续这么称呼梅尔托尔海峡产的个体了。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29731,
@@ -32991,7 +37216,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "深红钓鮟鱇",
+      "desc_zh": "被罗塔诺海的海流冲击，体表带有微微红色的变种。发光的诱饵偶尔会带有红色，就连误以为是宝石的渔夫都会袭击。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29735,
@@ -33030,7 +37260,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "铬铁锤头鲨",
+      "desc_zh": "大大突出的头部为特征的鲨鱼。摄入的微生物使得体表为黑色，与梅尔托尔海峡栖息的品种有所区别。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29733,
@@ -33069,7 +37304,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "魔鳗",
+      "desc_zh": "栖息在罗塔诺海的刺鳗食欲非常旺盛，所以身体也大。很多人都将它比喻为大型妖异食人魔。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29718,
@@ -33108,7 +37348,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "海投刀",
+      "desc_zh": "主要栖息在梅尔托尔海峡的海神刀的亚种。这种鱼滑翔时距离很短，但是频率很高。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29740,
@@ -33147,7 +37392,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "蓬松海龙",
+      "desc_zh": "它会藏在茂密的海藻中生活。不过它以海藻为食，所以不经常更换栖息场所的话，会使得它无家可归。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29741,
@@ -33186,7 +37436,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "蜘蛛蟹",
+      "desc_zh": "拥有蜘蛛一样的长腿。它看上去虽然大，可实际能吃的部位很少，腥味也很重，所以是很考验海都烹调师技巧的一个食材。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29734,
@@ -33225,7 +37480,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "青色章鱼",
+      "desc_zh": "进行威吓时吐出的微量墨汁在用于染料时会变成美丽的蓝色。古时候为了给贵妇人们制作礼服的染料而遭到大量捕捉，使得现在数量减少了许多。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29721,
@@ -33264,7 +37524,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "天堂鱼",
+      "desc_zh": "原产于南洋的海鱼。原本在艾欧泽亚是稀有鱼种，可随着灵灾的海流变动，使得这种鱼大量出现在加拉迪翁湾。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29726,
@@ -33303,7 +37568,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "梅尔托尔蝴蝶鱼",
+      "desc_zh": "作为观赏鱼很受人们欢迎的一种鱼。曾经传闻说格格鲁玖想要高价购买这种鱼送给自己的舞女，所以一时间此鱼在近海甚至接近灭绝。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29727,
@@ -33342,7 +37612,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "步兵剑",
+      "desc_zh": "很多人在钓上这种鱼后被它尖锐的喙所刺伤。因其危险性，甚至被比喻为乌尔达哈的剑斗士们所佩戴的短剑。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29742,
@@ -33381,7 +37656,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "暗鹦鹉螺",
+      "desc_zh": "能够吸收深海的环境以太，就算在没有食物的地方也能活动很久。甚至有技师研究它的构造来开发潜水艇的动力源。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29732,
@@ -33420,7 +37700,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "灯鱼",
+      "desc_zh": "虽然身体很小，但是会产出大量且颗粒分明的鱼卵。鱼卵的味道非常好，经常拿来代替高级鱼卵。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29720,
@@ -33459,7 +37744,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "梅尔托尔龙虾",
+      "desc_zh": "接触了带有融雪的冰冷海流，使得身体变得紧实的大型海虾。在沿海地区，是宴席上必不可少的一道菜，也是吉利的代名词。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29743,
@@ -33498,7 +37788,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "古老恐鱼",
+      "desc_zh": "鱼人族所敬仰的恐鱼中的一种，是经常出入梅尔托尔海峡的凶暴个体。周围的所有生物都对它感到惧怕。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29744,
@@ -33537,7 +37832,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "醉鱼",
+      "desc_zh": "一种长相奇怪的鱼，脸很像喝醉了的鲁加族。有人说是喝醉了的船员掉进海中，最后变成了这个样子……",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29745,
@@ -33576,7 +37876,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "小利维亚桑",
+      "desc_zh": "被比喻为水神利维亚桑的怪鱼。在捕鱼人行会，继小珀琉喀斯和小撒拉奥斯之后，又一种被注目的新鱼种。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29746,
@@ -33615,7 +37920,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "海铠靴",
+      "desc_zh": "鳞脚螺的近亲。受到栖息环境的影响，鳞片变得更硬了。经常被比喻为金属板制作的铠靴。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29747,
@@ -33654,7 +37964,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "海流星",
+      "desc_zh": "在第七灵灾之后，艾欧泽亚周边的这种鱼就少了很多。古时起鱼人族就将其称为海流星，视为珍贵物品。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29766,
@@ -33693,7 +38008,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "人鱼发",
+      "desc_zh": "在昏暗的海中漂浮的样子有如人类的脑袋在波浪之中漂浮。被船员们忌讳，认为是不吉利的东西。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29749,
@@ -33732,7 +38052,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "天堂之钥",
+      "desc_zh": "在成长过程中使体内带有致命毒素的个体，一旦吃下去必定会葬送性命。至于这是不是通往天堂的钥匙，还得看生前这辈子的所作所为。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29750,
@@ -33771,7 +38096,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幽灵鲨",
+      "desc_zh": "像亡灵一样出现的海中死灵。据说是幻海流的以太流进了鲨鱼的尸骸，所以才会像傀儡一样游动。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29751,
@@ -33810,7 +38140,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "流银刃",
+      "desc_zh": "长年以来没能确定其存在的凶猛鲨鱼。有人说水银曾经是有生命的金属，所以便这么称呼这条鱼。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29752,
@@ -33849,7 +38184,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "海神印",
+      "desc_zh": "海神之所以能复苏山神所踩的河川之鱼，是因为自己曾经也有过踩了海鱼并将其复苏的经历。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29753,
@@ -33888,7 +38228,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "钉牡蛎",
+      "desc_zh": "平时都会像钉子一样固定在海底，这种被过度保护的鱼肉非常美味。不知为何，在遇到幻海流的以太时会浮上海面。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29754,
@@ -33927,7 +38272,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "巨食鮟鱇",
+      "desc_zh": "暴食拟鮟鱇。残留在其肚中的鱼骨种类多达数十种。甚至会被人们称为渔夫。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29755,
@@ -33966,7 +38316,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "秘银君",
+      "desc_zh": "会追着幻海流移动，并捕食被幻海流引过来的小鱼。因为经常浸泡在浓厚的以太当中，所以鱼鳞散发着秘银色的光辉。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29756,
@@ -34005,7 +38360,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "灵敏舞者",
+      "desc_zh": "长长的鱼鳍和有如跳舞般的泳姿，是那么美丽那么虚幻。仿佛是拉札罕的舞者将跳舞能力磨练到了极致。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29757,
@@ -34044,7 +38404,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "海荨麻",
+      "desc_zh": "带有金褐色伞帽的水母。乘着幻海流四处漂泊的样子，被船员们称为大海的荨麻。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29758,
@@ -34083,7 +38448,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "巨大枪鱼",
+      "desc_zh": "在平稳的海流中，悠闲自在漫游的长寿枪鱼。虽然曾经与数多渔夫死斗过，但现在已经远离是非，开始享乐余生。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29759,
@@ -34122,7 +38492,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "海难船帆",
+      "desc_zh": "巨大白色的鱼身经常被错看成是海难船的船帆。当察觉到有船接近时，该鱼会潜入水中逃走。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29779,
@@ -34161,7 +38536,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "寄生幸存者",
+      "desc_zh": "乍一看以为是陨石幸存者的近亲，可实际上是别的生物借取了甲壳。圆圆的甲壳很少见，一旦获得甲壳就不会再放走。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29761,
@@ -34200,7 +38580,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "高级以太虱",
+      "desc_zh": "摄取水中以太的以太虱，如果在幻海流中长大的话会如何？当看到该个体时就明白了，它的速度会变得非常快。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29760,
@@ -34239,7 +38624,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "太阳神面纱",
+      "desc_zh": "传说这是太阳神阿泽玛落入海中的阳光面纱，在获得生命后变成的样子。船员们都说看到这种鱼就是一种吉兆。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29763,
@@ -34278,7 +38668,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "以太海龙",
+      "desc_zh": "本来是拟态成海藻悄悄生活的鱼，但是在乘上幻海流之后，变得积极捕食，最后成长到如此巨大。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29764,
@@ -34317,7 +38712,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "珊瑚海龙",
+      "desc_zh": "推测该鱼是从有珊瑚礁的南边海域漂流过来的个体。不知道是不是因为幻海流的环境太适合它，就算离开了故乡也一样肥大。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29765,
@@ -34356,7 +38756,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "无赖龙",
+      "desc_zh": "从拉诺西亚发现的化石中可以看出，该鱼是陆生爬虫类回到海中后的品种。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29775,
@@ -34395,7 +38800,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "阿龙纳斯",
+      "desc_zh": "用甲壳中积攒的以太加热并喷出海水，从而获得高机动性。如果是在幻海流这种以太浓度极高的海域，那么它的速度不会输给任何鱼。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29767,
@@ -34434,7 +38844,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "清道夫",
+      "desc_zh": "在凶猛的锤头鲨类中，该鱼的性格非常温厚极为少见。在海底移动时就像扫除一样，会吸入小鱼和海藻摄取营养。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29768,
@@ -34473,7 +38888,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "沉寂者",
+      "desc_zh": "不知道是不是幻海流的缘故，该鱼身上的毒素性质发生了变化。虽然很好吃，但是会导致喉咙麻痹说不出话。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29769,
@@ -34512,7 +38932,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "深海鳗",
+      "desc_zh": "没有背鳍和尖锐的爪，是原始形态的古代鱼。学者们经常围绕着它是否是皱鳃鲨的近亲而争论。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29770,
@@ -34551,7 +38976,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "处刑者",
+      "desc_zh": "据说该鱼葬送了利姆萨·罗敏萨政府机构所追捕的恶名海盗和其海盗船。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29771,
@@ -34590,7 +39020,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "狂野海胆",
+      "desc_zh": "持续食肉使得身体变得巨大的海胆。在幻海流中横冲直撞，用棘刺贯穿其它的鱼，然后再将这些鱼慢慢吃掉。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29772,
@@ -34629,7 +39064,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "尖吻鲈",
+      "desc_zh": "分布范围很广的一种鱼，在美拉西迪亚的古语中这种鱼的名字叫做“巨大的鳞片”。其来源便是它腹部的鳞片有拉拉菲尔族的手掌那么大。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29780,
@@ -34668,7 +39108,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "浪子鱼",
+      "desc_zh": "就算经过成长，也依旧不会逆流而上，只会随幻海流漂流的蓝铃鲑。被比喻成只会玩耍不务正业的放浪之子。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29774,
@@ -34707,7 +39152,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "蜗牛鱼",
+      "desc_zh": "没有鳞片，有如软体生物一样在水中移动。乍一看毫无防备，可实际上与胸口相连的尾鳍能够放出微弱的魔力，以保护自己。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29748,
@@ -34746,7 +39196,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "锤爪龙虾",
+      "desc_zh": "大大的钳子就像锤子一样，会锤碎喜欢的贝类并吃掉它们。当捕获到这种虾时，会当成吉利之物送给铸甲匠行会。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29776,
@@ -34785,7 +39240,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "尾骨鱼",
+      "desc_zh": "鱼人族的传说中出现的传承之鱼。据说该鱼会乘着发光的海流造访鱼人，并给鱼人天启和渔叉。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29777,
@@ -34824,7 +39284,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "剪碎手巴塞洛缪",
+      "desc_zh": "和兄弟剪刀手雅克被并列命名为拉诺西亚的麻烦家伙。为了尝试自己的钳子，不管是钓竿还是渔网，只要是在水中的东西都会剪烂。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29778,
@@ -34863,7 +39328,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "巡游者",
+      "desc_zh": "淡淡的花纹与温厚的性格，使它根本不像一只老虎。在幻海流的浓厚以太中漂流的样子，有如在向日葵地中散步的猫儿。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29773,
@@ -34902,7 +39372,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幻纱披风",
+      "desc_zh": "在水中游泳时皮膜如羽衣般飞舞，非常漂亮。不过只要一上甲板，就会萎缩得像船员们的拖把一样。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29762,
@@ -34941,7 +39416,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "浮游碟鱼",
+      "desc_zh": "据说这是匠人呕心沥血制作的白瓷碟不小心掉入水中消失后形成的样子。头部残留的薄金纹样，就是白瓷碟上的花纹。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29781,
@@ -34980,7 +39460,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "守领鳍龙",
+      "desc_zh": "头脑非常聪敏，会连续撞击大型船只，从而捕食掉下船的拉拉菲尔。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29782,
@@ -35019,7 +39504,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "漏斗鲨",
+      "desc_zh": "漏斗状的嘴会摄取微生物。与云海鱼“姥鲨”的外形相似，不过因研究没有进展，所以不知二者的关系。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29783,
@@ -35058,7 +39548,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "坠天鱼",
+      "desc_zh": "上古时代从天界坠入人间的鱼，非常孤独。该鱼绝对不会成群结队，不过偶尔会看到它们以羡慕的眼光接近其他鱼群。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29784,
@@ -35097,7 +39592,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幻光巨齿鲨",
+      "desc_zh": "受到高浓度以太的影响，体表半结晶化的巨齿鲨。像是指引着幻海流一样，会游在幻海流的最前面。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29785,
@@ -35136,7 +39636,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幻光盘丽鱼",
+      "desc_zh": "受到高浓度以太的影响，体表半结晶化的盘丽鱼。像是指引着幻海流一样，会游在幻海流的最前面。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29786,
@@ -35175,7 +39680,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幻光海马",
+      "desc_zh": "受到高浓度以太的影响，体表半结晶化的海马。像是指引着幻海流一样，会游在幻海流的最前面。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29787,
@@ -35214,7 +39724,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幻光鲈",
+      "desc_zh": "受到高浓度以太的影响，体表半结晶化的鲈鱼。像是指引着幻海流一样，会游在幻海流的最前面。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29788,
@@ -35253,7 +39768,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "索蒂斯",
+      "desc_zh": "背部有着偏属性水晶的古代兽。在夜晚的海面上会像繁星一样闪现，所以也被称为海上之星。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29789,
@@ -35292,7 +39812,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "珊瑚蝠鲼",
+      "desc_zh": "背部寄宿着的广大珊瑚之森，据说在其中能找到上百种生物。据说小型鱼也栖息在这片珊瑚中，可以将它比作会移动的殖民地。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29790,
@@ -35331,7 +39856,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "石骨鱼",
+      "desc_zh": "活了很长很长时间的年迈石鳍鲨。据说年轻的时候会借助储存的气体浮行，不过现在全身硬化，所以身体过重飞不起来了。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29791,
@@ -35370,7 +39900,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "依拉丝莫龙",
+      "desc_zh": "一种濒临灭绝的大型海龙。据说在很久以前，海盗们为牵引长船使用的就是这种海龙。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 29673,
@@ -35409,7 +39944,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "智慧珊瑚",
+      "desc_zh": "河川神沙利亚克在创造出知识之河时产生的珊瑚。因相信食用它能提高学习能力而导致食物中毒的学徒不计其数。",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 29678,
@@ -35448,7 +39988,12 @@ const FISH_INFO = [
       "zone_ja": "クルザス西部高地",
       "zone_de": "Westliches Hochland von Coerthas",
       "zone_fr": "Hautes terres du Coerthas occidental",
-      "zone_ko": "커르다스 서부고지"
+      "zone_ko": "커르다스 서부고지",
+      "name_zh": "龙骨贝",
+      "desc_zh": "贪婪吞噬其他贝类的肉食性海螺。因其带刺的外表，有传言称它是从库尔札斯地区的龙骨中诞生的。",
+      "record_zh": "湖泊",
+      "region_zh": "库尔札斯",
+      "zone_zh": "库尔札斯西部高地"
     },
     {
       "id": 30487,
@@ -35487,7 +40032,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "蓝蟹",
+      "desc_zh": "蓝色的外表色会在加热后变成樱粉色。刚蜕皮后的外壳十分柔软，在工匠村习惯将其炸制后配着麦酒一同食用。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 30593,
@@ -35526,7 +40076,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "倒挂金钟的花蕾",
+      "desc_zh": "据说是仙子族拿来当耳饰玩耍的花蕾不慎掉入了湖中，结果花蕾却飞快地游开了。其在水中群游的样子，犹如花朵在集体跳舞一般。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 30432,
@@ -35565,7 +40120,12 @@ const FISH_INFO = [
       "zone_ja": "クリスタリウム",
       "zone_de": "Crystarium",
       "zone_fr": "Cristarium",
-      "zone_ko": "크리스타리움"
+      "zone_ko": "크리스타리움",
+      "name_zh": "散罪鱼",
+      "desc_zh": "在产卵期会广范围地产下大量乳白色的卵，其情景就仿佛是在散播食罪灵的种子一样，因此被水晶都的市民们如此命名。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "水晶都"
     },
     {
       "id": 30433,
@@ -35604,7 +40164,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "食人鳄",
+      "desc_zh": "卫兵团在为如何将食人鳄的情报散播出去而发愁。在冥思苦想后，决定起了这样一个通俗易懂的名字。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 30434,
@@ -35643,7 +40208,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "哲罗鲑",
+      "desc_zh": "肉厚且结实的外皮自古便是适合制作鱼革的材料，人们常利用哲罗鱼的长度制作皮绳。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 30435,
@@ -35682,7 +40252,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "阔面鱼",
+      "desc_zh": "用仙子语中有着广阔一意的词汇命名的胭脂鱼。从其名来看，应该是被仙子族当做了能够游泳的画布。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 30436,
@@ -35721,7 +40296,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "黄金雕金匠",
+      "desc_zh": "为了从严酷的生存竞争中存活下来，而肢解了无数的黄金龙虾，其挥舞钳子的样子仿佛是熟练的雕金匠。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 30437,
@@ -35760,7 +40340,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "书记官杀手",
+      "desc_zh": "能从水中跳起捕食前来饮水的啮齿类动物，是一种十分凶猛的鲶鱼。不知为何被维斯族称为“书记官杀手”。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 30438,
@@ -35799,7 +40384,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "头领薄饼章鱼",
+      "desc_zh": "栖息在深海的薄饼章鱼之王。擅长利用可爱的外表让对方放松警惕，面对靠近的猎物将会用腹面的尖牙进行捕食。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 30439,
@@ -35838,7 +40428,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "蛋白石虾",
+      "desc_zh": "以异常清澈美丽的外壳而闻名的虾类，性情也极其凶狠。鳍人族战士打算将其送给母王做饰品于是前去挑战，结果却造成了一次5人伤亡的悲剧。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 30488,
@@ -35877,7 +40472,12 @@ const FISH_INFO = [
       "zone_ja": "高地ドラヴァニア",
       "zone_de": "Dravanisches Vorland",
       "zone_fr": "Avant-pays dravanien",
-      "zone_ko": "고지 드라바니아"
+      "zone_ko": "고지 드라바니아",
+      "name_zh": "重盾贝",
+      "desc_zh": "含有金属成分的卷贝。因为其硬度超常，而形状又是圆形，所以被比喻成战神哈罗妮的大盾。",
+      "record_zh": "熔岩",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡参天高地"
     },
     {
       "id": 30489,
@@ -35916,7 +40516,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "钓钩鱼",
+      "desc_zh": "具有坚硬锐利骨骼的海鱼，在红玉海地区常被用来当做钓钩，不过最初要得先考虑怎么钓到它。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 30490,
@@ -35955,7 +40560,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "云草",
+      "desc_zh": "具有复杂风味的浮草。风干后研成的粉末可以用于调味，除此之外也有地区将其用于轻食与饲养牲畜的饲料。",
+      "record_zh": "浮岛",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 30491,
@@ -35994,7 +40604,12 @@ const FISH_INFO = [
       "zone_ja": "紅玉海",
       "zone_de": "Rubinsee",
       "zone_fr": "Mer de Rubis",
-      "zone_ko": "홍옥해"
+      "zone_ko": "홍옥해",
+      "name_zh": "巨鲱",
+      "desc_zh": "肉厚且吃起来很带劲的鲱鱼。总是游在鱼群的前面，一直能吃到最好的食物所以才会成长到了这么大。",
+      "record_zh": "近海",
+      "region_zh": "奥萨德",
+      "zone_zh": "红玉海"
     },
     {
       "id": 30492,
@@ -36033,7 +40648,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "墨贝",
+      "desc_zh": "最适合用作制作印刷墨水材料的贝类。据说总是有人会把通讯贝与其搞错，拼命地想从这里面听出点声音来。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 31129,
@@ -36072,7 +40692,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "梅花贝",
+      "desc_zh": "色彩鲜艳的贝类。会让人联想到泉水中飘落的梅花，自古便是人们制作工具的素材。",
+      "record_zh": "湖泊",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 31134,
@@ -36111,7 +40736,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "亚拉戈猎手",
+      "desc_zh": "具有金属质感鳞片的魔泉鱼。有着异常强烈的斗争心，据说它们会通过互食来提高鳞片的纯度，使其变得更加坚硬。",
+      "record_zh": "魔泉",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 32049,
@@ -36150,7 +40780,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "月光虹鳉",
+      "desc_zh": "带有白色清澈光芒的美丽淡水鱼。传说这种鱼是由水晶公为其命名的，不过至于为何他知道月光的美丽，至今仍然没有一个定说。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 32050,
@@ -36189,7 +40824,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "元首的军扇",
+      "desc_zh": "据记载，这种仿佛翡翠扇子一般的鱼曾被进贡给过游末邦的元首。不过遗憾的是它没能引起元首的兴趣，于是又被放归到了大海。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 32051,
@@ -36228,7 +40868,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "战盾剑齿龙鳖",
+      "desc_zh": "拥有圆盘形身体的大型古代兽。其强韧的甲壳在远古时期便被珂露西亚岛的战士们当做盾牌使用，至今在岛的各处均能挖掘出此物。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 32052,
@@ -36267,7 +40912,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "深泳的古书",
+      "desc_zh": "身体上的斑点之间偶尔会渗出像是文字一样的图案。过去王城的书记官在逃避食罪灵时，将一本珍本扔在了山脚，据说这种鱼就是此书获得了生命变化而成。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 32053,
@@ -36306,7 +40956,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "珍珠皮皮拉鱼",
+      "desc_zh": "拥有珍珠色鱼身的食肉鱼。一旦发现想要驱逐鱼群而进入水池的人类，它就会用锐利的牙齿深深地咬住人的小腿深至入骨。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 32054,
@@ -36345,7 +41000,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "鳍人之敌",
+      "desc_zh": "接二连三地将前来挑战的鳍人族战士送进了墓地的深海狂徒。游过之处会因血色而变得浑浊。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 32055,
@@ -36384,7 +41044,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "龟甲蟹",
+      "desc_zh": "拥有类似龟壳一样坚固外壳的螃蟹。因为逐渐成为谢尔达莱群岛的名产，所以最近有大量的捕蟹船出发前去捕捉。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32056,
@@ -36423,7 +41088,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "艾德薇雅的戒指",
+      "desc_zh": "闪耀着白银光辉的卷贝。其美丽的程度常被比喻做索恩王朝的艾德薇雅公主在游行时不慎掉落进海中的宝玉。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32057,
@@ -36462,7 +41132,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "金属箱",
+      "desc_zh": "将身体膨胀成五角形箱状的鲀科鱼类。谢尔达莱群岛的渔村会生产一种将晒干的鱼加工成小箱子的工艺品。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32075,
@@ -36501,7 +41176,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "沙利亚克河蟹",
+      "desc_zh": "与普通的河蟹不同，它们的幼年期与繁殖期都是在海中度过，之后会逆流而上在沙利亚克河定居，并一代又一代重复着这个过程。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32076,
@@ -36540,7 +41220,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "破坏神的星尘",
+      "desc_zh": "被认为是破坏神拉尔戈粉碎星星时的碎片掉进海里而获得了生命所变化的海星。当月夜之时，其浮在海面上的情景仿佛将整个海面都化作了夜空。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32077,
@@ -36579,7 +41264,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "真鲹",
+      "desc_zh": "外表与栖息在东方的类鲹相似，可是体内的器官却与鲹鱼相近。所以这种鱼到底是鲹鱼还是类鲹，至今仍然争论不断。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32095,
@@ -36618,7 +41308,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "暗鸦鲀",
+      "desc_zh": "半边的身上有着黑色的斑点，颜色越深的部位突刺就越密集的鲀科鱼。颜色越接近黑色的个体在群内越有地位。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32096,
@@ -36657,7 +41352,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "罗斯利特海带",
+      "desc_zh": "作为星里海带的近亲而被人熟知的海藻。这个品种的特征是其拥有不是很长，但肉质肥厚的叶子。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32097,
@@ -36696,7 +41396,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "鬼灯水母",
+      "desc_zh": "橙色的水母，常被比喻为鬼灯的果实。因为与东方商人信奉的吉祥物相似，所以在罗斯利特湾沿岸也备受重视。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32058,
@@ -36735,7 +41440,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "古菩鳐",
+      "desc_zh": "因身形巨大，所以被称为古菩鳐的一种鳐鱼。不过也有一种说法是，一心想在海里游泳的古菩变成了这种鱼。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32059,
@@ -36774,7 +41484,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "海瓦魔蛾",
+      "desc_zh": "游动时会大幅展开上下的鱼鳍，像是在海中飘舞一般。如果鱼鳍上要是有美丽图案，相信会被比喻成蝴蝶吧，可遗憾的是这种鱼的鱼鳍倒是跟蛾子有几分相似。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32060,
@@ -36813,7 +41528,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "眼镜王蛇鱼",
+      "desc_zh": "被冠以王蛇之名的大型鱼。运用具有剧毒的长牙，像是钉入木楔一样咬住猎物，最后缠起无力反抗的猎物进行捕食。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32078,
@@ -36852,7 +41572,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "渗血隆头鱼",
+      "desc_zh": "虽然其名取自于绯汐海，不过由于同种之间常会用头部的瘤状物相互碰撞，因此也能常见到额头渗血的个体。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32079,
@@ -36891,7 +41616,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "染血抛光蟹",
+      "desc_zh": "传说中因为向往人鱼的美丽指甲，因此也想将自己的钳子染成红色的青蟹，为此它日夜不断地在撕碎猎物。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32080,
@@ -36930,7 +41660,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "蓝针",
+      "desc_zh": "传说中海神利姆莱茵曾用它细长的腿当做缝针使用，编织了数星里的渔网。在绯汐海沿岸则被视为丰渔的象征。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32098,
@@ -36969,7 +41704,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "蜂巢鱼",
+      "desc_zh": "体表的图案让其他的鱼错以为像是有着无数孔洞的小石子一样。结果想要躲进孔洞中而靠近过来的鱼类会被瞬间捕食掉。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32099,
@@ -37008,7 +41748,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "海神的睡床",
+      "desc_zh": "能将一整个成年人藏在内部的巨大扇贝。自古就有众多的画作将其描绘成海神或是水精的睡床。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32100,
@@ -37047,7 +41792,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "雇佣兵",
+      "desc_zh": "乘着海流广范围移动，时而会跟随小鱼群一起游动，像是守护着它们一样。人们根据这个习性，将它比喻成守护旅行者的雇佣兵。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32061,
@@ -37086,7 +41836,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "真麻希鲯鳅",
+      "desc_zh": "虽然个体数量稀少，但它其实是广泛分布于南洋的麻希鲯鳅的原种——真麻希鲯鳅。在某些语言中对这种鱼的称呼很接近拉拉菲尔族的女性名字，但它和拉拉菲尔族一点关系都没有。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32062,
@@ -37125,7 +41880,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "混种薰衣草印鱼",
+      "desc_zh": "分布于拉诺西亚近海的薰衣草印鱼的亚种。因为它是近亲杂交的产物，所以用混合薰衣草香料的名字来称呼它。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32081,
@@ -37164,7 +41924,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "血红金枪鱼",
+      "desc_zh": "广范围洄游于大洋的金枪鱼。据寿司师傅三昧说，这种在北洋近海打捞到的鱼，肉质紧实颜色艳红，实属美味。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32082,
@@ -37203,7 +41968,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "落水面具",
+      "desc_zh": "哥布林族从不离身的面具，被认为是从沙利亚克河流域漂流到海里的。想必持有者正在发愁吧。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32101,
@@ -37242,7 +42012,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "萨维奈鲨鱼",
+      "desc_zh": "喜欢温暖的海水，会追随季节海流广范围洄游进行繁殖。对于萨维奈岛的渔夫来说，这种鱼象征着丰渔以及季节的变化。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32102,
@@ -37281,7 +42056,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "翡翠软玉鳗",
+      "desc_zh": "翡翠鳗的幼鱼，它们喜欢丰饶之海。随着成长，身体的颜色会变成浓浓的翡翠色。其繁殖地域至今仍然是个迷。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32064,
@@ -37320,7 +42100,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "谢尔达莱结晶",
+      "desc_zh": "与毫无特征的体色相比，其拥有七种鲜艳颜色的口腔常被人们比喻成晶洞。有一口锐利的牙齿，因此鉴赏时都要冒着生命危险。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32084,
@@ -37359,7 +42144,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "素面",
+      "desc_zh": "有着圆瞳与垂耳的章鱼。哥布林族的渔夫说那像极了醉酒后脱下面罩的同伴。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32104,
@@ -37398,7 +42188,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "银杏鱼",
+      "desc_zh": "有着绿色的鱼鳍，展开后呈美丽的扇形。成群结队洄游时的样子就仿佛是刚长出茂盛枝叶的树木在漂流一样。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32065,
@@ -37437,7 +42232,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "泰坦硬甲蟹",
+      "desc_zh": "被红色的厚甲保护起来的蟹肉就有如云朵一样洁白柔软。总有人将一些不值钱的螃蟹炖煮成红色后伪装成这个品种进行贩卖。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32066,
@@ -37476,7 +42276,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "秘银箱",
+      "desc_zh": "受到以太流的影响，鳞片的金属质感变得更为深沉的鲀科鱼。渔夫也会将其作为放置贵重品的小袋子挂在腰上。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32067,
@@ -37515,7 +42320,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "雾须酒杯",
+      "desc_zh": "传说中大海盗雾须王曾将30瓶葡萄酒倒入了它的壳子里并一饮而尽。十几根触须舞动时的样子也能让人联想到雾须的武勇。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32068,
@@ -37554,7 +42364,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "帚状奇虾",
+      "desc_zh": "一边扭转着身体一边敏捷地游泳，靠着前方的两根触手捕食猎物的古代生物。有一说法称它是云海生物奇虾的祖先。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32069,
@@ -37593,7 +42408,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "火烈鳗",
+      "desc_zh": "有着像火焰一样体表图案的大型鯙科鱼。因为鱼身含有丰富的油脂，只要点火鱼身就会燃烧起来，因此在远洋航海中被视为贵重物资。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32070,
@@ -37632,7 +42452,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "喷射蝠鲼",
+      "desc_zh": "利用自身扁平的鱼身可以像滑翔一样高速游泳。有人认为鳃的一部分具有将以太流变换成推进力的结构。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32071,
@@ -37671,7 +42496,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "恶魔刺",
+      "desc_zh": "就如同其名恶魔的毒针一样，其背部针状的鱼鳍有着剧毒。在幻海流中自由遨游，凡是有鱼靠近便会用它的毒针享受追逐猎物的乐趣。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32072,
@@ -37710,7 +42540,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "美鲶",
+      "desc_zh": "用骨质化的硬鳞覆盖整个体表的鲶鱼科鱼类。同种族之间会相互撞击对方体侧，鳞片没有剥落的一方将享有领地的支配权。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32073,
@@ -37749,7 +42584,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "浮游翻车鱼",
+      "desc_zh": "将身体膨胀成圆形，随波逐流的一种翻车鱼。就连与同种的相遇都是任由天命，因此其繁殖力极低，被认为有灭绝的风险。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32085,
@@ -37788,7 +42628,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "神谕蟹",
+      "desc_zh": "在幻海流中出现的大型染血抛光蟹。其将猎物切碎后带回巢穴并堆积起来的习性，被人认为是在向人鱼献上供品。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32086,
@@ -37827,7 +42672,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "龙堡鲷鱼",
+      "desc_zh": "诞生于龙堡的山区，在前往海洋后还会回到诞生时的河流。经历过幻海流考验的个体体色更为艳红。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32087,
@@ -37866,7 +42716,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "余韵",
+      "desc_zh": "曾经有一位在绯汐海的小岛度过一生并留下了优秀诗歌的诗人。这位诗人深爱海洋，据说他的乐器得到了生命，如今伴随着诗歌的余韵在与浪声一起嬉戏着。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32088,
@@ -37905,7 +42760,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "锯齿蛤蜊",
+      "desc_zh": "栖息在库尔札斯的利齿蛤蜊进入海洋后进化出的品种。其锐利的牙状外壳连大鱼的骨头都能粉碎，实属来者不拒的暴食者。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32089,
@@ -37944,7 +42804,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幸福愿景",
+      "desc_zh": "遨游在幻海流中的祭司鱼。收集以太流的能量，从而使头部的诱饵发出了神圣的光芒，因此获得了至福指引的名字。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32090,
@@ -37983,7 +42848,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "歼灭者",
+      "desc_zh": "挥动肥厚且重量十足的双钳耀武扬威的螃蟹。其进食时仿佛要将猎物彻底抹杀掉的样子，就连幻海流中的生物都避之不及。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32091,
@@ -38022,7 +42892,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "血玉金枪鱼",
+      "desc_zh": "在凶猛的海流中锻炼出来的鱼身被人比喻是绯汐海的宝石。这种稀少的金枪鱼在鱼市的竞价中常常能叫出不输给宝石的价格。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32092,
@@ -38061,7 +42936,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "八鳍腔棘鱼",
+      "desc_zh": "有着古代鱼应有风度的腔棘鱼。加上背部的两片，全身共计八片鱼鳍，仿佛是利用自己产生的海流悠然地游在海里。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32093,
@@ -38100,7 +42980,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "石英锤头鲨",
+      "desc_zh": "左右涨起来的头部受到以太流的影响已经半水晶化，有着淡淡透明的美丽色彩。仔细观察时甚至能看到头部的神经系统。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32105,
@@ -38139,7 +43024,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "鱼酱罐",
+      "desc_zh": "体内拥有一种近似墨袋的器官，其中储存着威吓用的体液，而这种体液有着类似鱼酱的味道，十分好吃。沿岸的渔村常把这种鱼晒干后当做装鱼酱的器皿。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32106,
@@ -38178,7 +43068,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "海猎豹",
+      "desc_zh": "有着水灵灵的眼瞳以及锋利牙齿的大海猎人。其迅速追逐猎物时的情景被人比喻成有着相似图案的食肉兽穿梭于草原时的样子。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32107,
@@ -38217,7 +43112,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "罗斯利特贝",
+      "desc_zh": "虽然橙色厚实的肉质被人们广泛熟知，不过其外壳能分泌美丽珍珠质的事却鲜为人知。外壳作为螺钿工艺品的材料拥有很高的价值。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32108,
@@ -38256,7 +43156,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "利维幼鳗",
+      "desc_zh": "被人比喻做是水神幼鱼的大鳗鱼。罗斯利特湾内为了祈祷平安航海而使用这种鱼的事实还是对外洋的鱼人族保密比较好吧。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32109,
@@ -38295,7 +43200,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "珍珠爆弹",
+      "desc_zh": "从闪耀着珍珠色光辉的腹部凸出无数针头的气泡鱼。在穿过幻海流的浓厚以太后，会瞬间失去光辉。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32110,
@@ -38334,7 +43244,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "巨魔鱼",
+      "desc_zh": "喜好孤独且具有攻击性。会把头部的冠状器官像战扇一样使用，将靠近的任何生物都赶走。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32111,
@@ -38373,7 +43288,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "潘诺普忒斯",
+      "desc_zh": "运用圆盘状的鱼身回旋般游泳的一种鳐鱼，白色的斑点像是无数的眼球一样用来威吓敌人。渔夫们将其视为妖异的一种。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32112,
@@ -38412,7 +43332,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "金鞋底",
+      "desc_zh": "前去出外游玩的前乌尔达哈王不慎将凉鞋从船的甲板上甩进了海里，这种鱼被人视作这个凉鞋变化的。因为是拉拉菲尔族的尺寸，所以鞋底也是偏小。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32113,
@@ -38451,7 +43376,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "刀颚鱼",
+      "desc_zh": "为了食用岩场的贝壳而拥有了连岩石都能粉碎的坚硬牙齿以及喙状颚的大鱼。其牙齿中竟然检测到了特殊的钢铁成分，不用加工即可作为刀具使用。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32063,
@@ -38490,7 +43420,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幻光蝴蝶鱼",
+      "desc_zh": "受到高浓度以太的影响，体表半结晶化的珊瑚蝶。像是指引着幻海流一样，会游在幻海流的最前面。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32083,
@@ -38529,7 +43464,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幻光鳗",
+      "desc_zh": "受到高浓度以太的影响，体表半结晶化的鯙科鱼。像是指引着幻海流一样，会游在幻海流的最前面。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32103,
@@ -38568,7 +43508,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幻光鱼龙",
+      "desc_zh": "受到高浓度以太的影响，体表半结晶化的古代龙。像是指引着幻海流一样，会游在幻海流的最前面。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32074,
@@ -38607,7 +43552,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "哈弗古法",
+      "desc_zh": "长长的触手能将整艘船缠绕起来的巨大乌贼。被认为是栖息在破舰岛深处的怪物后代，不知是因为何种仇恨，对海都的人们有着很强的执念。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32094,
@@ -38646,7 +43596,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "海洋蟾蜍",
+      "desc_zh": "不论怎么看都是稀松平常的青蛙，可是却不怕海水，会在海边自在地遨游。被人怀疑是从田园郡附近逃出来的某种实验体。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 32114,
@@ -38685,7 +43640,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "盾齿龙",
+      "desc_zh": "名字诠释着它有一口平整的牙齿。会用牙齿翻起藏在海底的贝类进行捕食。因为会连贝壳一起咬碎，所以其所经之处都会有大量的碎片飘浮。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 31771,
@@ -38724,7 +43684,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "褪色球球",
+      "desc_zh": "褪色并皱起来的海藻。被人认为是莫古力在死后其绒球彷徨在云海时的样子。看起来有点像腌梅子。",
+      "record_zh": "湖泊",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 31770,
@@ -38763,7 +43728,12 @@ const FISH_INFO = [
       "zone_ja": "アジス・ラー",
       "zone_de": "Azys Lla",
       "zone_fr": "Azys Lla",
-      "zone_ko": "아지스 라"
+      "zone_ko": "아지스 라",
+      "name_zh": "点火鱼",
+      "desc_zh": "体内具有发光器官，会从导光板一样的鱼鳍中发出橙色的亮光，看上去就像是在水中摇摆的火光。",
+      "record_zh": "湖泊",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "魔大陆阿济兹拉"
     },
     {
       "id": 33316,
@@ -38802,7 +43772,12 @@ const FISH_INFO = [
       "zone_ja": "クリスタリウム",
       "zone_de": "Crystarium",
       "zone_fr": "Cristarium",
-      "zone_ko": "크리스타리움"
+      "zone_ko": "크리스타리움",
+      "name_zh": "三艺之星",
+      "desc_zh": "拥有着美丽群青色外表的海星。海星被水晶都的教育者当做教材用来教孩子们什么是星星，而这种海星则一直被用来比喻星星中最为明亮的那颗星。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "水晶都"
     },
     {
       "id": 33317,
@@ -38841,7 +43816,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "蟒斑盘丽鱼",
+      "desc_zh": "拥有斑纹模样的一种鱼，这种鱼的鱼皮也能用来加工成工艺品。据说曾有一位游末邦的绅士为了用鱼皮制作一身衣服，居然同时雇佣了50名渔夫来捕捞这种鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 33318,
@@ -38880,7 +43860,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "钢刀鱼",
+      "desc_zh": "有着钢铁色体表并能直立游动的鱼。在被捞出海面后鱼身会立刻变得坚硬，据说如果把这种鱼制成干货并进行打磨的话，其锋利程度堪比剃刀。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 33319,
@@ -38919,7 +43904,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "变影鱼",
+      "desc_zh": "将拟态能力磨炼到极致，甚至能将自身伪装成其他生物影子的一种大章鱼。它能够预测目标的行动并同步进行拟态，由此可见这种章鱼拥有着惊人的观察力。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 33320,
@@ -38958,7 +43948,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "拿巴示锯",
+      "desc_zh": "尖锐的背鳍常被人们用来加工成武器。据说拿巴示艾兰国军徽章的设计图案上就有这种鱼勇猛的身影。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 33321,
@@ -38997,7 +43992,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "达穆伦樱桃鲱鱼",
+      "desc_zh": "达穆伦巡礼教会附近有一种能开出十分美丽花朵的树木，相传这种鱼便是其果实所化。每当鱼卵孵化的时节来临，一群群幼鱼在水中游弋的样子就仿佛花瓣飞舞一样。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 33322,
@@ -39036,7 +44036,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "顶天眼",
+      "desc_zh": "朝上方凸出的圆圆的眼球十分显眼。自古就被孚布特宫廷当做观赏鱼饲养，同时也被认为是从不外传的品种。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 33323,
@@ -39075,7 +44080,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "底暗鱼",
+      "desc_zh": "喜好栖息于结誓洞窟中黑暗的水塘深处的一种鱼。鳞片下的眼球已经退化，游动时的样子仿佛是在四处彷徨。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 33324,
@@ -39114,7 +44124,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "金色皮皮拉鱼",
+      "desc_zh": "与小型种相比，该种鱼类具有更强的麻痹性毒素。能够迅速接近并咬住猎物，等到猎物在毒素的作用下迅速失去活力后吃掉，属于以速度制胜的猎手。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 33325,
@@ -39153,7 +44168,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "奸隐鱼",
+      "desc_zh": "就如同它名字的含义一样，这种鱼类善于利用自己扁平的鱼身躲藏在狭小的岩缝或海藻的空隙之中生存。鱼身越是扁平纤薄的个体在种群中的地位就越高。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 33326,
@@ -39192,7 +44212,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "绒毛海神虾",
+      "desc_zh": "被冠以流传在黑风海近海传说中的海神之名的巨大海虾。拥有着非常发达的以太感知能力，在紧急时会带领周围的同伴一起游走。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 33219,
@@ -39231,7 +44256,12 @@ const FISH_INFO = [
       "zone_ja": "低地ドラヴァニア",
       "zone_de": "Dravanisches Hinterland",
       "zone_fr": "Arrière-pays dravanien",
-      "zone_ko": "저지 드라바니아"
+      "zone_ko": "저지 드라바니아",
+      "name_zh": "龙堡扇贝",
+      "desc_zh": "可食用部分很少，并且外壳的颜色也不好看，因此不适合食用或用来当做装饰。但外壳经过烧制磨粉后就变成了优质的炼金素材，有着广泛的用途。",
+      "record_zh": "河川",
+      "region_zh": "龙堡",
+      "zone_zh": "龙堡内陆低地"
     },
     {
       "id": 33220,
@@ -39270,7 +44300,12 @@ const FISH_INFO = [
       "zone_ja": "アバラシア雲海",
       "zone_de": "Abalathisches Wolkenmeer",
       "zone_fr": "L'Écume des cieux d'Abalathia",
-      "zone_ko": "아발라시아 구름바다"
+      "zone_ko": "아발라시아 구름바다",
+      "name_zh": "云海海带",
+      "desc_zh": "叶片中有着可以储水的海绵层，因此在被打捞后还能挤出大量水分。除此之外叶片中还具有天然的杀菌成分，能够净化吸收的水分再排出。",
+      "record_zh": "河川",
+      "region_zh": "阿巴拉提亚",
+      "zone_zh": "阿巴拉提亚云海"
     },
     {
       "id": 33221,
@@ -39309,7 +44344,12 @@ const FISH_INFO = [
       "zone_ja": "ギラバニア辺境地帯",
       "zone_de": "Abanisches Grenzland",
       "zone_fr": "Les Marges",
-      "zone_ko": "기라바니아 변방지대"
+      "zone_ko": "기라바니아 변방지대",
+      "name_zh": "猩红蛙",
+      "desc_zh": "通过摄取具有毒性的蜱螨，使得自身的分泌液中含有了微弱的毒性。抽取出的麻痹毒素十分便于制作镇痛剂，因此在战场也得到了广泛的应用。",
+      "record_zh": "河川",
+      "region_zh": "基拉巴尼亚",
+      "zone_zh": "基拉巴尼亚边区"
     },
     {
       "id": 33222,
@@ -39348,7 +44388,12 @@ const FISH_INFO = [
       "zone_ja": "ヤンサ",
       "zone_de": "Yanxia",
       "zone_fr": "Yanxia",
-      "zone_ko": "얀샤"
+      "zone_ko": "얀샤",
+      "name_zh": "白蜃蛤蜊",
+      "desc_zh": "在东方地区的传说中，这种美丽的双壳贝会从水中升腾雾气，折射出海市蜃楼。人们常用金箔点缀其内侧当做香盒使用。 ",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "延夏"
     },
     {
       "id": 33223,
@@ -39387,7 +44432,12 @@ const FISH_INFO = [
       "zone_ja": "アジムステップ",
       "zone_de": "Azim-Steppe",
       "zone_fr": "Steppe d'Azim",
-      "zone_ko": "아짐 대초원"
+      "zone_ko": "아짐 대초원",
+      "name_zh": "熏香鱼",
+      "desc_zh": "喜好栖息于香草茂盛的河岸。因其经常食用香草，使得肉质十分柔软，烹饪时即便不使用香辛料也会散发出很强烈的香味。",
+      "record_zh": "河川",
+      "region_zh": "奥萨德",
+      "zone_zh": "太阳神草原"
     },
     {
       "id": 33239,
@@ -39426,7 +44476,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "利斯塔克鲨",
+      "desc_zh": "一种古代鲨鱼，会像甩动鬣毛一样利用鱼背上形似细长羽毛般的鳞片来游动。在始源湖中生活了很久，被人们称为贤岛之友。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 33240,
@@ -39465,7 +44520,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "自走鱼偶",
+      "desc_zh": "有着金属制鳞片的机械鱼。原本是矮人族为了采集水下资源而开发出来的，不过却因为失控游到了海里，再也没有回去。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 33241,
@@ -39504,7 +44564,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "惊喜蛋",
+      "desc_zh": "率领着沙卵们在热砂中迅猛前进的沙海之主。剥掉外壳后只会剩下黑色煤渣随风飘散，至于那诡异瞳孔的主人是谁就不得而知了。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 33242,
@@ -39543,7 +44608,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "镜中蝶",
+      "desc_zh": "拥有优美的鱼鳍，因此在妖灵语中被称为镜中之蝶。据说这是一名因为不愿与上一任妖灵王离别的仙子族化身而成的。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 33243,
@@ -39582,7 +44652,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "隆卡的大水蛇？",
+      "desc_zh": "据说其真正的样子宛如巨龙一般。既然如此，那这副可爱圆滚滚的样子，是否在暗示着水蛇大人将再次降临于森林中呢……",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 33244,
@@ -39621,7 +44696,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "长吻帆蜥鱼",
+      "desc_zh": "被人认为是深海的水流获得了生命变化而成的神秘鱼类。鱼身乃至骨骼内部都能储存大量的海水，以便在深海调节自身的浮力。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 36385,
@@ -39660,7 +44740,12 @@ const FISH_INFO = [
       "zone_ja": "オールド・シャーレアン",
       "zone_de": "Alt-Sharlayan",
       "zone_fr": "Vieille Sharlayan",
-      "zone_ko": "올드 샬레이안"
+      "zone_ko": "올드 샬레이안",
+      "name_zh": "海扇蛤",
+      "desc_zh": "北洋地区较为常见的一种愿贝。萨雷安人一般不使用俗名，而是多用“海扇蛤”这个学名来称呼这种愿贝。海扇一词取自贝壳表面的放射状凸起，命名的学者认为这个形状和扇子非常相似。",
+      "record_zh": "海岸",
+      "region_zh": "北洋地域",
+      "zone_zh": "旧萨雷安"
     },
     {
       "id": 36386,
@@ -39699,7 +44784,12 @@ const FISH_INFO = [
       "zone_ja": "オールド・シャーレアン",
       "zone_de": "Alt-Sharlayan",
       "zone_fr": "Vieille Sharlayan",
-      "zone_ko": "올드 샬레이안"
+      "zone_ko": "올드 샬레이안",
+      "name_zh": "北洋鲱",
+      "desc_zh": "萨雷安的美食家们最愉快的事，就是发现用醋精心腌渍过的北洋鲱出现在餐盘里。萨雷安的美食家最害怕的事，就是发现嘴里的面包是混着北洋鲱鱼粉的贤人面包。",
+      "record_zh": "海岸",
+      "region_zh": "北洋地域",
+      "zone_zh": "旧萨雷安"
     },
     {
       "id": 36387,
@@ -39738,7 +44828,12 @@ const FISH_INFO = [
       "zone_ja": "オールド・シャーレアン",
       "zone_de": "Alt-Sharlayan",
       "zone_fr": "Vieille Sharlayan",
-      "zone_ko": "올드 샬레이안"
+      "zone_ko": "올드 샬레이안",
+      "name_zh": "狗脸鲀",
+      "desc_zh": "狗脸鲀圆圆的脸上时刻带着一种惹人怜爱的表情，让人想起小海豹或者幼犬。然而它们本身绝非如此可爱的动物，狗脸鲀除了毒腺以外，内脏和肌肉也都含有极强毒性。几乎没有任何已知的猎食动物以狗脸鲀为食。",
+      "record_zh": "海岸",
+      "region_zh": "北洋地域",
+      "zone_zh": "旧萨雷安"
     },
     {
       "id": 36388,
@@ -39777,7 +44872,12 @@ const FISH_INFO = [
       "zone_ja": "オールド・シャーレアン",
       "zone_de": "Alt-Sharlayan",
       "zone_fr": "Vieille Sharlayan",
-      "zone_ko": "올드 샬레이안"
+      "zone_ko": "올드 샬레이안",
+      "name_zh": "钴铁光鳃鱼",
+      "desc_zh": "钴铁光鳃鱼有着十分醒目美丽的体色。它的鱼身透着钴铁般的优雅蓝色光芒，据说这种光芒源于水中的以太流，近似幻海流的环境极大地影响了钴铁光鳃鱼的体色。",
+      "record_zh": "海岸",
+      "region_zh": "北洋地域",
+      "zone_zh": "旧萨雷安"
     },
     {
       "id": 36389,
@@ -39816,7 +44916,12 @@ const FISH_INFO = [
       "zone_ja": "オールド・シャーレアン",
       "zone_de": "Alt-Sharlayan",
       "zone_fr": "Vieille Sharlayan",
-      "zone_ko": "올드 샬레이안"
+      "zone_ko": "올드 샬레이안",
+      "name_zh": "吉他鱼",
+      "desc_zh": "长长的鱼尾与菱形的鱼身结合在一起，很难有人否认这种鱼和吉他的相似性。尽管吉他鱼在本质上属于鳐鱼的一种，但吉他爱好者们战胜了那些不解风情的人，为吉他鱼赢得了现在的名字。",
+      "record_zh": "海岸",
+      "region_zh": "北洋地域",
+      "zone_zh": "旧萨雷安"
     },
     {
       "id": 36390,
@@ -39855,7 +44960,12 @@ const FISH_INFO = [
       "zone_ja": "オールド・シャーレアン",
       "zone_de": "Alt-Sharlayan",
       "zone_fr": "Vieille Sharlayan",
-      "zone_ko": "올드 샬레이안"
+      "zone_ko": "올드 샬레이안",
+      "name_zh": "螯虾",
+      "desc_zh": "螯虾的栖息地广泛地分布在世界各地，你在很多地方的餐桌上都能发现它的踪影。在夏季的饮食荒漠萨雷安，人们会把螯虾扔进盐水中煮熟，取出后直接用手剥着吃。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "旧萨雷安"
     },
     {
       "id": 36392,
@@ -39894,7 +45004,12 @@ const FISH_INFO = [
       "zone_ja": "オールド・シャーレアン",
       "zone_de": "Alt-Sharlayan",
       "zone_fr": "Vieille Sharlayan",
-      "zone_ko": "올드 샬레이안"
+      "zone_ko": "올드 샬레이안",
+      "name_zh": "眼点丽鱼",
+      "desc_zh": "眼点丽鱼是很多种被称为“孔雀鲈”的鱼中的一种，体表有着丰富的花纹。由于垂钓眼点丽鱼正符合萨雷安钓鱼人一边思考一边垂钓的需求，这种鱼在萨雷安垂钓者中人气颇高。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "旧萨雷安"
     },
     {
       "id": 36393,
@@ -39933,7 +45048,12 @@ const FISH_INFO = [
       "zone_ja": "オールド・シャーレアン",
       "zone_de": "Alt-Sharlayan",
       "zone_fr": "Vieille Sharlayan",
-      "zone_ko": "올드 샬레이안"
+      "zone_ko": "올드 샬레이안",
+      "name_zh": "大学究",
+      "desc_zh": "命名者认为这种鱼额头处的鼓包就好像求知欲旺盛的研究者们的脑袋，它顶不住这个沉重脑袋游泳时摇摇晃晃的样子，又和通宵之后意识不清的研究员蹒跚而行的样子一模一样，所以他们促狭地叫这种鱼大学究。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "旧萨雷安"
     },
     {
       "id": 36394,
@@ -39972,7 +45092,12 @@ const FISH_INFO = [
       "zone_ja": "オールド・シャーレアン",
       "zone_de": "Alt-Sharlayan",
       "zone_fr": "Vieille Sharlayan",
-      "zone_ko": "올드 샬레이안"
+      "zone_ko": "올드 샬레이안",
+      "name_zh": "剑脊锯盖鱼",
+      "desc_zh": "剑脊锯盖鱼的鱼身尖锐得像是一把利剑，这种身形给了它们极大的优势。它能以极快的速度在水中移动，往返于河口的半海水水域与上游的淡水水域之间，捕食各种小鱼与甲壳类。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "旧萨雷安"
     },
     {
       "id": 36395,
@@ -40011,7 +45136,12 @@ const FISH_INFO = [
       "zone_ja": "オールド・シャーレアン",
       "zone_de": "Alt-Sharlayan",
       "zone_fr": "Vieille Sharlayan",
-      "zone_ko": "올드 샬레이안"
+      "zone_ko": "올드 샬레이안",
+      "name_zh": "千虑鱼",
+      "desc_zh": "千虑鱼的主要特征是其菱形的鱼身及纤薄的鱼鳍。它们是一种十分胆小的鱼，总是躲藏在泉水的角落里。据说是魔法大学的学生们从千虑鱼身上看到了自己，于是给了沉思泉中的小鱼现在的名字。",
+      "record_zh": "湖泊",
+      "region_zh": "北洋地域",
+      "zone_zh": "旧萨雷安"
     },
     {
       "id": 36396,
@@ -40050,7 +45180,12 @@ const FISH_INFO = [
       "zone_ja": "オールド・シャーレアン",
       "zone_de": "Alt-Sharlayan",
       "zone_fr": "Vieille Sharlayan",
-      "zone_ko": "올드 샬레이안"
+      "zone_ko": "올드 샬레이안",
+      "name_zh": "涌潮大丽花",
+      "desc_zh": "看起来像是花瓣的部分其实是无数的触手，人们看这种珊瑚虫在水中摇曳的身姿宛如一朵盛放的大丽花，便给了它现在的名字。其实它并不会像花朵一样扎根，涌潮大丽花一般会随着水流在水底滚动，前往食物更丰富的水域。",
+      "record_zh": "湖泊",
+      "region_zh": "北洋地域",
+      "zone_zh": "旧萨雷安"
     },
     {
       "id": 36397,
@@ -40089,7 +45224,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "子代蝴蝶鱼",
+      "desc_zh": "蝴蝶鱼最早是在龙堡的萨雷安殖民地时代培养出来的品种。原种随着大撤退被带回本国后，萨雷安人又挑选了其中最为美丽的个体继续培育，由此有了这种子代蝴蝶鱼。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 36398,
@@ -40128,7 +45268,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "鲴鱼",
+      "desc_zh": "鲴鱼是鲤鱼中环境适应性极强的一个品种。为了测试人工环境的各项数据是否符合这种鱼的生存条件，研究者将鲴鱼放生到了迷津的所有水体中进行观察研究。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 36399,
@@ -40167,7 +45312,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "水面鳉",
+      "desc_zh": "对于温度变化和污染都极其敏感的一种小型鱼。它们被放生到一号天球口附近，这里的水主要由地下水与迷津的循环水构成，水面鳉就以栖息在这种水体里的害虫卵以及各种外来污染物杂质等为食。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 36400,
@@ -40206,7 +45356,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "小方砖丽鱼",
+      "desc_zh": "小方砖丽鱼是很多种统称为“孔雀鲈”的鱼中的一种，主要特征是其鱼身上的黑白条纹。萨雷安的研究者们在迷津的人工环境中培养小方砖丽鱼，以研究为何它们在不同的栖息地会生出颜色和花纹完全不同的个体。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 35604,
@@ -40245,7 +45400,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "特级以太虱",
+      "desc_zh": "通身呈绿色，仿佛覆盖了一层苔藓的淡水生甲壳类。特级以太虱能直接从水中提取生息所需的以太，因此被广泛应用于测定环境中的以太含量。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 36402,
@@ -40284,7 +45444,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "宽身锯盖鱼",
+      "desc_zh": "宽身锯盖鱼是一种在人工环境中培育诞生的新品种。萨雷安人将栖息在地面上的锯盖鱼带到地下设施中繁殖促使了这种变化的发生，也由此证明了环境变化确实会对生物的生态变化产生影响。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 36403,
@@ -40323,7 +45488,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "虹鳞鲮脂鲤",
+      "desc_zh": "带着微光的橙色斑纹尾鳍对于一条淡水鱼来说恐怕太过显眼了，不过这种醒目对于负责观察它们的生物学家来说却是个好消息。长着一嘴锯齿状牙齿的虹鳞鲮脂鲤主要以苔藓和微生物为食，它被放生在迷津各处用于维持人工环境的平衡。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 36404,
@@ -40362,7 +45532,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "中丽鱼",
+      "desc_zh": "在一般情况下体表没有任何花纹，即使是专业的研究者也很难区分中丽鱼和它的近亲。幸运的是，这种鱼一旦受到刺激，鱼身上就会浮现出那条标志性的黑色条纹，可以用来鉴别鱼的品种。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 36405,
@@ -40401,7 +45576,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "绿鳃鲑",
+      "desc_zh": "原本是大海中的洄游鱼，在迷津进行繁育之后诞生了现在这种苔藓一般体色的品种。萨雷安人通过研究将这种洄游鱼圈养在了特定的范围内，希望能将它培养成一种合格的肉用鱼。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 36407,
@@ -40440,7 +45620,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "长嘴鱲",
+      "desc_zh": "长嘴鱲丰满的鱼身很容易让你误以为它是鲑科的鱼类，但实际上它是一种鲤鱼，现在的样子是萨雷安人多年的品种选别之后形成的结果。在产卵期，长嘴鱲浑身的蓝色鳞片都会变成鲜红色。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 36408,
@@ -40479,7 +45664,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "红弓鳍鱼",
+      "desc_zh": "红弓鳍鱼是弓鳍鱼这种古代鱼经过人工繁育之后诞生的新品种。在研究环境下，个体突变不再像野外那样频繁。红弓鳍鱼鱼身呈红褐色，这种不显眼的保护色能让它在树根或腐木附近隐藏身形。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 36409,
@@ -40518,7 +45708,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "贪食沼虾",
+      "desc_zh": "在拥有长钳子的同类中最接近原种的一种沼虾。原产地在近东地区，但由于种种原因，当地的原生种群正在减少。研究员为了进行繁育贪食沼虾的实验，而培养了迷津自己的种群。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 36410,
@@ -40557,7 +45752,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "吹箭鱼",
+      "desc_zh": "吹箭鱼形状独特的尖锐吻部能够向水面上喷射水柱，狩猎在水面上方飞行的昆虫。由于吹箭鱼攻击的准头实在太好，有学者怀疑这种鱼实际上能从水中观测到水面上的以太波动，并根据以太波动发射水柱。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 36411,
@@ -40596,7 +45796,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "玄铁刀背鱼",
+      "desc_zh": "玄铁刀背鱼的一大特征就是那宛如玄铁钢刀刃般漆黑的鱼身。在这种鱼的原产地，人们认为每一条玄铁刀背鱼都是由小偷的刀幻化而来的，但在迷津这样的人工环境里，人人都知道传说只是无稽之谈。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 36412,
@@ -40635,7 +45840,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "以太螯虾",
+      "desc_zh": "于迷津重现的一种螯虾的异色亚种。人们一般认为整个萨雷安的地壳及迷津的地下环境中复杂的以太流对螯虾的外壳色素造成了很大的影响，因此才导致了这种有着美丽蓝色外壳的螯虾诞生。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 36414,
@@ -40674,7 +45884,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "迷津罗非鱼",
+      "desc_zh": "迷津罗非鱼是一种主要栖息在淡水中，但对海水以及受到严重污染的水质也有一定耐受性的鱼类。迷津的研究设施会根据这种鱼的繁殖情况来维护循环水的水质。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 36415,
@@ -40713,7 +45928,12 @@ const FISH_INFO = [
       "zone_ja": "ラザハン",
       "zone_de": "Radz-at-Han",
       "zone_fr": "Radz-at-Han",
-      "zone_ko": "라자한"
+      "zone_ko": "라자한",
+      "name_zh": "象魔鼻鱼",
+      "desc_zh": "这种鱼由于其发达的吻部而广受萨维奈岛的象魔族族人喜爱。在当地传说中，有一条鱼爱上了一位悌阳象族的少女，为了能与她相配而靠自己的意志力长出了长鼻子，现代的象魔鼻鱼都是那条鱼的后代。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "拉札罕"
     },
     {
       "id": 36417,
@@ -40752,7 +45972,12 @@ const FISH_INFO = [
       "zone_ja": "ラザハン",
       "zone_de": "Radz-at-Han",
       "zone_fr": "Radz-at-Han",
-      "zone_ko": "라자한"
+      "zone_ko": "라자한",
+      "name_zh": "樱使鳟",
+      "desc_zh": "在云使宫的前庭畅游自如的银色淡水鱼。这种鱼的肉含有大量的脂肪，因此而美味异常。使用大量香辛料烹煮的樱使鳟是知名的拉札罕宫廷美食。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "拉札罕"
     },
     {
       "id": 36418,
@@ -40791,7 +46016,12 @@ const FISH_INFO = [
       "zone_ja": "ラザハン",
       "zone_de": "Radz-at-Han",
       "zone_fr": "Radz-at-Han",
-      "zone_ko": "라자한"
+      "zone_ko": "라자한",
+      "name_zh": "长耳太阳鱼",
+      "desc_zh": "长耳太阳鱼的主要特征就是生在主鳃盖骨后缘的耳状凸起。这块耳状凸起实质上也是一种鳃，属于长耳太阳鱼呼吸系统的一部分。因此也会受到鱼本体运动的影响，鱼游得越快这个耳状凸起也动得越快。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "拉札罕"
     },
     {
       "id": 36419,
@@ -40830,7 +46060,12 @@ const FISH_INFO = [
       "zone_ja": "ラザハン",
       "zone_de": "Radz-at-Han",
       "zone_fr": "Radz-at-Han",
-      "zone_ko": "라자한"
+      "zone_ko": "라자한",
+      "name_zh": "银脂鲤",
+      "desc_zh": "美丽璀璨的银脂鲤自古以来就是拉札罕最为尊贵的瑰宝。拉札罕严禁任何人偷猎银脂鲤，只有总督一族的族人才能获得垂钓捕捞这种鱼的许可。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "拉札罕"
     },
     {
       "id": 36420,
@@ -40869,7 +46104,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "萨维奈虾虎",
+      "desc_zh": "在萨维奈岛南岸各个水域均有生息的小型海水鱼。萨维奈虾虎的领地遍布于珊瑚礁与水面之间，被当地的渔民亲切地称为萨维奈岛的特产。",
+      "record_zh": "海岸",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36421,
@@ -40908,7 +46148,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "船鳎",
+      "desc_zh": "船鳎的名字来自大陆移民，他们当时看到这种从没见过的鱼时感到十分惊讶。船鳎沿着浅滩巡游，追逐觅食小鱼时，从海面上看过去的影子就仿佛是一艘小船。",
+      "record_zh": "海岸",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36422,
@@ -40947,7 +46192,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "玫瑰蟹",
+      "desc_zh": "玫瑰蟹的名字来自于它极具特点的玫瑰色外壳。不过，必须注意的是“花朵虽美，小心有刺”。玫瑰蟹不止美得像是一丛绽放的玫瑰，还含有剧毒，轻易触碰不得。",
+      "record_zh": "海岸",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36423,
@@ -40986,7 +46236,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "豹纹石斑鱼",
+      "desc_zh": "全身遍布着与某种肉食性野兽十分相似的斑纹。据说它之所以进化出这种斑点是为了能迷惑捕猎者，让天敌无法判断眼球及视野的位置，以此增加存活率。",
+      "record_zh": "海岸",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36425,
@@ -41025,7 +46280,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "婚宴娟纱",
+      "desc_zh": "婚宴娟纱是一种颜色丰富多彩，斑纹种类美妙多样的鱼。萨维奈人认为它们和本地出产的多色绢布非常相似。按照当地习俗，预备结婚的恋人会专门捕一条婚宴娟纱。新娘将按照新郎捉来的鱼身上的花纹织绢布，并且在婚宴当天穿在身上。",
+      "record_zh": "海岸",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36426,
@@ -41064,7 +46324,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "暗影沙丁鱼",
+      "desc_zh": "暗影沙丁鱼主要栖息在深海中，捕猎时则会向上前往中水深区域。它们利用体色隐藏身形，随后故意上翻肚皮，以这种不可思议的姿势挥舞鱼鳍吸引毫无戒心的猎物落入陷阱。",
+      "record_zh": "海岸",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36427,
@@ -41103,7 +46368,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "帕克夏鱼",
+      "desc_zh": "帕克夏鱼其实是一种凶猛的大型沙丁鱼。它们君临于萨维奈岛南岸水域生态系统的顶端，因为其极强的领地意识而被冠上了悌阳象族传说中的王的名字。",
+      "record_zh": "海岸",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 35605,
@@ -41142,7 +46412,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "雷咏隆头鱼",
+      "desc_zh": "不慎触碰雷咏隆头鱼就好像不慎触电一样，瞬间的刺痛过后会是一阵阵的麻痹，人们因此选用了“雷”这个字为它命名。其实这种麻痹感是由雷咏隆头鱼周身的以太乱流带来的，这种鱼聚集的数量越多，引起的以太乱流就越大。",
+      "record_zh": "海岸",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36430,
@@ -41181,7 +46456,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "黄金尖吻鲈",
+      "desc_zh": "代米尔遗烈乡的炼金术士们通过某种高超的技巧改造了这种鱼，使它们得到了现在的金黄色鳞片。由于炼金术士们最初的目标是把鳞片变成金币，所以你偶尔也能在鳞片上看到文字或者人头侧像一般的纹路。",
+      "record_zh": "海岸",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36431,
@@ -41220,7 +46500,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "卡嘉雅落选者",
+      "desc_zh": "在采石场的水塘里一圈一圈转个没完，游泳时仿佛是在翩翩起舞一样的鱼。人们认为这些鱼也许是那些没能前往舞者的圣地卡嘉雅舞台表演的人化身而成的。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36432,
@@ -41259,7 +46544,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "魔象蛙",
+      "desc_zh": "正合适在萨维奈岛湿润的环境中生存的巨型蛙类动物。当地传说中，一位悌阳象族的炼金术士触犯了某种禁忌之后变成了这种样子，所以它的子子孙孙才会有着大象般巨大的体型。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36434,
@@ -41298,7 +46588,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "蓝鳃太阳鱼",
+      "desc_zh": "进献给萨维奈总督的外来物种。由于其过于强大的繁殖能力，曾经在许多国家造成了外来物种入侵。然而不知道是否是这种鱼和萨维奈的水质不合，只有极少的几处水域中才能发现它们的踪迹。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36435,
@@ -41337,7 +46632,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "青铜皮皮拉鱼",
+      "desc_zh": "这种皮皮拉鱼尖锐的牙齿甚至能够碾碎岩石。确切地说，正是因为它们碾碎岩石吸收了其中的矿物质，才使得它们的鱼身呈现如今的体色。青铜皮皮拉鱼因为惊人的碎石能力被采石场的技师们奉为了守护神。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36436,
@@ -41376,7 +46676,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "绿剑尾鱼",
+      "desc_zh": "广泛生息在萨维奈岛内陆地区各个水域之中，这种鱼由于其斑斓美妙的颜色而受到岛民们的喜爱。研究发现，绿剑尾鱼的生命形式非常特殊，除了生来就是雄性的鱼以外，约一半的雌性绿剑尾鱼会在成长途中改变自己的性别成为雄鱼。",
+      "record_zh": "河川",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36438,
@@ -41415,7 +46720,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "饮乳鱼",
+      "desc_zh": "在乳河中长大因而得到了饮乳鱼这个名字的大型淡水鱼。以其大张着嘴一边喝着乳河水一边游泳的姿态而广为人知。",
+      "record_zh": "河川",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36439,
@@ -41454,7 +46764,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "塔门守卫",
+      "desc_zh": "这种鱼因为其可怖的外貌而被视为了塔门的守卫者。它在塔门前的水池中往返巡逻，时刻警醒，绝不放过任何一个想要通过水路潜入拉札罕的可疑人物。",
+      "record_zh": "河川",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36440,
@@ -41493,7 +46808,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "红鼓鱼",
+      "desc_zh": "栖息在塔门水域的大型鱼。由于其肉质紧密、口感柔和，红鼓鱼作为肉用鱼广受喜爱，加之恰好栖息地靠近拉札罕的市场，可谓是拉札罕市民们餐桌上的常客。",
+      "record_zh": "河川",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36441,
@@ -41532,7 +46852,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "矿炉飞鱼",
+      "desc_zh": "这种鱼的鱼鳍红得宛如熊熊燃烧的火焰。传说中，矿炉飞鱼是一块不甘于融化在炼金炉中的钢铁，它带着炉中的烈火逃出遗烈乡落入了河中，由此获得生命化作了一条自由的鱼。",
+      "record_zh": "河川",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36442,
@@ -41571,7 +46896,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "长吻脂鲤",
+      "desc_zh": "正如它的名字所提到的那样，这种鱼的主要特征就是其长而突出的吻部。长吻脂鲤能在河水中以相当高的速度游走，前一秒还在悠然游泳的猎物，下一秒就已经在长吻脂鲤的肚子里了。",
+      "record_zh": "河川",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36443,
@@ -41610,7 +46940,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "拉札巴里克鱼",
+      "desc_zh": "这种鱼的体色艳丽多彩，在水中游动时经常被误认为是散落河底的宝石。由于这种美丽，拉札巴里克鱼在许多国家都能卖出高价，因此密林的居民不得不日夜保持警惕，避免这种鱼被恶人偷猎。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36444,
@@ -41649,7 +46984,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "半月斗鱼",
+      "desc_zh": "半月斗鱼作为一种观赏鱼广受拉札罕的富裕阶级喜爱。艳丽的半月形尾鳍正是这种鱼最主要的看点之一，据说半月斗鱼原本是浅蓝与红色构成的尾鳍在月光之下还会改变颜色，愈发赏心悦目。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36446,
@@ -41688,7 +47028,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "香蕉鳗鱼",
+      "desc_zh": "香蕉鳗鱼的鱼身呈黄色，略带黑色斑点，简直跟香蕉这种水果一模一样。直到香蕉鳗鱼张开大嘴之前，那些上当受骗的猎物都很难分辨什么是落进水里的香蕉，什么又不是。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36447,
@@ -41727,7 +47072,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "小桓娑鱼",
+      "desc_zh": "脑袋是金色，身体带斑纹，腹部沾有绿色的苔藓。不止它的体色和浑圆体型与桓娑鸟如出一辙，小桓娑鱼拼命挥舞着鱼鳍游动的笨拙样子都和桓娑鸟一模一样。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36448,
@@ -41766,7 +47116,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "花角鱼",
+      "desc_zh": "这种鱼在幼年时期看起来和普通的鱼没什么不同，但随着年龄增大，花角鱼头部的鼓包会越来越大。在当地居民看来，脑袋上的包越大，就说明摩耶幻泉给了这条鱼更多的灵力，灵力越强就越吉利。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36449,
@@ -41805,7 +47160,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "萨维奈鳄",
+      "desc_zh": "萨维奈鳄的表皮呈草绿，略带一些暗绿。这种完美的保护色使猎物直到被拖下水之前都完全意识不到它们的存在。根据传言，正是由于这种鳄鱼的泛滥，迫使僧侣们放弃了摩耶幻泉寻找更安全的地点修行。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36450,
@@ -41844,7 +47204,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "火纹虾虎",
+      "desc_zh": "一种小型鱼，喜爱栖息在砂砾较多的海底或珊瑚礁附近的水域。它们鲜红的鱼身乍一看就像是在海中摇曳的小小灯火，大量火纹虾虎能把珊瑚礁装饰得宛如一个精致的海底烛台。",
+      "record_zh": "近海",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36451,
@@ -41883,7 +47248,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "汃汃呀鱼",
+      "desc_zh": "汃汃呀鱼的鱼身呈黄色，带有种子似的黑斑纹，乍一看无论形状和颜色都很像一种当地的水果，据说当地语言里那种水果的名字也是同样的发音，更让人惊讶的是去除毒素并晒干之后连口感都很与那种水果的果干十分接近。用这种鱼制成的鱼干是一种广受当地人喜爱的甜食。",
+      "record_zh": "近海",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36452,
@@ -41922,7 +47292,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "纳茹奈章鱼",
+      "desc_zh": "主要栖息在纳茹奈岛附近的大章鱼。据说这种章鱼有极强的领地意识，讨厌任何生物在它的地盘上滋事，在纳茹奈岛附近一个不当心就会被它喷上一脸墨水。",
+      "record_zh": "近海",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36453,
@@ -41961,7 +47336,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "雄鸡鱼",
+      "desc_zh": "这种鱼有7根细长的背鳍，在水中宛如雄鸡的鸡冠，因而得名雄鸡鱼。雄鸡鱼是一种体型较大，且有较强好胜心的鱼，时常用它的长背鳍挑衅渔民，还会和渔船竞速。",
+      "record_zh": "近海",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36454,
@@ -42000,7 +47380,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "矛齿鲸",
+      "desc_zh": "矛齿鲸并不是鱼，而是一种有着长枪般牙齿的海兽。它的外观虽然像是蛇或者其他有细长鱼体的海洋动物，但其实本身的器官属性等还是更接近陆地上的动物，因此矛齿鲸并不能长时间地潜水，只能生活在浅海中。",
+      "record_zh": "近海",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 35606,
@@ -42039,7 +47424,12 @@ const FISH_INFO = [
       "zone_ja": "ガレマルド",
       "zone_de": "Garlemald",
       "zone_fr": "Garlemald",
-      "zone_ko": "갈레말드"
+      "zone_ko": "갈레말드",
+      "name_zh": "加雷马蛤蜊",
+      "desc_zh": "加雷马当地人食用这种蛤蜊时一般会打开外壳，取出小块的肉炖成高汤。蛤蜊壳上的生长线会受到不同气候的影响呈现出不同的状态，可用于研究加雷马地区的环境变化。",
+      "record_zh": "河川",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "加雷马"
     },
     {
       "id": 36456,
@@ -42078,7 +47468,12 @@ const FISH_INFO = [
       "zone_ja": "ガレマルド",
       "zone_de": "Garlemald",
       "zone_fr": "Garlemald",
-      "zone_ko": "갈레말드"
+      "zone_ko": "갈레말드",
+      "name_zh": "艾布拉纳鳟",
+      "desc_zh": "耐寒能力极强的大型鱼，面对艾布拉纳冰原的低温也能活动自如。丰富的脂肪为它带来了极其优秀的口感，也颇有一些人喜欢生吃这种鱼。",
+      "record_zh": "河川",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "加雷马"
     },
     {
       "id": 36457,
@@ -42117,7 +47512,12 @@ const FISH_INFO = [
       "zone_ja": "ガレマルド",
       "zone_de": "Garlemald",
       "zone_fr": "Garlemald",
-      "zone_ko": "갈레말드"
+      "zone_ko": "갈레말드",
+      "name_zh": "小魂灵",
+      "desc_zh": "属于软体动物的一种，性格安静悄无声息。因此加雷马人并不像艾欧泽亚人那样把它们比作战神或者小仙女，加雷马人觉得这种鱼看起来更像是在水中彷徨的逝者灵魂。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "加雷马"
     },
     {
       "id": 36458,
@@ -42156,7 +47556,12 @@ const FISH_INFO = [
       "zone_ja": "ガレマルド",
       "zone_de": "Garlemald",
       "zone_fr": "Garlemald",
-      "zone_ko": "갈레말드"
+      "zone_ko": "갈레말드",
+      "name_zh": "青磷核",
+      "desc_zh": "浑身透着寒气的核状生物。据说帝国军曾花费了大量的精力研究青磷核，希望能掌握它们的秘密，以期能像青磷核一样提取溶解在水中的青磷水转化成能量。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "加雷马"
     },
     {
       "id": 36459,
@@ -42195,7 +47600,12 @@ const FISH_INFO = [
       "zone_ja": "ガレマルド",
       "zone_de": "Garlemald",
       "zone_fr": "Garlemald",
-      "zone_ko": "갈레말드"
+      "zone_ko": "갈레말드",
+      "name_zh": "冰原狗鱼",
+      "desc_zh": "坚硬厚重的鳞片之下，冰原狗鱼的鱼肉就像是棉花糖一样柔软。用这种鱼制成的美食在当地很受喜爱，如果不是处理鱼皮太费劲，恐怕还能再受欢迎一点。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "加雷马"
     },
     {
       "id": 36460,
@@ -42234,7 +47644,12 @@ const FISH_INFO = [
       "zone_ja": "ガレマルド",
       "zone_de": "Garlemald",
       "zone_fr": "Garlemald",
-      "zone_ko": "갈레말드"
+      "zone_ko": "갈레말드",
+      "name_zh": "漆黑帝冠",
+      "desc_zh": "人们认为这种鱼层层叠叠的鱼鳍宛如许许多多的尖角，看起来就像是加雷马帝国皇帝的帝冠。加雷马皇族的成员们争相求购这种鱼，以展现自己对皇帝的无上忠诚。",
+      "record_zh": "河川",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "加雷马"
     },
     {
       "id": 36461,
@@ -42273,7 +47688,12 @@ const FISH_INFO = [
       "zone_ja": "ガレマルド",
       "zone_de": "Garlemald",
       "zone_fr": "Garlemald",
-      "zone_ko": "갈레말드"
+      "zone_ko": "갈레말드",
+      "name_zh": "帝国琵琶鱼",
+      "desc_zh": "这种鱼最有特点的部分就是鱼身上的黑白条纹。这种条纹作为一种保护色极具欺骗性，不但帮助它们在首都周边的水渠中藏身躲过了天敌，还骗过了一大堆眼神不好的加雷马人，害得他们把鱼当成了人行道，一头栽进水里。",
+      "record_zh": "河川",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "加雷马"
     },
     {
       "id": 36462,
@@ -42312,7 +47732,12 @@ const FISH_INFO = [
       "zone_ja": "ガレマルド",
       "zone_de": "Garlemald",
       "zone_fr": "Garlemald",
-      "zone_ko": "갈레말드"
+      "zone_ko": "갈레말드",
+      "name_zh": "蓝尾鲶",
+      "desc_zh": "一种肤色浅蓝略微透明的大型鲶鱼。喜欢生活在水底，很少浮上水面游泳。在环濠里游泳时曾被误认为冰块，在帝都居民中引起轰动。",
+      "record_zh": "河川",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "加雷马"
     },
     {
       "id": 36463,
@@ -42351,7 +47776,12 @@ const FISH_INFO = [
       "zone_ja": "嘆きの海",
       "zone_de": "Mare Lamentorum",
       "zone_fr": "Mare Lamentorum",
-      "zone_ko": "비탄의 바다"
+      "zone_ko": "비탄의 바다",
+      "name_zh": "星蓝虹鳉",
+      "desc_zh": "这种鱼的鱼鳍有着极其美丽的颜色，宛如从月面上仰望故乡时，那颗行星所特有的蓝色。兔兔族们听取了拜访月球的萨雷安博物学者的建议，给这种鱼起了现今的这个学名。",
+      "record_zh": "湖泊",
+      "region_zh": "星外天域",
+      "zone_zh": "叹息海"
     },
     {
       "id": 36465,
@@ -42390,7 +47820,12 @@ const FISH_INFO = [
       "zone_ja": "嘆きの海",
       "zone_de": "Mare Lamentorum",
       "zone_fr": "Mare Lamentorum",
-      "zone_ko": "비탄의 바다"
+      "zone_ko": "비탄의 바다",
+      "name_zh": "月夜丽鱼",
+      "desc_zh": "这种鱼的鱼身主体呈深蓝色略带一些浅黄，人们将这种颜色比作月光照耀下的夜晚，由此得名月夜丽鱼。它的颜色会受到月球表面以太浓度的影响，发生一些细微的变化。",
+      "record_zh": "湖泊",
+      "region_zh": "星外天域",
+      "zone_zh": "叹息海"
     },
     {
       "id": 36466,
@@ -42429,7 +47864,12 @@ const FISH_INFO = [
       "zone_ja": "嘆きの海",
       "zone_de": "Mare Lamentorum",
       "zone_fr": "Mare Lamentorum",
-      "zone_ko": "비탄의 바다"
+      "zone_ko": "비탄의 바다",
+      "name_zh": "泪眼",
+      "desc_zh": "这种鱼最大的特点就是眼角仿佛泪痕的星形斑纹。据说是很久很久以前，泪眼鱼的兄弟作为使者去了地面上，泪眼鱼每每想起兄弟，就会因为思念之情而泪流满面。",
+      "record_zh": "湖泊",
+      "region_zh": "星外天域",
+      "zone_zh": "叹息海"
     },
     {
       "id": 36467,
@@ -42468,7 +47908,12 @@ const FISH_INFO = [
       "zone_ja": "嘆きの海",
       "zone_de": "Mare Lamentorum",
       "zone_fr": "Mare Lamentorum",
-      "zone_ko": "비탄의 바다"
+      "zone_ko": "비탄의 바다",
+      "name_zh": "复制巨骨舌鱼",
+      "desc_zh": "兔兔族们调用了远古的理念复现出来的古代鱼。负责执行再生程序的兔兔族在造鱼的途中摸鱼，不慎导致了色素畸变，使得这种古代鱼成了你现在看到的这个样子。",
+      "record_zh": "湖泊",
+      "region_zh": "星外天域",
+      "zone_zh": "叹息海"
     },
     {
       "id": 36468,
@@ -42507,7 +47952,12 @@ const FISH_INFO = [
       "zone_ja": "嘆きの海",
       "zone_de": "Mare Lamentorum",
       "zone_fr": "Mare Lamentorum",
-      "zone_ko": "비탄의 바다"
+      "zone_ko": "비탄의 바다",
+      "name_zh": "魇鱼",
+      "desc_zh": "魇鱼能分解魔泉中的毒素，获得维持自己生命所需的营养。不幸的是魇鱼在这个过程并不能避免中毒，它会因此而失去正常的游泳能力，跌跌撞撞的像是个消极绝望的人。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "叹息海"
     },
     {
       "id": 36470,
@@ -42546,7 +47996,12 @@ const FISH_INFO = [
       "zone_ja": "嘆きの海",
       "zone_de": "Mare Lamentorum",
       "zone_fr": "Mare Lamentorum",
-      "zone_ko": "비탄의 바다"
+      "zone_ko": "비탄의 바다",
+      "name_zh": "紫鱼",
+      "desc_zh": "你很难断言这种鱼颜色晦暗的鳞片到底是茶色还是紫色。学者们认为这是由于鳞片中的金属成分与魔泉中的物质发生了化学反应，导致紫鱼在不同的地方呈现出了不同的颜色。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "叹息海"
     },
     {
       "id": 36471,
@@ -42585,7 +48040,12 @@ const FISH_INFO = [
       "zone_ja": "嘆きの海",
       "zone_de": "Mare Lamentorum",
       "zone_fr": "Mare Lamentorum",
-      "zone_ko": "비탄의 바다"
+      "zone_ko": "비탄의 바다",
+      "name_zh": "不完整菌类987",
+      "desc_zh": "虽然不完整菌类987拥有发达的触手状菌丝，看起来也能自由颤动，但它其实并不是动物。不完整菌类987并没有自我认知，它在水中游泳只是在模仿其他动物漂浮在魔泉中吸收营养，它唯一的目的就是合成有机物壮大自身。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "叹息海"
     },
     {
       "id": 36472,
@@ -42624,7 +48084,12 @@ const FISH_INFO = [
       "zone_ja": "嘆きの海",
       "zone_de": "Mare Lamentorum",
       "zone_fr": "Mare Lamentorum",
-      "zone_ko": "비탄의 바다"
+      "zone_ko": "비탄의 바다",
+      "name_zh": "月面死亡蠕虫",
+      "desc_zh": "月面死亡蠕虫和栖息在地面上的沙海肠虫是近亲。有一种学说认为，最初是一些月面死亡蠕虫随着陨石撞击月球坠落到了行星海德林上，机缘巧合下进化诞生了现代的沙海肠虫。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "叹息海"
     },
     {
       "id": 36473,
@@ -42663,7 +48128,12 @@ const FISH_INFO = [
       "zone_ja": "嘆きの海",
       "zone_de": "Mare Lamentorum",
       "zone_fr": "Mare Lamentorum",
-      "zone_ko": "비탄의 바다"
+      "zone_ko": "비탄의 바다",
+      "name_zh": "灵岩之剑",
+      "desc_zh": "灵岩之剑主要寄生于月面的大型宇宙龟甲壳缝隙里。因为它们寄生月球龟类的样子和贯穿了月面的封印很像，学者适当地夸大了一下，取了这个名字。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "叹息海"
     },
     {
       "id": 36475,
@@ -42702,7 +48172,12 @@ const FISH_INFO = [
       "zone_ja": "嘆きの海",
       "zone_de": "Mare Lamentorum",
       "zone_fr": "Mare Lamentorum",
-      "zone_ko": "비탄의 바다"
+      "zone_ko": "비탄의 바다",
+      "name_zh": "月壤龟",
+      "desc_zh": "月壤龟的龟壳呈暗灰色，可以轻易地拟态成月球的灰色月面。在兔兔族们编出来的故事里，月球其实是由许许多多月壤龟组成的。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "叹息海"
     },
     {
       "id": 36476,
@@ -42741,7 +48216,12 @@ const FISH_INFO = [
       "zone_ja": "エルピス",
       "zone_de": "Elpis",
       "zone_fr": "Elpis",
-      "zone_ko": "엘피스"
+      "zone_ko": "엘피스",
+      "name_zh": "岛屿跳鱼",
+      "desc_zh": "岛屿跳鱼的背鳍像是一块巨大的叶子，这片叶子能够捕捉风脉，使它们能自由地往返于厄尔庇斯的浮岛群之间。不幸的是这个种群并不太稳定，除了偶尔能在地上捡到不会乘风只会蹦跶的岛屿跳鱼以外，还有一些岛屿跳鱼甚至不怎么会游泳。",
+      "record_zh": "河川",
+      "region_zh": "古代世界",
+      "zone_zh": "厄尔庇斯"
     },
     {
       "id": 36477,
@@ -42780,7 +48260,12 @@ const FISH_INFO = [
       "zone_ja": "エルピス",
       "zone_de": "Elpis",
       "zone_fr": "Elpis",
-      "zone_ko": "엘피스"
+      "zone_ko": "엘피스",
+      "name_zh": "登虹鱼",
+      "desc_zh": "登虹鱼的主要特征是它带着浅浅彩虹色的鳞片以及超乎寻常的弹跳力。由于其从水中高高跃起之后溅出的水花会在身后留下彩虹，所以得到了“登上彩虹的鱼”这一名字。",
+      "record_zh": "河川",
+      "region_zh": "古代世界",
+      "zone_zh": "厄尔庇斯"
     },
     {
       "id": 36478,
@@ -42819,7 +48304,12 @@ const FISH_INFO = [
       "zone_ja": "エルピス",
       "zone_de": "Elpis",
       "zone_fr": "Elpis",
-      "zone_ko": "엘피스"
+      "zone_ko": "엘피스",
+      "name_zh": "白化鳅",
+      "desc_zh": "在异土庭的研究中偶然诞生的金黄色泥鳅。研究者们将白化鳅的理念提交给创造管理局登记，结果却被打了回来，得到一句“这么鲜艳不是很容易被天敌吃掉吗？”的评语。",
+      "record_zh": "河川",
+      "region_zh": "古代世界",
+      "zone_zh": "厄尔庇斯"
     },
     {
       "id": 36479,
@@ -42858,7 +48348,12 @@ const FISH_INFO = [
       "zone_ja": "エルピス",
       "zone_de": "Elpis",
       "zone_fr": "Elpis",
-      "zone_ko": "엘피스"
+      "zone_ko": "엘피스",
+      "name_zh": "金光闪闪",
+      "desc_zh": "为了追求美观而被创造出来的淡水鱼。不过创造者并不是希望旁人鉴赏鱼本身。创造者希望这种鱼能被用于强化水面景观，在水中折射阳光，让水面变得更加晶亮。",
+      "record_zh": "河川",
+      "region_zh": "古代世界",
+      "zone_zh": "厄尔庇斯"
     },
     {
       "id": 36480,
@@ -42897,7 +48392,12 @@ const FISH_INFO = [
       "zone_ja": "エルピス",
       "zone_de": "Elpis",
       "zone_fr": "Elpis",
-      "zone_ko": "엘피스"
+      "zone_ko": "엘피스",
+      "name_zh": "犬梭鲃",
+      "desc_zh": "身体结实且庞大，宛如一块巨大的黄金锭。有鉴于厄尔庇斯人并不觉得黄金有什么了不起，所以觉得这种鱼很高级的只有你而已。",
+      "record_zh": "河川",
+      "region_zh": "古代世界",
+      "zone_zh": "厄尔庇斯"
     },
     {
       "id": 36481,
@@ -42936,7 +48436,12 @@ const FISH_INFO = [
       "zone_ja": "エルピス",
       "zone_de": "Elpis",
       "zone_fr": "Elpis",
-      "zone_ko": "엘피스"
+      "zone_ko": "엘피스",
+      "name_zh": "皮颏鱵",
+      "desc_zh": "鱼身呈银白色，十分美丽的小型鱼。其实这种鱼的鳞片是棕褐色的，漂亮的银白色其实源自于寄生在鳞片上的发光微生物。",
+      "record_zh": "湖泊",
+      "region_zh": "古代世界",
+      "zone_zh": "厄尔庇斯"
     },
     {
       "id": 36484,
@@ -42975,7 +48480,12 @@ const FISH_INFO = [
       "zone_ja": "エルピス",
       "zone_de": "Elpis",
       "zone_fr": "Elpis",
-      "zone_ko": "엘피스"
+      "zone_ko": "엘피스",
+      "name_zh": "花冠鮨",
+      "desc_zh": "从厄尔庇斯的居民们那里得到了“花冠”这个称号的美丽淡水鱼。似乎大家正在进行一场关于这种鱼的比赛，看谁能用创造魔法创造出体色最漂亮的花冠鮨。",
+      "record_zh": "湖泊",
+      "region_zh": "古代世界",
+      "zone_zh": "厄尔庇斯"
     },
     {
       "id": 36485,
@@ -43014,7 +48524,12 @@ const FISH_INFO = [
       "zone_ja": "エルピス",
       "zone_de": "Elpis",
       "zone_fr": "Elpis",
-      "zone_ko": "엘피스"
+      "zone_ko": "엘피스",
+      "name_zh": "巨脂鲤",
+      "desc_zh": "正如它的名字一样，巨脂鲤体型巨大。这种鱼主要以昆虫水草和植物的种子为食，它会用坚硬的牙齿把所有东西都碾碎吞进肚子里。",
+      "record_zh": "湖泊",
+      "region_zh": "古代世界",
+      "zone_zh": "厄尔庇斯"
     },
     {
       "id": 35607,
@@ -43053,7 +48568,12 @@ const FISH_INFO = [
       "zone_ja": "エルピス",
       "zone_de": "Elpis",
       "zone_fr": "Elpis",
-      "zone_ko": "엘피스"
+      "zone_ko": "엘피스",
+      "name_zh": "助木剌",
+      "desc_zh": "其实这种鱼的名字在古代语里的发音更接近“斯玛拉格多斯”，是“绿宝石”的意思。鱼如其名，这种鱼的身体就像是绿宝石一样透彻美丽。不过因为发音太长太繁琐，这个名字在各地学者们的口中传来传去逐渐变了味，最终变成了现在的这个名字。",
+      "record_zh": "湖泊",
+      "region_zh": "古代世界",
+      "zone_zh": "厄尔庇斯"
     },
     {
       "id": 36487,
@@ -43092,7 +48612,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "超弦",
+      "desc_zh": "据说这种生物的每一根触手里都隐藏着无数星星的光芒。钓上了超弦的人啊，希望你一定要小心对待它，你拿着的不是一条怪鱼，而是无数宇宙无数生命。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36488,
@@ -43131,7 +48656,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "吞星鱼",
+      "desc_zh": "根据奥密克戎的记录显示，吞星鱼原本是某个宇宙文明的智慧生命体养殖的食用鱼。不幸的是这种鱼四处扩散造成了生物入侵，致使许多行星上的本地种群灭亡。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36489,
@@ -43170,7 +48700,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "真空虾",
+      "desc_zh": "诸神黄昏号魔导船的兔兔族船员发现的宇宙甲壳类生物，外观神似小龙虾。学者认为这可能是由于这种甲壳类原本的生活环境和行星海德林的河流十分相似，于是趋同演化成了类似的形象。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36491,
@@ -43209,7 +48744,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "宇宙噪声",
+      "desc_zh": "宇宙噪声的表皮为黑白两色，构成的雪花纹路与魔导屏幕信号不佳时非常相似。学者认为它这种花纹能模拟魔泉中混乱的磁场，使猎物迷失方向，方便它们捕食。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36492,
@@ -43248,7 +48788,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "玻璃鱼",
+      "desc_zh": "只有头部有内脏的透明鱼，乍一看甚至会误以为是一条鱼骨头在游泳。由于魔泉的影响它们透明的身体少许混入了一些白色，人们这才能发现玻璃鱼的鱼肉其实相当厚实。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36494,
@@ -43287,7 +48832,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "佛恩·米克",
+      "desc_zh": "原产龙星的食草动物，位于龙星的食物链底层。它能乘着以太之风在空中遨游，主要食物是位于高处的树叶。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36495,
@@ -43326,7 +48876,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "龙鳞鱼",
+      "desc_zh": "这种鱼主食吸附在龙身上的寄生虫，为了觅食而经常吸附在龙鳞上，于是得到了现在的名字。学者认为它们是一种专门清理龙身上污渍和寄生虫的医生鱼。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36496,
@@ -43365,7 +48920,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "伊普皮亚拉",
+      "desc_zh": "梅蒂恩们在某个行星上遇到的生物。有一种理论认为，它们原本是一种智慧生物，遭遇了某种魔法事故才导致了智力退化，最终变成了现在的样子。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36497,
@@ -43404,7 +48964,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "噬卵者",
+      "desc_zh": "噬卵者曾是一种能够将龙卵一口吞下的大型猎食动物，然而龙星毁灭之后，吞下龙卵填饱肚子的日子也随之一去不复返了，现在的噬卵者只能终日大张着嘴在魔泉中彷徨。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36499,
@@ -43443,7 +49008,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "镜鱼",
+      "desc_zh": "在镜鱼深蓝色的体表上有着星辉般的白色光点流淌。据说这种现象是由镜鱼身上层层叠叠的鳞片导致的，鳞片交叠偶然间产生了类似望远镜的效果，将遥远星空中的银河印在了它的身上。",
+      "record_zh": "湖泊",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36501,
@@ -43482,7 +49052,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "陨星尾",
+      "desc_zh": "陨星尾最特别的就是它向外突出的红色鳃部。据说这种鱼是在两颗行星碰撞时产生的大量以太照射中诞生的。陨星尾有数种呼吸器官，可以在各种不同的环境中生存。",
+      "record_zh": "湖泊",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36502,
@@ -43521,7 +49096,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "阿俄伊德",
+      "desc_zh": "它的视觉功能已经完全退化，只能依靠围绕在周身的微弱电流来感应环境。这种微弱电流产生了恰好可以被人类听见的音波，恍若响彻了宇宙尽头的歌声。",
+      "record_zh": "湖泊",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36503,
@@ -43560,7 +49140,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "原型肉身",
+      "desc_zh": "根据一位异亚族的证言，这种鱼是它们为了实验再赋肉身的功能而创造出来的试验品。异亚们保留的资料中几乎没有关于实体生物的记录，原型肉身模仿的正是其中的一种。",
+      "record_zh": "湖泊",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36505,
@@ -43599,7 +49184,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "洄游星",
+      "desc_zh": "宛如行星一般在同一条轨道上沿着同一个方向游动的鱼。它们沿着只有洄游星才能感知到的磁场运动，洄游星一旦失去了对磁场的感应或受到阻碍无法按照轨道运行就会当场死亡。",
+      "record_zh": "湖泊",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36506,
@@ -43638,7 +49228,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "虫洞蠕虫",
+      "desc_zh": "虫洞蠕虫使用前端的口进行摄食行为。然而令人不解的是，无论它们大口一张吞下的完整猎物有多大，虫洞蠕虫的体积和重量都不会有任何变化。有学者提出可以尝试进入虫洞蠕虫口中了解它的内脏如何运作，问题是人们暂时还没能掌握让志愿者重返这个宇宙的方法。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36507,
@@ -43677,7 +49272,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "不明飞行物II",
+      "desc_zh": "经过鉴定后发现，这种飞行物的外壳其实是一种以现有的技术很难强行打开的高分子化合物树脂。有一种理论认为这种飞行物其实是一个小型宇宙船，里面居住着无数智慧生命体。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36508,
@@ -43716,7 +49316,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "三叉神海兽",
+      "desc_zh": "危险的双钳配上危险的毒刺，同时驱使着三种危险武器的生物正配得上“三叉神海兽”这个凶猛的名字。它漆黑的瞳眸中映着冰冷的光芒，只有肆虐、毁灭了整颗行星的破坏者才能有如此暴戾的气场。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36509,
@@ -43755,7 +49360,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "贤者癸辛",
+      "desc_zh": "贤者癸辛拥有极其发达的感知能力，它通过群星的脉动变化来预测一个世界会走向何方。这位彷徨在宇宙中的贤者已经预言到了会有一个人带它离开这片星空，你就是它在此等待已久的那个人。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36510,
@@ -43794,7 +49404,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "二十四足文明人",
+      "desc_zh": "在星海中翱翔的梅蒂恩们发现的“第7个文明”。按照它们的价值观念，脚越多的生命体就越是聪慧，意识到自己竟然被愚蠢的四足生命体当做鱼钓上来之后，这位二十四足文明人当场陷入了绝望。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36511,
@@ -43833,7 +49448,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "恐惊威",
+      "desc_zh": "“它的腿难道不像是我们的耳朵吗？！”一位不幸的兔兔族不慎把恐惊威误认成了同族，险些被这个怪物整个吞进肚子里。更可怕的是，后续研究发现被它吞下去的猎物并不会当场死亡，而是会慢慢地在它的腹中溶解。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36512,
@@ -43872,7 +49492,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "梅德龙星人",
+      "desc_zh": "你根据它的自我介绍，按照发音写下了它的名字梅德龙星人。它自称幻觉宇宙人，能通过某种技巧使其他生物陷入幻觉，并且它们这个种族只有在宇宙中飞翔时才会采用这种仿佛章鱼的形态。它表示很高兴能和你这位光之战士相遇，期待有一天能和你在夕阳下的矮桌边再会。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36513,
@@ -43911,7 +49536,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "胡萝卜怪兽",
+      "desc_zh": "它筒状的身体与它巨大的吻部通过一条细长的管道相连，这种生物主要依靠这张怪异的嘴来四处探索捡食星尘。由于这个怪物的外观和某个兔兔族噩梦中的胡萝卜怪兽一模一样，你采用了这位兔兔族的提议为这种怪物命名。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36514,
@@ -43950,7 +49580,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "阿耳戈航员",
+      "desc_zh": "阿耳戈航员身上看似贝壳的部分其实是单人宇宙飞行器，它的身体为了适应长期使用这种飞行器而与之同化，才变成了如今的形象。这种单人飞行器使用以太作为推进能源，能使乘员以近乎音速的速度在宇宙中飞翔。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36515,
@@ -43989,7 +49624,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "碧鱼莲",
+      "desc_zh": "它背部覆盖着威吓天敌用的棘刺，腹部却很柔软，外壳下的内脏口感与海胆十分相似。这种生物的存在为学术界带来一股新风，一部分学者认为这是一种能证明海胆其实是宇宙外来生物的有力证据。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36516,
@@ -44028,7 +49668,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "宇宙象",
+      "desc_zh": "它原本是一种半人形的智慧生命体，一场失败的不死术实验将它变成了如今这鳐鱼干似的身形。已经没有回头路的宇宙象万念俱灰，将自己投入了宇宙的涡流中等待着永远不会到来的终结。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36517,
@@ -44067,7 +49712,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "阿勒刻托",
+      "desc_zh": "它虽然生有能在地面上步行的四足，但这只是消失在群星深处的母星留给它的遗赠。母星灭亡之后，阿勒刻托就永远地失去了脚踏实地的机会。也许是还没遗忘找到新家的梦想吧，流浪在星空中的阿勒刻托仍保留了步行能力。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36518,
@@ -44106,7 +49756,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "事件穹界的回归者",
+      "desc_zh": "它有八条腕足，腕足之间以薄膜互相连接。与它交流之后，你发现它的大脑和思维比它的八条腕足搅合在一起时还要混乱。它自称，曾游走于人类无法观测到的天体，后来又被某种存在送返了物质世界。可悲的是，疯狂的它已经很难完整地描述自己在那颗时空曲率极大的天体上经历了怎样的冒险了。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36519,
@@ -44145,7 +49800,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "额外维度实体-9318",
+      "desc_zh": "它眼球状的身体上生有大量的触手，这些触手细且长，主要呈绳状。在异亚文明最为鼎盛的时代，异亚曾与这种高维实体有过接触。现在这种眼球般的形体被认为是它为了观测这个宇宙而赋予自己的形象。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36520,
@@ -44184,7 +49844,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "未受生魂",
+      "desc_zh": "这种生物的头部大且圆，尾部细长，看起来甚至有些可爱。但与之相对的是，未受生魂其实是一种被诅咒的不祥生物。但凡文明走向灭亡之时，它们就会成群结队地出现，预告生命循环的终结以及现有众生之死。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36521,
@@ -44223,7 +49888,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "法拉伊那",
+      "desc_zh": "这种生物被认为是一种银河鲸，它的以太翼宽度惊人，总长甚至超过了整个身体的长度。这种构造能帮助它捕捉宇宙中稀薄的以太，使它能在星球间旅行中获得维持生命活动所需的能量。实际研究发现，它看似动物的肉体，在构造上与植物更加相似。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36679,
@@ -44262,7 +49932,12 @@ const FISH_INFO = [
       "zone_ja": "オールド・シャーレアン",
       "zone_de": "Alt-Sharlayan",
       "zone_fr": "Vieille Sharlayan",
-      "zone_ko": "올드 샬레이안"
+      "zone_ko": "올드 샬레이안",
+      "name_zh": "电吉他鱼",
+      "desc_zh": "拥有特殊放电器官的大型吉他鱼。除了它游泳的速度明显高于同类以外，它的另一个显著特征是其能够放电的鱼鳃。电吉他鱼的鱼鳃会在震动中产生微弱的电流，好像是拨弄弦乐器时响起的音符。",
+      "record_zh": "海岸",
+      "region_zh": "北洋地域",
+      "zone_zh": "旧萨雷安"
     },
     {
       "id": 36680,
@@ -44301,7 +49976,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "巨身锯盖鱼",
+      "desc_zh": "一种生活在一号天球口的锯盖鱼。它尽情地享受着水体中的养分，因此一天长得赛过一天大。并且，巨身锯盖鱼还有很好的健康管理习惯，它们的主要爱好是在湍急的流水中逆水巡游，以此来锻炼自己的身体。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 36681,
@@ -44340,7 +50020,12 @@ const FISH_INFO = [
       "zone_ja": "ラザハン",
       "zone_de": "Radz-at-Han",
       "zone_fr": "Radz-at-Han",
-      "zone_ko": "라자한"
+      "zone_ko": "라자한",
+      "name_zh": "捂耳太阳鱼",
+      "desc_zh": "这种鱼身体两侧的耳状凸起能以极快的速度运动。在萨维奈岛当地，人们觉得这个动作很像是小孩不愿听父母说教时堵住耳朵的行动，因此把小孩子的这种假装没听见的行为叫做“学鱼”。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "拉札罕"
     },
     {
       "id": 36682,
@@ -44379,7 +50064,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "河马蛙",
+      "desc_zh": "这种蛙类动物在捕食时会将猎物整个吞进嘴里，这种惊人的捕食方法致使它们有时会吞下和自己大小相当的猎物。人们见到它大张着嘴躲藏在水底的样子，认为它与生活在萨维奈岛北部的河马十分相似，就给它们起了现在的名字。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36683,
@@ -44418,7 +50108,12 @@ const FISH_INFO = [
       "zone_ja": "ガレマルド",
       "zone_de": "Garlemald",
       "zone_fr": "Garlemald",
-      "zone_ko": "갈레말드"
+      "zone_ko": "갈레말드",
+      "name_zh": "雾凇狗鱼",
+      "desc_zh": "这种鱼最大的特征就是它宛如冰髓结晶一般坚硬的鱼鳞和鱼身。不过只要愿意付出努力，经过长时间的炖煮之后，它的口感就会变得截然不同，不需多做咀嚼就能享受到它鲜嫩的鱼肉。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "加雷马"
     },
     {
       "id": 36684,
@@ -44457,7 +50152,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "佛恩·阿穆",
+      "desc_zh": "这是一种能乘着以太之风翱翔的龙星生物，它的名字在龙语中意为“平静的小鸟”。在龙族们给出的介绍中，这种龙星生物主要栖息在较为平和的以太之风中。当龙族们翱翔于心爱的惬意微风中时，这种生物曾经随处可见，而现在，已经很少有人见过它们的踪迹了。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36685,
@@ -44496,7 +50196,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "骇惊威",
+      "desc_zh": "这种生物会将它耳朵般的腿部倒立起来，让自己看起来更大更威猛，以此威吓天敌。曾有一个勇敢的兔兔族站出来和骇惊威举行了一场瞪眼大赛，比试的结果却是十分不幸的。勇敢的兔兔族落败了，它在骇惊威凶残冷酷的视线中仓皇而逃，失去了再次面对骇惊威的勇气。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 36686,
@@ -44535,7 +50240,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "萨维奈卡拉墨鱼",
+      "desc_zh": "源自萨维奈岛的驰名美味。每一个港口城市的餐盘里都少不了萨维奈卡拉墨鱼。不论是炸制的墨鱼圈，还是烤制的墨鱼干，谁又能拒绝萨维奈卡拉墨鱼的美味呢？连来自远方的龙骑士都对卡拉墨鱼赞不绝口！据说售卖卡拉墨鱼的小贩最近都在吆喝这句宣传语。",
+      "record_zh": "近海",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36660,
@@ -44574,7 +50284,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "种子蛙",
+      "desc_zh": "适合当使魔的聪明青蛙，会潜入河底，拟态成植物的种子。被敌人发现时，会像弹射出的种子一样迅速跳走。",
+      "record_zh": "河川",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 36662,
@@ -44613,7 +50328,12 @@ const FISH_INFO = [
       "zone_ja": "ドラヴァニア雲海",
       "zone_de": "Wallende Nebel",
       "zone_fr": "L'Écume des cieux de Dravania",
-      "zone_ko": "드라바니아 구름바다"
+      "zone_ko": "드라바니아 구름바다",
+      "name_zh": "圣洁绒球",
+      "desc_zh": "散发着有如水晶光辉的藻类球体。据说莫古力族中，深受以太喜爱的莫古力在死后，其绒球颜色会变成美丽的紫色，这究竟是……",
+      "record_zh": "湖泊",
+      "region_zh": "龙堡",
+      "zone_zh": "翻云雾海"
     },
     {
       "id": 36663,
@@ -44652,7 +50372,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "灰白珊瑚",
+      "desc_zh": "近东地区采集到的白珊瑚。新港的某位船员曾将珊瑚碎片当作记录用的粉笔，并发现该粉笔极为好用。之后，这种白珊瑚粉笔风靡了全球。",
+      "record_zh": "海岸",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 37845,
@@ -44691,7 +50416,12 @@ const FISH_INFO = [
       "zone_ja": "オールド・シャーレアン",
       "zone_de": "Alt-Sharlayan",
       "zone_fr": "Vieille Sharlayan",
-      "zone_ko": "올드 샬레이안"
+      "zone_ko": "올드 샬레이안",
+      "name_zh": "巨剑锯盖鱼",
+      "desc_zh": "这种鱼拥有闪耀着锐利银光的鱼身，时常被人误认为落入河中沉底的大剑。甚至有传闻说，它们其实是一种能自动攻击的魔法剑，是魔法大学的学生们创造了它们，特地当成安保设施投放在这里的。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "旧萨雷安"
     },
     {
       "id": 37846,
@@ -44730,7 +50460,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "潜底弓鳍鱼",
+      "desc_zh": "一种喜欢潜藏在水底深处用土石掩盖自己身形的弓鳍鱼。主要的食物是栖息在同样环境中的昆虫和蛙类。它把猎物和泥沙囫囵吞下之后，会将不需要的杂物像是云烟一样喷吐出来。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 37847,
@@ -44769,7 +50504,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "郁金香蟹",
+      "desc_zh": "在玫瑰蟹这种美观的蟹类种群中，郁金香蟹的色彩和形状仍够得上出类拔萃这个评价。它们横行时的优雅身姿广受拉札罕贵妇们的好评，因而成了当地颇为紧俏的礼物。",
+      "record_zh": "海岸",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 37848,
@@ -44808,7 +50548,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "巨吻脂鲤",
+      "desc_zh": "长吻脂鲤本就因体型巨大而闻名，巨吻脂鲤则更是其中翘楚。更大的体型意味着更多的地盘，长吻脂鲤极为残酷的种群内竞争推动了长吻脂鲤进一步的巨大化，巨吻脂鲤正是在这种天然选择之下诞生的特例。",
+      "record_zh": "河川",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 37849,
@@ -44847,7 +50592,12 @@ const FISH_INFO = [
       "zone_ja": "ガレマルド",
       "zone_de": "Garlemald",
       "zone_fr": "Garlemald",
-      "zone_ko": "갈레말드"
+      "zone_ko": "갈레말드",
+      "name_zh": "暗影帝冠",
+      "desc_zh": "暗影帝冠深邃的黑色鳞片仿佛追随于这种珍奇鱼类身后的影子。在加雷马帝都的坊间传闻中，只有就任皇族替身的人，才有机会得到赏赐，一见暗影帝冠的美貌。",
+      "record_zh": "河川",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "加雷马"
     },
     {
       "id": 37850,
@@ -44886,7 +50636,12 @@ const FISH_INFO = [
       "zone_ja": "嘆きの海",
       "zone_de": "Mare Lamentorum",
       "zone_fr": "Mare Lamentorum",
-      "zone_ko": "비탄의 바다"
+      "zone_ko": "비탄의 바다",
+      "name_zh": "仿制巨骨舌鱼",
+      "desc_zh": "原本普通的复制巨骨舌鱼，经过兔兔族精致到每个细节的调整之后，成为了完美的垂钓用鱼。它们拥有极其恰到好处的难度，能让每一位钓鱼者都能尽享其中的快乐。",
+      "record_zh": "湖泊",
+      "region_zh": "星外天域",
+      "zone_zh": "叹息海"
     },
     {
       "id": 37851,
@@ -44925,7 +50680,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "破军尾",
+      "desc_zh": "在一切决定都依靠占卜的文明中，这种肺鱼曾是广受喜爱的占卜道具。不过，考虑到该文明已经成了历史的尘埃，这种鱼在占卜中代表的显然是一种凶兆。",
+      "record_zh": "湖泊",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 37852,
@@ -44964,7 +50724,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "阿耳戈雄英",
+      "desc_zh": "两名阿耳戈航员结成伴侣之后，其中一名会抛弃旧飞行器转乘伴侣的贝壳型宇宙飞行器。它们一旦做出这种决定，就会将这种相伴而生的关系永远持续下去。直到宇宙的尽头，阿耳戈航员们都会一直在一起。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 37853,
@@ -45003,7 +50768,12 @@ const FISH_INFO = [
       "zone_ja": "エルピス",
       "zone_de": "Elpis",
       "zone_fr": "Elpis",
-      "zone_ko": "엘피스"
+      "zone_ko": "엘피스",
+      "name_zh": "水中辉星",
+      "desc_zh": "这种鱼的表皮比一般的犬梭鲃更为耀眼。金光闪闪的鱼身穿梭于粼粼波光中，宛若闪耀于空中的星尘，因此某位取名人为这种鱼登录了现在的名字，意味“水中闪耀的星尘般的鱼”。",
+      "record_zh": "河川",
+      "region_zh": "古代世界",
+      "zone_zh": "厄尔庇斯"
     },
     {
       "id": 37697,
@@ -45042,7 +50812,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "摩耶灵龟",
+      "desc_zh": "自古以来就在萨维奈岛繁衍生息的灵龟，据说它的身上带有摩耶幻泉的灵力。摩耶灵龟的甲壳磨成粉状后，会成为十分优秀的炼金素材。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 38830,
@@ -45081,7 +50856,12 @@ const FISH_INFO = [
       "zone_ja": "オールド・シャーレアン",
       "zone_de": "Alt-Sharlayan",
       "zone_fr": "Vieille Sharlayan",
-      "zone_ko": "올드 샬레이안"
+      "zone_ko": "올드 샬레이안",
+      "name_zh": "万虑鱼",
+      "desc_zh": "在鱼群里长得越大就越显眼，越显眼就越是害怕。万虑鱼很快就成了本就胆小的千虑鱼中最为胆小的那一个。这种性格也导致了它永远在烦恼，不管是觅食还是躲藏都会让它觉得危机四伏，于是它就变得更加胆小了。",
+      "record_zh": "湖泊",
+      "region_zh": "北洋地域",
+      "zone_zh": "旧萨雷安"
     },
     {
       "id": 38831,
@@ -45120,7 +50900,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "苔绿鳃鲑",
+      "desc_zh": "绿鳃鲑中的特殊个体，由于鱼鳞中也寄生了与之维持共生关系的苔藓，因此鱼身比同类要更为苍翠。这些共生苔藓除了改变鱼类体色之外，还有维持鱼类体表微生物健康的功效。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 38832,
@@ -45159,7 +50944,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "雷云隆头鱼",
+      "desc_zh": "雷云隆头鱼的雷云，出自萨维奈岛人用本地语言给它起的名字。这种热带鱼拥有驱使下级种族雷咏隆头鱼的能力。当它被众多的雷咏隆头鱼包围时，就好像一团翻涌咆哮的雷云，因此得名雷云隆头鱼。",
+      "record_zh": "海岸",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 38833,
@@ -45198,7 +50988,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "棕香蕉鳗鱼",
+      "desc_zh": "香蕉鳗鱼中体表有黑褐色斑点、颜色较深的个体，和成熟的香蕉十分相似。它还会分泌一种果汁般芬芳甘甜的液体吸引猎物靠近。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 38834,
@@ -45237,7 +51032,12 @@ const FISH_INFO = [
       "zone_ja": "嘆きの海",
       "zone_de": "Mare Lamentorum",
       "zone_fr": "Mare Lamentorum",
-      "zone_ko": "비탄의 바다"
+      "zone_ko": "비탄의 바다",
+      "name_zh": "冰月壤龟",
+      "desc_zh": "冰月壤龟和拟态成月球表面土层的月壤龟是同一种动物，但寿命更长也更加巨大。在兔兔族们编出来的童话故事里，冻土裂痕其实只是这种宇宙龟背甲上的一条细小裂缝而已。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "叹息海"
     },
     {
       "id": 38835,
@@ -45276,7 +51076,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "宇宙雾霾",
+      "desc_zh": "体型巨大的宇宙噪声，黑白混杂的体表上偶尔会混有几枚极光般绚丽的鳞片。它会利用这种迷惑性的光芒扰乱猎物的思维之后吞食猎物。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 38836,
@@ -45315,7 +51120,12 @@ const FISH_INFO = [
       "zone_ja": "エルピス",
       "zone_de": "Elpis",
       "zone_fr": "Elpis",
-      "zone_ko": "엘피스"
+      "zone_ko": "엘피스",
+      "name_zh": "大丽花冠鮨",
+      "desc_zh": "这种美丽的鱼有着大丽花一般繁复绚烂的尾鳍。创造出它们的人最初是希望能创造出一种花朵般的亚种，让它们充满整个忘海，将这里变成一片活生生的会动的花田。",
+      "record_zh": "湖泊",
+      "region_zh": "古代世界",
+      "zone_zh": "厄尔庇斯"
     },
     {
       "id": 38810,
@@ -45354,7 +51164,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "鳍人海带",
+      "desc_zh": "肉厚多汁、营养价值也高的海藻。原本主要生息在黑风海海底，鳍人族在与珂露西亚岛居民的交易中，发现这种海带广受好评之后，尝试性地在近海地区的海面上移栽了一部分鳍人海带。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 38812,
@@ -45393,7 +51208,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "尊紫鳕",
+      "desc_zh": "栖息在尊紫洞深处的鱼。一个鳍人族年轻人发现了它的美味之后曾试图独占这种鱼，不过他的努力只维持了很短的一段时间。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 38814,
@@ -45432,7 +51252,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "虹花贝",
+      "desc_zh": "绽放着美妙彩虹色光辉的贝壳。受到近期的海底以太流变动影响之后才刚诞生不久的变异种，俾斯麦为了纪念与之的美妙邂逅而给这个物种起了现在的名字。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 38935,
@@ -45471,7 +51296,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "近东虾",
+      "desc_zh": "萨维奈岛居民们最爱的海虾，个大味美，不管是整个烤制，还是加进咖喱炖煮都是一样的美味。吃完剩下来的虾壳还能制成炼金药剂的素材，可以说是一种浑身是宝、样样有用的虾。",
+      "record_zh": "海岸",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 39240,
@@ -45510,7 +51340,12 @@ const FISH_INFO = [
       "zone_ja": "エルピス",
       "zone_de": "Elpis",
       "zone_fr": "Elpis",
-      "zone_ko": "엘피스"
+      "zone_ko": "엘피스",
+      "name_zh": "叶草鱼",
+      "desc_zh": "创造者的本意只是想创造一种叶瓣能像鱼一样摇摆的物种。最开始登录理念时是以植物的名目提出的申请，但调查中发现它其实是卵生动物之后，又重新被定位为了鱼类的一种。",
+      "record_zh": "湖泊",
+      "region_zh": "古代世界",
+      "zone_zh": "厄尔庇斯"
     },
     {
       "id": 38792,
@@ -45549,7 +51384,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "白金海马",
+      "desc_zh": "这种稀少的鱼类因为其美丽的鱼体而被视为白金的小马，得到了雷克兰德贵族们的喜爱。除了作为观赏用鱼以外，将它们干燥后也可以用作炼金药的材料。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 38793,
@@ -45588,7 +51428,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "击木灯塔守卫",
+      "desc_zh": "栖息在珂露西亚岛沿岸的鯙科鱼。就像它的名字那样，不论任何生物接近击木灯塔，都会受到它们的威吓，因此被视为了灯塔的守护者，得到了现在的名字。",
+      "record_zh": "海岸",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 38798,
@@ -45627,7 +51472,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "镜中影",
+      "desc_zh": "传说中，孚布特王国公主曾在享用过点心后借着手镜湖的倒影查看自己的仪态是否得体。这种鱼因为它礼服般华贵的纹样以及蔷薇般美妙的颜色被认为是公主倒影的化身，但或许是复制公主外貌的时候，把气质也给学来了，这种鱼的性格颇为骄纵。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 38799,
@@ -45666,7 +51516,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "亮片巨骨舌鱼",
+      "desc_zh": "在隆卡时代曾经盛行过将金银制成的硬币缝制在服装上作为装饰物，这种饰品被称为隆卡的古钱。按照这个算法，这种有着闪耀鳞片的鱼简直是腰缠万贯的亿万富翁了。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 39879,
@@ -45705,7 +51560,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "黑玛瑙刀背鱼",
+      "desc_zh": "因鱼身拥有的独特光泽而被比作黑玛瑙。由于在原产地见不到这种特征，所以人们怀疑这是特殊的繁殖环境造成的。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 39880,
@@ -45744,7 +51604,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "塔门监兵",
+      "desc_zh": "长相看起来很有威严，统领着众多塔门守卫。在星战士团当中甚至有推举其为名誉团员的呼声，但可惜的是后来因为被钓走，未能实现。",
+      "record_zh": "河川",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 39881,
@@ -45783,7 +51648,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "首领矛齿鲸",
+      "desc_zh": "矛齿鲸们的首领一般的存在，极其凶恶的海兽。如果有人胆敢触碰它的逆鳞，即便对方是同族，它也会用锋利的牙齿将其撕碎，并在浅滩慢慢享用对方的血肉。",
+      "record_zh": "近海",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 39882,
@@ -45822,7 +51692,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "噬炎者",
+      "desc_zh": "拥有“食火鱼”之名的魔泉鱼。曾将龙族吐出的火焰完全吞噬，并化作了自身的生命力。然而，现在的它需要拼尽全力才能找到一个小小的能量碎片果腹。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 39883,
@@ -45861,7 +51736,12 @@ const FISH_INFO = [
       "zone_ja": "エルピス",
       "zone_de": "Elpis",
       "zone_fr": "Elpis",
-      "zone_ko": "엘피스"
+      "zone_ko": "엘피스",
+      "name_zh": "金光皮颏鱵",
+      "desc_zh": "受到阳光照射便会闪耀出淡淡金色的皮颏鱵。栖息在自身体表的微生物经过创造魔法的调整，从而实现了不同的发光形态。",
+      "record_zh": "湖泊",
+      "region_zh": "古代世界",
+      "zone_zh": "厄尔庇斯"
     },
     {
       "id": 40524,
@@ -45900,7 +51780,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "深影沙丁鱼",
+      "desc_zh": "拥有暗色的鱼身，因此方便藏匿于黑暗之中，免受外敌的袭击。由于白天自身会比较扎眼，所以多数时候会躲藏在岩石的角落等处保持不动。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40522,
@@ -45939,7 +51824,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "妖歌贻贝",
+      "desc_zh": "群居于妖歌海的海底和岩礁等处的双壳贝。会将贝壳像针刺一样立于地面之中向上窥伺，因此其他生物要想通过它们的群居地非常困难。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40523,
@@ -45978,7 +51868,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "箭头乌贼",
+      "desc_zh": "以如箭一般的速度在海中游走而闻名。虽然近年来已经很少使用，但由于将其干燥之后可以变硬，在过去还会被用来制作渔夫的渔叉尖。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40541,
@@ -46017,7 +51912,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "黄金鲱",
+      "desc_zh": "可以在黄金港近海捕获到的琉璃鲱的一种。可以使用碳烤、油炸、腌制等多种烹调方法进行食用，满足了百姓的舌头和胃。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40542,
@@ -46056,7 +51956,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "漩涡螺",
+      "desc_zh": "其壳上的螺旋结构有着独特的纹路被认为可以扰乱水脉，一旦浮出水面便可以瞬间引发漩涡。不过黄金港的渔夫却并不在意这些，将它视作一种美味的食材，喜欢蘸着酱油食用。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40543,
@@ -46095,7 +52000,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "斑纹虾",
+      "desc_zh": "拥有红白错乱的纹样，是斑节虾的同类。在人们看来，其壳上的纹样就像是牛肉的雪花纹一样，决定了自身味道的好坏。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40561,
@@ -46134,7 +52044,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "深红巨藻",
+      "desc_zh": "全身富含红色素的红玉海特产海带。煎炒烹炸皆可食用，是东方菜肴中的必需品。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40562,
@@ -46173,7 +52088,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "暗礁乌贼",
+      "desc_zh": "游荡于东方海域的白色乌贼，体型较大的能达到将近2星尺。产卵期时会聚集于红玉海，在石场的缝隙当中产下琼脂质的卵。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40563,
@@ -46212,7 +52132,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "松皮鲽鱼",
+      "desc_zh": "其坚硬的鳞被称作松树树皮，而同时也拥有着绝佳的美味，被视作最高等级的食材。在黄金港，不会向一般市场提供，只会出现在高级餐厅的餐盘当中。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40581,
@@ -46251,7 +52176,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "平铲鲫鱼",
+      "desc_zh": "以延夏内陆的湖泉作为原生地，栖身于浅滩的水草和芦苇的根部。不过繁殖期时习性会发生巨大变化，会将身体扣于水面发出巨大的水声。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40582,
@@ -46290,7 +52220,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "加雷马蓝鳃太阳鱼",
+      "desc_zh": "伴随着加雷马帝国军向东方进军而带来的外来品种。在延夏百姓秘密抵抗帝国支配的过程中被大量钓走，因此繁殖遭到了抑制。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40583,
@@ -46329,7 +52264,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "延夏鳖",
+      "desc_zh": "因其肉和血液有滋养健体的功效，所以具有很高的交易价值。延夏一直有着将鳖的鲜血代替药物饮用的文化，不过在被帝国占领之后，这一文化也因被视作野蛮习俗而遭到了禁止。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40521,
@@ -46368,7 +52308,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "粉红虾",
+      "desc_zh": "赤道附近海域常见的粉色虾。外壳和钳子很柔软，方便咀嚼，可制成干货和饼干点心来食用。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40525,
@@ -46407,7 +52352,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "妖歌鲻鱼",
+      "desc_zh": "据传会伴随着塞壬的歌声一起出现在渔船的周围，因此被称作会唱歌的鱼。被人们视为不祥的象征，所以也遭到了不少渔夫的厌恶。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40526,
@@ -46446,7 +52396,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "海妖鲀",
+      "desc_zh": "形似海妖塞尔克的鱼。但因为几乎没有人亲眼见到过塞尔克，因此无法确认真伪。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40544,
@@ -46485,7 +52440,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "枪乌贼",
+      "desc_zh": "尖尖的白色头部被比作了枪。在枪术师的眼中它是吉利的象征，而作为鱿鱼干的材料，它又是人们珍视的最高级食材。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40545,
@@ -46524,7 +52484,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "提灯水母",
+      "desc_zh": "微微发光的水母。因其形似灯笼，所以经常会跟妖怪提灯搞混。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40546,
@@ -46563,7 +52528,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "斑纹龙",
+      "desc_zh": "身体呈深红白色，形似栖息于同一海域的斑纹虾，体型较小的鱼。虽然生性胆小，但据传长大之后会成为传说中的红龙，不知是真是假。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40564,
@@ -46602,7 +52572,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "羽衣鳝",
+      "desc_zh": "蓝色透明的鱼身被比作羽衣，是鳝鱼的一种。透明度越高就越稀有，东方的收藏家们会将其作为观赏用鱼进行交易。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40567,
@@ -46641,7 +52616,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "马龙虾",
+      "desc_zh": "这种龙虾在繁殖期时，雄性龙虾会骑在雌性龙虾身上，因此得名马龙虾。成年的雌性龙虾体型是雄性的两倍，看起来就像是雌性把雄性背在身上一样。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40566,
@@ -46680,7 +52660,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "三番叟",
+      "desc_zh": "名字来源于戴着粗条纹的乌帽子表演的三番叟舞曲。它就和这舞蹈一样，被人们视作天下太平、五谷丰登的吉利之物。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40584,
@@ -46719,7 +52704,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "公主鲑",
+      "desc_zh": "不会下到深海，只会生活在淡水区域的鱼。因为深受数代之前的多玛公主的喜爱，所以在普通百姓之间广为流行，不知从何时起开始被称作公主鲑。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40585,
@@ -46758,7 +52748,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "墨鳞鱼",
+      "desc_zh": "特征在于黑色的鱼鳞，是光鳞鱼的亚种。传说称有一位作为书道高手的僧侣前往无二江，在江中滴了几滴笔墨，然后就诞生了这种鱼。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40586,
@@ -46797,7 +52792,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "无二虾",
+      "desc_zh": "深绿色的甲壳类，蒸煮之后就会变成如梅花般的红色。肉质稍微有些难以咀嚼，但是弹力十足，吃起来容易上瘾，是无二江的名产。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40527,
@@ -46836,7 +52836,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "诗人的笛子",
+      "desc_zh": "被比作泪滴形的笛子。据传是一个爱上了塞壬歌声的吟游诗人选择了投身大海，当时随身带着的笛子也一同掉入海中，由此诞生了这种鱼。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40528,
@@ -46875,7 +52880,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "海中象魔",
+      "desc_zh": "有着大大的眼睛和长长的嘴，鱼身呈灰色。据传是由一名象魔族高僧在经过了长达数年的冥想之后转生而成。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40547,
@@ -46914,7 +52924,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "扬旗虾虎",
+      "desc_zh": "特征在于朝向后方的巨大白色背鳍。其作用类似于两国交战时的旗手，远东之国的武士会将其视为勇猛的象征，拿来当作观赏用鱼。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40548,
@@ -46953,7 +52968,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "鼠鲨",
+      "desc_zh": "即便与猎物之间有一定的距离，也可以凭借极快的速度瞬间靠近猎物，因此被称作鼠鲨。栖息区域囊括红玉海和大陆沿岸。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40565,
@@ -46992,7 +53012,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "紫水虾虎",
+      "desc_zh": "栖息于紫水宫周围的珊瑚礁，但也经常会顺流游到红玉海一带。因此被视作紫水宫的仆人，尤其受到翠水之民的喜爱。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40568,
@@ -47031,7 +53056,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "苍玉仁王",
+      "desc_zh": "紫水宫的守护者，拥有坚硬的牙齿和下颚，如鳄鱼一般的古代海兽。与被称作红玉仁王的巨型鲨鱼搭档，保护紫水宫免受外敌的入侵。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40587,
@@ -47070,7 +53100,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "锦鲤",
+      "desc_zh": "拥有着悠久历史的美丽鱼类，自古便作为观赏鱼受到东方人民的喜爱。虽然也有专门负责这类鱼的养殖人员，不过在无二江流域也栖息着很多色彩鲜艳美丽的天然个体。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40588,
@@ -47109,7 +53144,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "延夏蝶鲟",
+      "desc_zh": "自古便存在的古代鱼的一种。因其鳞的特殊形状与蝴蝶相似而得名，是以鱼卵美味而闻名的淡水鱼。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40530,
@@ -47148,7 +53188,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幽暗鲨",
+      "desc_zh": "在妖歌海沉没的船只周围必定会出现的凶猛鲨鱼。其灰色的鱼身如同死灵一般，因而遭到船员们的忌讳。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40550,
@@ -47187,7 +53232,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "水引鱼",
+      "desc_zh": "水引指的是远东之国在礼物上系的红白色结。而这种鱼的姿态简直和水引一模一样，能够钓到这种鱼代表着一种吉兆。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40570,
@@ -47226,7 +53276,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "天之虎",
+      "desc_zh": "据传曾经是从天之御柱的高处一跃而下的老虎，在渔夫们眼中这是一种象征着丰收的深海鱼。海上男儿们似乎不太区分条纹和斑纹。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40590,
@@ -47265,7 +53320,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "茂鲨",
+      "desc_zh": "作为鲶鱼的近亲而为人熟知的草鲨的亚种。喜欢被茂盛的水草触碰身体，经常会停留在河底保持不动，性格温和。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40531,
@@ -47304,7 +53364,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "人鱼之鳞",
+      "desc_zh": "受到幻海流的影响越强烈，身上的蓝紫色越深。掉落了鱼鳞的人鱼目前依旧下落不明，引发了船员们无尽的幻想。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40532,
@@ -47343,7 +53408,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "宽头乌贼",
+      "desc_zh": "鱼身越尖，在水中游走的速度越快。捕获猎物时动作也很敏捷，一旦咬住猎物，便再也不会松口。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40533,
@@ -47382,7 +53452,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "鲜艳粉红虾",
+      "desc_zh": "受到幻海流的影响，体色变得很深。外壳也会变得很硬，钳子和腕节还可以被加工成船舶的钉子。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40534,
@@ -47421,7 +53496,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "潜底腔棘鱼",
+      "desc_zh": "对于幻海流的以太变化异常敏感。因在世界各地都能发现它的化石，人们由此判断它可以根据水脉的浓度来变更栖息地。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40535,
@@ -47460,7 +53540,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "塞壬的叹息",
+      "desc_zh": "拥有半透明鱼身的深海鮟鱇。据传是从塞壬呼出的气体中诞生，会在沉没于海底深处的船只附近大量聚集。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40536,
@@ -47499,7 +53584,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "黑色旋齿鲨",
+      "desc_zh": "拥有着不断成长的齿轮状发达下颚，会将捕获的猎物在岩石上碾碎之后进食。进食过后水中会变成一片红色。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40537,
@@ -47538,7 +53628,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "伪装章鱼",
+      "desc_zh": "使用触手可以伪装成任意生物的大章鱼。吸盘主要用来充当生物的眼睛，不过一般生物应该也没那么多眼睛吧。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40538,
@@ -47577,7 +53672,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "翠玉虾",
+      "desc_zh": "以翠浪海作为原产地的美丽绿色虾蛄。幻海流中的环境有助于保持体色，所以它们成年之后喜欢随着幻海流移动。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40539,
@@ -47616,7 +53716,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "妮美雅的纺车",
+      "desc_zh": "一种大型龟，其圆盘形的壳仿佛在讲述着行星神的故事。据传这个种群的数量就代表着行星神失手掉落的纺车的数量，想不到行星神还有着这样冒失的一面。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40551,
@@ -47655,7 +53760,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "小判鯙",
+      "desc_zh": "受到幻海流的影响，蓝色的透明度变高，结果导致黄色的鼻尖和背鳍格外显眼。甚至会有人将其误认成金币。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40552,
@@ -47694,7 +53804,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "宝彩虾",
+      "desc_zh": "只能使用稀有的细网捕获。因其美味而闻名，外表光鲜水灵，如同宝石的光彩一般，因而得名。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40553,
@@ -47733,7 +53848,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "毒平鲹",
+      "desc_zh": "属于拥有着美丽蓝色鱼鳍的蓝鳍鲹的一种，因受到幻海流的影响导致毒性加强。只要避开毒性聚集的边缘部分，勉强还可以食用。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40554,
@@ -47772,7 +53892,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "剑乌贼",
+      "desc_zh": "拥有着流畅的流线型外形，就如同打磨得锋利透亮的刀剑的利刃一般。因作为高级鱿鱼干的材料与枪乌贼齐名而为人们熟知。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40555,
@@ -47811,7 +53936,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "装甲鱼",
+      "desc_zh": "拥有如同武人链甲一般的美丽银色鱼鳞的鱼。因喜欢低着头在水中游走，被人们视为是东方美德的体现，广受喜爱。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40556,
@@ -47850,7 +53980,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "韦驼天飞鱼",
+      "desc_zh": "因敏捷而被人熟知，冠以韦驼天之名的滑翔鱼。在幻海流当中势头更加迅猛，速度甚至超过了飞空艇。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40557,
@@ -47889,7 +54024,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "龙卷螺",
+      "desc_zh": "在幻海流中获得了巨大的成长。其特殊的外壳构造被视作可以产生龙卷风，因此一直有着它是远东之国恶劣天气的始作俑者的传说。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40558,
@@ -47928,7 +54068,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "捷疾鬼",
+      "desc_zh": "因敏捷而被冠以韦驼天的天敌恶鬼“捷疾鬼”之名的巨大鲨鱼。与兄弟鲨鱼一起肆虐于从红玉海到黄金港的整片海域。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40559,
@@ -47967,7 +54112,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "犁头鳐",
+      "desc_zh": "因其类似于农具的菱形鱼身而得名。据传曾经有一位羡慕都市生活的农民将犁头放在了水路上，结果这个犁头却化身成了鱼游到了黄金港近海。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40571,
@@ -48006,7 +54156,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "芭蕉乌贼",
+      "desc_zh": "拥有形似叶子的流线型外形，优雅地游走在水中的乌贼。体色会随着环境而变化，近乎透明的身形在幻海流中群游的姿态就如同森林中密密麻麻的叶子一般。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40572,
@@ -48045,7 +54200,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "弓马龙虾",
+      "desc_zh": "特征在于细长的拥有弓形一般弧线的胡须。将雄性刺足龙虾背在身上之后，那造型就如同拉弓射箭的射手一样。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40573,
@@ -48084,7 +54244,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "黑齿海参",
+      "desc_zh": "栖息于红玉海的海参的一种，是连鱼身内侧都是黑色的稀有品种。远东之国的贵族有着将牙齿染黑的习惯，那只要咬一口这种海参奢华的生活岂不就手到擒来了？",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40574,
@@ -48123,7 +54288,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "仙贝章鱼",
+      "desc_zh": "薄饼章鱼的一种。虽然在幻海流中保持着圆锥形的鱼身，但是一旦被钓上来之后，便会变成像东方的点心“仙贝”一样的扁平形。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40575,
@@ -48162,7 +54332,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "食蛸鲨",
+      "desc_zh": "偏爱章鱼类的大天竺鱼。身为优秀的海洋猎人，却对章鱼以外的食物没什么兴趣。一旦吃了别的鱼类，那肯定是因为饿坏了吧。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40576,
@@ -48201,7 +54376,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "龟甲团子鱼",
+      "desc_zh": "以圆圆的身形在幻海流中活蹦乱跳的中型鱼。在普通海域中会像吸附在岩石上生活，深受甲人族的喜欢。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40577,
@@ -48240,7 +54420,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "黄菖蒲",
+      "desc_zh": "可爱的热带鱼，乘着幻海流从远洋而来的外来品种。如果看到它们如黄色花田一般聚集在一起的话，这必定是异常天气的前兆，需要提高警惕。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40578,
@@ -48279,7 +54464,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "红玉仁王",
+      "desc_zh": "与被称作紫水仁王的海兽一起守护紫水宫的强健巨大的鲨鱼。因每次战斗过后附近的海面都会被染成红色，因此获得了红玉之名。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40579,
@@ -48318,7 +54508,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "巨型真鱿",
+      "desc_zh": "适合做成鱿鱼干的大乌贼。只不过体格上逊色于枪乌贼和剑乌贼，但作为普通百姓的食物却广受好评。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40591,
@@ -48357,7 +54552,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "玄水虾",
+      "desc_zh": "无二虾的一种，经年累月之后身体的绿色加重了的个体。被比作居住在玄水连山的庵中的老仙，因此也有人称之为仙人虾。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40592,
@@ -48396,7 +54596,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "夜刀神",
+      "desc_zh": "阻止开垦的湿地妖怪，留名于延夏古代民谣当中的甲鳞纲魔物。被僧侣封印在了幻海流中，并受到了永远彷徨于此的诅咒。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40593,
@@ -48435,7 +54640,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "苍鹭鳗",
+      "desc_zh": "出生于苍鹭河的鳗鱼长大了许多，为了寻求更多的食物而来到了无二江。虽然味道不太好，但作为出人头地的象征，还是有很多人愿意将其食用。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40594,
@@ -48474,7 +54684,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "乌贝",
+      "desc_zh": "拥有深黑色的壳的双壳贝。有些个体甚至会长到1星尺那么大，来到浅滩之后就如同沐浴的乌鸦一般。壳的内侧是漂亮的珍珠色。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40595,
@@ -48513,7 +54728,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "无二虾虎",
+      "desc_zh": "从太阳神草原南下而来的亚特虾虎。在它们的眼中，以太丰富的幻海流就如同神圣不可侵犯的圣域一般，喜欢在那里自由游走。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40596,
@@ -48552,7 +54772,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "彩虹鳟",
+      "desc_zh": "受到幻海流的影响，呈现出淡淡的彩虹色。鱼皮可以用来加工，深受东方工匠们的重视，选择在其光泽处于最佳状态之时钓起为宜。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40597,
@@ -48591,7 +54816,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "返祖鲶鱼精",
+      "desc_zh": "在泥中好吃懒做的鲶鱼精返祖之后的形象。想让怠惰的鲶鱼精干活的时候，就得威胁它们说要是再这么懒就让它们变成返祖鲶鱼精。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40598,
@@ -48630,7 +54860,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "无二鳄",
+      "desc_zh": "在东方流传着这样一个故事，来自月球的白色兔子想要过河，于是就用河里的鱼排成一排，用它们的身体为自己搭建了一座桥。等到下次再见到那只兔子，那些鱼似乎准备要把它生吞活剥了。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40599,
@@ -48669,7 +54904,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "银鳞五色",
+      "desc_zh": "银色鱼鳞搭配红黑色的鱼身，非常美丽的锦鲤。这样的色彩是由幻海流天然形成的，在鲤鱼养殖人员的眼中，它们就像金块游走在水中一样。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40529,
@@ -48708,7 +54948,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幻光腔棘鱼",
+      "desc_zh": "受到高浓度以太的影响，体表半结晶化的腔棘鱼。像是指引着幻海流一样，会游在幻海流的最前面。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40549,
@@ -48747,7 +54992,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幻海求仙",
+      "desc_zh": "受到高浓度以太的影响，体表半结晶化的隆头鱼。像是指引着幻海流一样，会游在幻海流的最前面。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40569,
@@ -48786,7 +55036,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幻海大蛇",
+      "desc_zh": "受到高浓度以太的影响，体表半结晶化的海蛇。像是指引着幻海流一样，会游在幻海流的最前面。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40589,
@@ -48825,7 +55080,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幻海骨舌鱼",
+      "desc_zh": "受到高浓度以太的影响，体表半结晶化的东洲巨骨舌鱼。像是指引着幻海流一样，会游在幻海流的最前面。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40540,
@@ -48864,7 +55124,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "塔尼瓦",
+      "desc_zh": "其名在南洋群岛的语言中意为“危险的鲨鱼”。据传父母们躺下的巨大身躯形成了多个岛屿，孩子们为了守护父母于是就在岛的附近游来游去。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40560,
@@ -48903,7 +55168,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "琉璃龙",
+      "desc_zh": "与传说中的红龙一起支配了从红玉海到黄金港整片海域的琉璃色巨大水生生物。还有种说法称它是与青龙争夺过名号的瑞兽。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40580,
@@ -48942,7 +55212,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "狱之蟹",
+      "desc_zh": "通过熔岩硬化体表，在蟹茹滨生活过的拥剑蟹。在面对外敌时虽然变得很强，但后背却意外变得很热，为了将熔岩冷却于是潜入了海底。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 40600,
@@ -48981,7 +55256,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "梅泉宝龟",
+      "desc_zh": "壳上长出了红梅的长寿龟。似乎是梅泉乡的某棵树上的一角突然想要去水里游泳，于是便拥有了龟的身躯。梅花即使身在水中依然在不停地绽放。",
+      "record_zh": "河川",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 39912,
@@ -49020,7 +55300,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "战女神之圣盾",
+      "desc_zh": "被比作战争神哈罗妮的盾牌的甲壳类。虽然原因不明，不过近年来询问这类生物为什么不变形的冒险者开始增多了。对此，专家们也是无法给出一个标准的答案。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 39809,
@@ -49059,7 +55344,12 @@ const FISH_INFO = [
       "zone_ja": "アム・アレーン",
       "zone_de": "Amh Araeng",
       "zone_fr": "Amh Araeng",
-      "zone_ko": "아므 아랭"
+      "zone_ko": "아므 아랭",
+      "name_zh": "黄遁鱼",
+      "desc_zh": "有着黄色鳞片的遁鱼。因为实在是过于好看，人们经常会把它们比作是拿巴示家王族逃离光之泛滥时不慎掉进沙海里的宝石。",
+      "record_zh": "沙海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "安穆·艾兰"
     },
     {
       "id": 39810,
@@ -49098,7 +55388,12 @@ const FISH_INFO = [
       "zone_ja": "レイクランド",
       "zone_de": "Seenland",
       "zone_fr": "Grand-Lac",
-      "zone_ko": "레이크랜드"
+      "zone_ko": "레이크랜드",
+      "name_zh": "得到宽恕的忧郁",
+      "desc_zh": "人们为这种鱼到底是白化了的鱼呢还是鱼型的食罪灵而争论不休。不过，有些从废船街移居到水晶都的人说，这种鱼的味道不知道为什么尝起来跟妙料差不多，大自然可真神奇啊。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "雷克兰德"
     },
     {
       "id": 39815,
@@ -49137,7 +55432,12 @@ const FISH_INFO = [
       "zone_ja": "コルシア島",
       "zone_de": "Kholusia",
       "zone_fr": "Kholusia",
-      "zone_ko": "콜루시아 섬"
+      "zone_ko": "콜루시아 섬",
+      "name_zh": "油膜鱼",
+      "desc_zh": "这种鱼彩虹色的鱼身看起来就像是水面的油膜。其原因可能是由于瀑布附近的水质中富含溶解的铁，它们为了适应环境而长出了氧化皮膜。这种颜色也被认为是一种特殊的拟态。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "珂露西亚岛"
     },
     {
       "id": 39816,
@@ -49176,7 +55476,12 @@ const FISH_INFO = [
       "zone_ja": "テンペスト",
       "zone_de": "Tempest",
       "zone_fr": "La Tempête",
-      "zone_ko": "템페스트"
+      "zone_ko": "템페스트",
+      "name_zh": "贡萨洛蛞蝓",
+      "desc_zh": "色彩鲜艳的棘皮动物。在珂露西亚岛的传说故事中，它是一位大臣，随着自己侍奉的王子漂流到了深海。当王子回到地面上时，它出于喜爱选择了继续留在深海中生活。",
+      "record_zh": "近海",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "黑风海"
     },
     {
       "id": 41401,
@@ -49215,7 +55520,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "环间罗非鱼",
+      "desc_zh": "在被用于水质调查的同种鱼类中寿命更长，更适合持续追踪调查的鱼种。有的研究员会根据其面部形状对部分个体另起别名。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 41402,
@@ -49254,7 +55564,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "杜蒂娜鱼",
+      "desc_zh": "统领帕克夏鱼群的女王。对于悌阳象族大王帕克夏而言，王后杜蒂娜是唯一一位能镇得住自己的人物，人们心怀敬畏之心也将此鱼冠以了杜蒂娜之名。",
+      "record_zh": "海岸",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 41403,
@@ -49293,7 +55608,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "摩耶鳄",
+      "desc_zh": "不知是何原因，过度成长的幻泉之王。为了怀念在曾经盛行的沐浴中去向不明的苦行僧们，人们逐渐将这种鳄鱼奉作他们灵魂的守护者。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 41404,
@@ -49332,7 +55652,12 @@ const FISH_INFO = [
       "zone_ja": "嘆きの海",
       "zone_de": "Mare Lamentorum",
       "zone_fr": "Mare Lamentorum",
-      "zone_ko": "비탄의 바다"
+      "zone_ko": "비탄의 바다",
+      "name_zh": "荧光死亡蠕虫",
+      "desc_zh": "喜欢栖息在洞穴深处的死亡蠕虫。由于受到不停落在水面的菌类孢子影响，据说在昏暗的水底会发出淡淡的荧光色。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "叹息海"
     },
     {
       "id": 41405,
@@ -49371,7 +55696,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "运行星",
+      "desc_zh": "总是游在洄游星族群先头的鱼类。被认为具有优秀的磁场感应能力，承担着左右族群生死的重大责任。",
+      "record_zh": "湖泊",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 41406,
@@ -49410,7 +55740,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "额外维度实体-852738",
+      "desc_zh": "拥有巨大眼球状器官的宇宙生物。如果采用它其实是来自其他宇宙的观察媒介这一假说，那它必然能够比普通个体储存更多的情报量。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 41058,
@@ -49449,7 +55784,12 @@ const FISH_INFO = [
       "zone_ja": "嘆きの海",
       "zone_de": "Mare Lamentorum",
       "zone_fr": "Mare Lamentorum",
-      "zone_ko": "비탄의 바다"
+      "zone_ko": "비탄의 바다",
+      "name_zh": "小骨鱼",
+      "desc_zh": "鱼皮内长有密集的小鱼骨，即便是做成标本也不会导致其轮廓发生变化。据说这种鱼含有大量有益软骨的成分，因此被认为具有改善腰痛的效果。",
+      "record_zh": "湖泊",
+      "region_zh": "星外天域",
+      "zone_zh": "叹息海"
     },
     {
       "id": 41059,
@@ -49488,7 +55828,12 @@ const FISH_INFO = [
       "zone_ja": "ガレマルド",
       "zone_de": "Garlemald",
       "zone_fr": "Garlemald",
-      "zone_ko": "갈레말드"
+      "zone_ko": "갈레말드",
+      "name_zh": "小猫鲱鱼",
+      "desc_zh": "以鲜味以及高蛋白质而闻名的小型淡水鲱鱼。用这种鱼的鱼肉制作的猫粮，即便是已经嘴刁的帝都的猫咪们也会无法自拔。",
+      "record_zh": "河川",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "加雷马"
     },
     {
       "id": 41061,
@@ -49527,7 +55872,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "黄尾鱼",
+      "desc_zh": "在萨维奈岛语中被冠以“黄色尾巴”之名的中型青背鱼。据魔法大学医学系的研究，这种鱼营养极为丰富，具有缓解视力下降的效果。",
+      "record_zh": "海岸",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 41419,
@@ -49566,7 +55916,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "金箔龙虾",
+      "desc_zh": "为了从宇宙空间的特殊以太漩涡中保护自己，而在外壳上形成了一层薄膜。煮熟后这层薄膜会剥离形成独特的鲜味，并将虾身染成金色。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 41298,
@@ -49605,7 +55960,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "黑木块",
+      "desc_zh": "暗褐色沉重的鱼身仿佛沉在水底的拉凯提卡巨树的枯树枝。所有想要在阴影中寻求庇护的小鱼都会被它捕食。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 41299,
@@ -49644,7 +56004,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "隆卡金块",
+      "desc_zh": "黄金色的巨大身躯让人联想到已经遗失的古代隆卡秘宝。不过要想让鱼变成金块，还需要隆卡神官一族代代相传的秘术才行。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 41302,
@@ -49683,7 +56048,12 @@ const FISH_INFO = [
       "zone_ja": "ラケティカ大森林",
       "zone_de": "Der Große Wald Rak'tika",
       "zone_fr": "Rak'tika",
-      "zone_ko": "라케티카 대삼림"
+      "zone_ko": "라케티카 대삼림",
+      "name_zh": "金币鱼",
+      "desc_zh": "拥有金色的鳞片，长大后体型会变得扁平，因此被称为金币幼鱼。如果被水中的“金币”吸引，很可能会踏入意想不到的深水区。",
+      "record_zh": "湖泊",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "拉凯提卡大森林"
     },
     {
       "id": 41300,
@@ -49722,7 +56092,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "丰饶虹鳉",
+      "desc_zh": "据说到访妖灵乡的水晶公看到这种深蓝色的鱼，让他回想起了故乡的大海。在诺弗兰特地区，这种体色的鱼也能让人怀念起已经失去的南洋景色。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 41301,
@@ -49761,7 +56136,12 @@ const FISH_INFO = [
       "zone_ja": "イル・メグ",
       "zone_de": "Il Mheg",
       "zone_fr": "Il Mheg",
-      "zone_ko": "일 메그"
+      "zone_ko": "일 메그",
+      "name_zh": "圣法斯里克的石头脑袋",
+      "desc_zh": "被冠以在孚布特王国长期苦行的圣人——圣法斯里克之名的鱼类。因拥有如同那位顽固的圣人一样坚硬的脑袋而得名。",
+      "record_zh": "河川",
+      "region_zh": "诺弗兰特",
+      "zone_zh": "伊尔美格"
     },
     {
       "id": 41407,
@@ -49800,7 +56180,12 @@ const FISH_INFO = [
       "zone_ja": "ラヴィリンソス",
       "zone_de": "Labyrinthos",
       "zone_fr": "Le Labyrinthos",
-      "zone_ko": "라비린토스"
+      "zone_ko": "라비린토스",
+      "name_zh": "潜龙",
+      "desc_zh": "栖息于淡水水域深处的稀有古代生物，有着“沉于水中的蜥蜴”的别称。通过驱使将近身体长度一半的扁平尾巴在水中移动。",
+      "record_zh": "河川",
+      "region_zh": "北洋地域",
+      "zone_zh": "迷津"
     },
     {
       "id": 41408,
@@ -49839,7 +56224,12 @@ const FISH_INFO = [
       "zone_ja": "サベネア島",
       "zone_de": "Thavnair",
       "zone_fr": "Thavnair",
-      "zone_ko": "사베네어 섬"
+      "zone_ko": "사베네어 섬",
+      "name_zh": "嘎儿鱼",
+      "desc_zh": "一种形似鲸鱼的古代鱼，曾发现过体长近20星尺的个体。它的名字来自于魔法大学里从事鱼类研究的嘎儿教授。这位敖龙族教授有着部分近东的血统，在一次对故乡的大规模调查中首次发现了这种鱼。",
+      "record_zh": "近海",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "萨维奈岛"
     },
     {
       "id": 41409,
@@ -49878,7 +56268,12 @@ const FISH_INFO = [
       "zone_ja": "ガレマルド",
       "zone_de": "Garlemald",
       "zone_fr": "Garlemald",
-      "zone_ko": "갈레말드"
+      "zone_ko": "갈레말드",
+      "name_zh": "异形雪棘",
+      "desc_zh": "棘刺状的鱼鳍可以防止自身被捕食者一口吞下。受到了不冻池水中以太的影响，体表浮现出雪花结晶花纹，这种花纹似乎具有拟态效果。",
+      "record_zh": "湖泊",
+      "region_zh": "伊尔萨巴德",
+      "zone_zh": "加雷马"
     },
     {
       "id": 41410,
@@ -49917,7 +56312,12 @@ const FISH_INFO = [
       "zone_ja": "エルピス",
       "zone_de": "Elpis",
       "zone_fr": "Elpis",
-      "zone_ko": "엘피스"
+      "zone_ko": "엘피스",
+      "name_zh": "餐叉尾",
+      "desc_zh": "这种鱼的特点是如同叉子状分开的尾鳍。虽然某位不知名的创作者以用鱼类的骨头制作餐具为起点创造了该种生物，但结果并不理想。",
+      "record_zh": "湖泊",
+      "region_zh": "古代世界",
+      "zone_zh": "厄尔庇斯"
     },
     {
       "id": 41411,
@@ -49956,7 +56356,12 @@ const FISH_INFO = [
       "zone_ja": "嘆きの海",
       "zone_de": "Mare Lamentorum",
       "zone_fr": "Mare Lamentorum",
-      "zone_ko": "비탄의 바다"
+      "zone_ko": "비탄의 바다",
+      "name_zh": "优雅兔耳",
+      "desc_zh": "拥有异常卷曲外壳的头足类生物。月球上的兔兔族将该生物螺旋状的美丽外壳比作自己的耳朵，授予了其名誉兔兔族的称号。",
+      "record_zh": "魔泉",
+      "region_zh": "星外天域",
+      "zone_zh": "叹息海"
     },
     {
       "id": 41412,
@@ -49995,7 +56400,12 @@ const FISH_INFO = [
       "zone_ja": "ウルティマ・トゥーレ",
       "zone_de": "Ultima Thule",
       "zone_fr": "Ultima Thulé",
-      "zone_ko": "울티마 툴레"
+      "zone_ko": "울티마 툴레",
+      "name_zh": "星鲸",
+      "desc_zh": "这种生物被人们认为是遨游在群星之间，能够一口吞掉整个星球的银河鲸。也有人认为这种生物是海德林的密西迪亚地区传说中登场的船只的原型。",
+      "record_zh": "宇宙",
+      "region_zh": "星外天域",
+      "zone_zh": "天外天垓"
     },
     {
       "id": 43664,
@@ -50034,7 +56444,12 @@ const FISH_INFO = [
       "zone_ja": "トライヨラ",
       "zone_de": "Tuliyollal",
       "zone_fr": "Tuliyollal",
-      "zone_ko": "툴라이욜라"
+      "zone_ko": "툴라이욜라",
+      "name_zh": "食蚊鱼",
+      "desc_zh": "一种卵胎生的青鳉。曾经被投放用于驱除害虫，现在在图莱尤拉依然能见到。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "图莱尤拉"
     },
     {
       "id": 43665,
@@ -50073,7 +56488,12 @@ const FISH_INFO = [
       "zone_ja": "トライヨラ",
       "zone_de": "Tuliyollal",
       "zone_fr": "Tuliyollal",
-      "zone_ko": "툴라이욜라"
+      "zone_ko": "툴라이욜라",
+      "name_zh": "佩鲁蛙",
+      "desc_zh": "散发着金黄色光泽的小青蛙。佩鲁佩鲁族将它视作财运的象征，甚至还有旅行商人把它放在壶中饲养。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "图莱尤拉"
     },
     {
       "id": 43666,
@@ -50112,7 +56532,12 @@ const FISH_INFO = [
       "zone_ja": "トライヨラ",
       "zone_de": "Tuliyollal",
       "zone_fr": "Tuliyollal",
-      "zone_ko": "툴라이욜라"
+      "zone_ko": "툴라이욜라",
+      "name_zh": "暗银脂鲤",
+      "desc_zh": "一种暗银色的淡水鱼，身上的墨色花纹十分有特点。图莱尤拉的孩子们几乎都对这种鱼印象深刻，因为只要去过水边，基本上都难逃它的一咬。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "图莱尤拉"
     },
     {
       "id": 43667,
@@ -50151,7 +56576,12 @@ const FISH_INFO = [
       "zone_ja": "トライヨラ",
       "zone_de": "Tuliyollal",
       "zone_fr": "Tuliyollal",
-      "zone_ko": "툴라이욜라"
+      "zone_ko": "툴라이욜라",
+      "name_zh": "理王鱼",
+      "desc_zh": "一种从外面引进的品种。在图莱尤拉人口快速增长的时期，理王古鲁加加分析出今后可能会遭遇粮食问题，于是提早做出了准备，向自然环境中投放了这种便于食用的品种。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "图莱尤拉"
     },
     {
       "id": 43668,
@@ -50190,7 +56620,12 @@ const FISH_INFO = [
       "zone_ja": "トライヨラ",
       "zone_de": "Tuliyollal",
       "zone_fr": "Tuliyollal",
-      "zone_ko": "툴라이욜라"
+      "zone_ko": "툴라이욜라",
+      "name_zh": "星尘虾",
+      "desc_zh": "栖息在星尘海中的小型虾。图莱尤拉人喜欢将其油炸，然后搭配各类酱汁食用。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "图莱尤拉"
     },
     {
       "id": 43669,
@@ -50229,7 +56664,12 @@ const FISH_INFO = [
       "zone_ja": "トライヨラ",
       "zone_de": "Tuliyollal",
       "zone_fr": "Tuliyollal",
-      "zone_ko": "툴라이욜라"
+      "zone_ko": "툴라이욜라",
+      "name_zh": "酒鬼鱼",
+      "desc_zh": "外形看起来像是一张醉汉的红脸，酒鬼一名因此而来。如今已经很少有人用尤卡巨人语的原名来称呼它了。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "图莱尤拉"
     },
     {
       "id": 43670,
@@ -50268,7 +56708,12 @@ const FISH_INFO = [
       "zone_ja": "トライヨラ",
       "zone_de": "Tuliyollal",
       "zone_fr": "Tuliyollal",
-      "zone_ko": "툴라이욜라"
+      "zone_ko": "툴라이욜라",
+      "name_zh": "幽魂鱼",
+      "desc_zh": "银白色的鳞片总是闪闪发光，有时甚至看起来像是透明的。这种鱼比较亲近人类，看到有人出现就会主动靠近。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "图莱尤拉"
     },
     {
       "id": 43671,
@@ -50307,7 +56752,12 @@ const FISH_INFO = [
       "zone_ja": "トライヨラ",
       "zone_de": "Tuliyollal",
       "zone_fr": "Tuliyollal",
-      "zone_ko": "툴라이욜라"
+      "zone_ko": "툴라이욜라",
+      "name_zh": "镰鳍鲳鲹",
+      "desc_zh": "一种银色的鱼，身上的黑点好像墨汁滴落的痕迹。这种鱼警惕心很强，平时会躲在岩石后面，一旦察觉到捕食者的气息便会瞬间逃走。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "图莱尤拉"
     },
     {
       "id": 43672,
@@ -50346,7 +56796,12 @@ const FISH_INFO = [
       "zone_ja": "トライヨラ",
       "zone_de": "Tuliyollal",
       "zone_fr": "Tuliyollal",
-      "zone_ko": "툴라이욜라"
+      "zone_ko": "툴라이욜라",
+      "name_zh": "竖笛鱼",
+      "desc_zh": "身形极其细长的海水鱼。有人偶然发现它头朝下游泳的身姿像极了竖笛，因此选了它做图拉尔勇连队鼓笛部队的徽章。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "图莱尤拉"
     },
     {
       "id": 43673,
@@ -50385,7 +56840,12 @@ const FISH_INFO = [
       "zone_ja": "トライヨラ",
       "zone_de": "Tuliyollal",
       "zone_fr": "Tuliyollal",
-      "zone_ko": "툴라이욜라"
+      "zone_ko": "툴라이욜라",
+      "name_zh": "蓝色钱包",
+      "desc_zh": "身上的鱼鳞看起来就像是大大小小的金币叠在一起，因此人们将它比作装满了零钱的钱包。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "图莱尤拉"
     },
     {
       "id": 43674,
@@ -50424,7 +56884,12 @@ const FISH_INFO = [
       "zone_ja": "トライヨラ",
       "zone_de": "Tuliyollal",
       "zone_fr": "Tuliyollal",
-      "zone_ko": "툴라이욜라"
+      "zone_ko": "툴라이욜라",
+      "name_zh": "金矛鱼",
+      "desc_zh": "一种大型海水鱼，金色的巨大鱼鳍常被形容成一把长矛。船员们将它视作保护王都港口免受外敌侵害的守护者，既喜爱又尊敬。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "图莱尤拉"
     },
     {
       "id": 43675,
@@ -50463,7 +56928,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "海羊驼",
+      "desc_zh": "一种小型咸水鱼。其生活的咸水湖据说曾经是大海的一部分。因形似羊驼而得名。",
+      "record_zh": "盐湖",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 43676,
@@ -50502,7 +56972,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "大理石手斧",
+      "desc_zh": "据传是尤卡巨人族最强战士哀叹之时掉落的手斧诞生出的鱼。其中复杂的感情都在体表通过混色显现了出来。",
+      "record_zh": "盐湖",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 43677,
@@ -50541,7 +57016,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "抓星虾",
+      "desc_zh": "拳头大小的甲壳类，长有一双巨大的钳子。在星空倒映的水中挥舞着钳子游动，试图用钳子抓住水中的星星。",
+      "record_zh": "盐湖",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 43678,
@@ -50580,7 +57060,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "奥阔鳟",
+      "desc_zh": "受到盐分浓度较高的水的影响，这种鱼本身的盐味也很大。无需调料也可以直接食用，深受尤卡巨人族的喜爱。",
+      "record_zh": "盐湖",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 43679,
@@ -50619,7 +57104,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "凿石刀",
+      "desc_zh": "扁平纤细的鱼身跟尤卡巨人族用来凿石的刀刃很像。没了鱼鳍的个体会被视为无法再继续打磨的老东西。",
+      "record_zh": "盐湖",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 43680,
@@ -50658,7 +57148,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "其瓦固鳅",
+      "desc_zh": "灰白色的体表被极细的盐晶包裹，一旦放到火上烤，本体就会收缩，导致体表的盐层看着像是大了一圈。",
+      "record_zh": "盐湖",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 43681,
@@ -50697,7 +57192,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "欧来欧来欧来",
+      "desc_zh": "曾经有一位艾欧泽亚博物学家到图拉尔调查生态。当见到这种鱼时，他表现出了十分困惑的态度，因为他实在无法想象这种长相的鱼竟然会是其瓦固盐池的顶级捕食者。当地协助调查的佩鲁佩鲁族人看到他在笔记中的暂名是“泳呆”，为了挽救这种鱼在国外的名声，便好心地告诉了他当地语言中的名字。不过或许是因为发音过于复杂，最后被记录下来的名字和原名略有偏差。如果那位博物学家知道这种鱼只会向左游动的话，或许就不会在名字里写出一个很接近“右侧”的发音了。",
+      "record_zh": "盐湖",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 43682,
@@ -50736,7 +57236,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "乌帕鲁",
+      "desc_zh": "一种性格懦弱的两栖动物，银白色的体色与盐池环境几乎融为一体。据传其名字是来源于胆小的尤卡巨人族，但真假未知。",
+      "record_zh": "盐湖",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 43683,
@@ -50775,7 +57280,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "流星银尾",
+      "desc_zh": "据传是太古时代降落在图拉尔大陆的陨石群燃烧残留形成的。月色下的鱼影犹如流星。",
+      "record_zh": "盐湖",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 43684,
@@ -50814,7 +57324,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "第一口",
+      "desc_zh": "据传是原初巨人卡瓦胡从湖中诞生时第一个含在口中的卵形鱼类。营养价值非常高。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 43685,
@@ -50853,7 +57368,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "奥阔水蛙",
+      "desc_zh": "卡瓦胡湖特有的一种青蛙。通常也就只有手掌那么大，但随着不断地成长,最终能大到接近佩鲁佩鲁族的腰部那么高。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 43686,
@@ -50892,7 +57412,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "泽托托",
+      "desc_zh": "拥有梦幻般体色的美丽淡水鱼。其名在尤卡巨人族的语言中有着“如同在世界尽头绽放的鲜花般的鱼”的意思。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 43687,
@@ -50931,7 +57456,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "半饱鳟",
+      "desc_zh": "佩鲁佩鲁族将其称为“可以饱腹的鱼”，尤卡巨人族将其称为“肉很少的鱼”，于是折中起了现在的名字。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 43688,
@@ -50970,7 +57500,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "深奥的证人",
+      "desc_zh": "一种茶褐色的鱼，体型巨大，经常悠然地在卡瓦胡湖中游动。在不要忘却的深奥中刻有着大量记录历史的壁画，这种鱼自古以来一直在见证着尤卡巨人族的荣枯盛衰。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 43689,
@@ -51009,7 +57544,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "克扎玛乌跳鱼",
+      "desc_zh": "一种能够跳跃的鱼，利用翅膀一样的鱼鳍在各个水域之间移动。它的这种行为被人们认为是为了捕食虫类而更换狩猎环境。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43690,
@@ -51048,7 +57588,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "水没睡鱼",
+      "desc_zh": "待在泥土中一动不动，看起来就像是睡着了，但其实很多时候都是醒着的。一旦有大意的猎物靠近，就会被它迅速生吞。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43691,
@@ -51087,7 +57632,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "剧毒染色蛙",
+      "desc_zh": "能分泌剧毒的青蛙。哈努族为了将自身的羽毛染成别的颜色，好像还专门利用了这种毒。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43692,
@@ -51126,7 +57676,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "花褶玛塔蛇颈龟",
+      "desc_zh": "一种性情温和的乌龟。外形很有迷惑性，能够伪装成落叶和岩石。这一点令它躲过了很多天敌的威胁。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43693,
@@ -51165,7 +57720,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "巨蛋大蛇",
+      "desc_zh": "一种大型蛇类。奇怪的名字源自当地的哈努族语言。据说这种蛇在产卵期攻击性极强，哈努族起这个名字似乎也是为了警醒自己要像这种蛇一样保护蛋的安全。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43694,
@@ -51204,7 +57764,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "大盘蟹",
+      "desc_zh": "广泛分布于尤卡图拉尔河川当中，经常会出现在各种族的餐桌上。作为螃蟹来说，其身形巨大，甚至需要用大盘来装。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43695,
@@ -51243,7 +57808,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "牙签鱼",
+      "desc_zh": "会通过猎物的伤口和肛门进入对方体内，从内部吞噬肉体的凶猛鱼类。如果不小心被这种鱼围住，那只能生死看天了。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43696,
@@ -51282,7 +57852,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "利齿脂鲤",
+      "desc_zh": "茶褐色的斑纹体表非常适合隐匿在泥土中。牙齿锋利且动作敏捷，一旦发现猎物便可迅速发起攻击。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43697,
@@ -51321,7 +57896,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "浮木鲶鱼",
+      "desc_zh": "拥有树皮般的体表花纹，主要栖息在浮木的裂缝之中。脂肪较多的个体比较柔软，深受哈努族的喜爱。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43698,
@@ -51360,7 +57940,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "火风鱼",
+      "desc_zh": "一种小型淡水鱼，拥有火红的身体和惊人的速度，因而被哈努族称为“火焰之风”。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43699,
@@ -51399,7 +57984,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "青铜琵琶鱼",
+      "desc_zh": "偏暗的青绿色身体如同水中的青铜。扁平的外形令这种鱼可以自由潜入岩石和树木当中，通过食用青苔维生。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43700,
@@ -51438,7 +58028,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "矛丽鱼",
+      "desc_zh": "原产于图拉尔大陆的身形细长的丽鱼。有如丝绸一般美丽的鱼鳍，但因为有着强烈的斗争本能，所以鱼鳍多少都有点破损。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43701,
@@ -51477,7 +58072,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "火焰丽鱼",
+      "desc_zh": "有很多鱼会被统称为“孔雀鲈”，火焰丽鱼也是其中一种。不但外形仿佛火焰燃烧，性格也是十分火爆。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43702,
@@ -51516,7 +58116,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "佩鲁灾星",
+      "desc_zh": "凶猛的肉食鱼类，下颚长着两颗锋利的牙齿。有时会从水中一跃而起狙击地上的猎物，尤其是身形娇小的佩鲁佩鲁族特别容易被盯上。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43703,
@@ -51555,7 +58160,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "巨型利齿脂鲤",
+      "desc_zh": "原产于生息河岸流域的大型鱼类。生性狡诈，会在河底伪装成石头，想要藏进石头阴影中的小鱼一旦靠近就会变成它的盘中餐。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43704,
@@ -51594,7 +58204,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "大舌头苦鱼",
+      "desc_zh": "同种鱼类广泛分布于尤卡图拉尔，而大舌头瀑布潭一带的个体则喜欢乘着瀑流飞起来捕食飞虫。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43705,
@@ -51633,7 +58248,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "断舌处刑人",
+      "desc_zh": "拥有锋利钳子的古代甲壳类生物。在尤卡巨人族的黄金期，它会被用来剪断作伪证的罪人的舌头。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43706,
@@ -51672,7 +58292,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "玉米鲦鱼",
+      "desc_zh": "原产于图拉尔大陆的鱼类，总是被比作玉米。不过看到那松软泛黄的鱼身，再加上适合食用的特性，的确跟玉米十分相似。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43707,
@@ -51711,7 +58336,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "浮虹鱼",
+      "desc_zh": "一种拥有七彩鳞片的鱼。根据这个特点，哈努族用“浮在空中的彩虹”来给它命名。每逢节庆的时候，哈努族就会烹饪这种鱼来进行庆贺。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43708,
@@ -51750,7 +58380,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "虹彩虹鳉",
+      "desc_zh": "颜色鲜艳的淡水鱼，栖息在虹彩水底附近。是晚年前往图拉尔大陆旅行的萨雷安博物学家为其命名的。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43709,
@@ -51789,7 +58424,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "团子鱼",
+      "desc_zh": "背鳍巨大的小型淡水鱼。哈努族会将其作为鱼团子的材料食用，所以才起了这样一个直截了当的名字。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43710,
@@ -51828,7 +58468,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "条纹牙签鱼",
+      "desc_zh": "一种牙签鱼，身上的条纹黄黑相间。这种条纹是在模仿有毒生物特有的警戒色，能够令它避免遭到捕食。但其实并没有毒，而且非常美味。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43711,
@@ -51867,7 +58512,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "尖陶乐鲶",
+      "desc_zh": "一种大型鲶鱼，主要特征为身体两侧有像钉子一样的并排凸起。抓住其尾巴挥舞的话，打人应该比棍棒还疼。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43712,
@@ -51906,7 +58556,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "圆点刺魟",
+      "desc_zh": "栖息在虹彩水底的鳐鱼的同伴。令人印象深刻的白色圆点花纹会让人搞不清楚它的眼睛在哪里，起到迷惑敌人的效果。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43713,
@@ -51945,7 +58600,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "黄单丽鱼",
+      "desc_zh": "有很多鱼会被统称为“孔雀鲈”，黄单丽鱼也是其中一种。体表长有带状花纹。虽然看起来很显眼，但却很善于隐藏在水草之中。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43714,
@@ -51984,7 +58644,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "铲鼻鲶",
+      "desc_zh": "尖尖向上的嘴巴可以用来挖掘河底捕食虫子和微生物。长长的须子起到了将挖掘时的泥土拨开的作用。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 43715,
@@ -52023,7 +58688,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "闪烁鱼影",
+      "desc_zh": "银白色的鱼鳞受到阳光照射后会微微泛着红光。由于在水中游走时会散发圆形的光，因此会给人造成是几只一起游的错觉。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43716,
@@ -52062,7 +58732,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "乌托姆黎明",
+      "desc_zh": "一种色彩艳丽的鱼。曾经有著名诗人称赞其“如同在乌托姆地平线看到的黎明”，因而得名。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43717,
@@ -52101,7 +58776,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "魣鳉",
+      "desc_zh": "拥有着茶褐色的背部和白色腹部的鱼。虽是青鳉的同类，但只能长到灵豹之民手掌大小。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43718,
@@ -52140,7 +58820,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "钓神基富丽鱼",
+      "desc_zh": "亚克特尔树海特有的丽鱼。在灵豹之民中流传着这样一个传说，说它受到了湖里神灵的喜爱，被赐予了华丽的衣服。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43719,
@@ -52179,7 +58864,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "红豹帆鳍鱼",
+      "desc_zh": "一种淡水鱼。背鳍好像一张船帆，几乎和身体一样大小，游泳时十分优雅。喜欢在平稳的陷落湖岸边游泳。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43720,
@@ -52218,7 +58908,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "隐白",
+      "desc_zh": "名字源于灵豹之民的语言。身上长有独具特色的花纹，在水面受到阳光照射时能起到迷彩的作用。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43721,
@@ -52257,7 +58952,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "蚓螈",
+      "desc_zh": "一种古老的爬虫类，看起来像是蚯蚓和蛇的同类。表皮上有乳液和毒液等的分泌腺，用于保护自身。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43722,
@@ -52296,7 +58996,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "镜鲤",
+      "desc_zh": "拥有如古镜一般的鱼鳞，会以鱼鳞反射制造附近浮木的朦胧倒影来隐匿自身行踪。性格温顺，游动时也是不慌不忙。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43723,
@@ -52335,7 +59040,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "天坑太阳",
+      "desc_zh": "名字源于灵豹之民的语言。那又红又圆的身形就如同太阳落入了水中。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43724,
@@ -52374,7 +59084,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "赤血的枯叶",
+      "desc_zh": "栖息于赤血天坑的鱼。曾经在古战场有很多树木被战火毁坏，当时有大量烧焦的叶子落入天坑之中，它就是在那个时候学会了模仿枯叶。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43725,
@@ -52413,7 +59128,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "天使之母",
+      "desc_zh": "形状独特的鱼鳍看起来就像张开的翅膀。与它同种的鱼广泛分布于世界各地，但只有它把古老的形态完全保留到了现在。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43726,
@@ -52452,7 +59172,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "亚克特尔蝾螈",
+      "desc_zh": "体型巨大的两栖动物，主要潜伏在陷落湖中。为了随时生吞猎物，它一直张开大口在暗处等待时机到来。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43727,
@@ -52491,7 +59216,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "黑骨舌鱼",
+      "desc_zh": "身体带有金属质感，发出黑色光辉的古代鱼。在过去的种族敌对时期，它似乎还被拿来当作制作铠甲的材料。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43728,
@@ -52530,7 +59260,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "云空鱼",
+      "desc_zh": "近年发现的淡水鱼，但始终没有调查清楚更多的信息。它的眼睛被鱼鳞覆盖，似乎能通过视觉以外的手段来察觉周围的情况。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43729,
@@ -52569,7 +59304,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "白烬龙虾",
+      "desc_zh": "原本拥有红褐色的甲壳，但在战争烧毁森林后，灰烬的成分让它的甲壳开始硬化，并逐渐变成了白色。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43730,
@@ -52608,7 +59348,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "金曦钝口螈",
+      "desc_zh": "一种金黄色的两栖动物，面部周围的胡须状部位会让人想起太阳，难免会让人猜测它与残留在附近遗迹中的太阳图案有所关联。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43731,
@@ -52647,7 +59392,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "角蛙",
+      "desc_zh": "一种青蛙，拥有与枯叶相近的褐色体色。眼睛上方长着类似叶茎的角，它好像很不喜欢自己的角的部分被取笑。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43732,
@@ -52686,7 +59436,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "泥土鱼",
+      "desc_zh": "栖息在水底的泥土中的鱼。由于是将泥土拨开再栖息其中，甚至会有人怀疑它们会不会就是从泥土中诞生的。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43733,
@@ -52725,7 +59480,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "图拉尔毒蜥蜴",
+      "desc_zh": "拥有剧毒的蜥蜴。其毒素对于辉鳞族来说无害，因此在过去的战争中，玛穆克一方还曾用其制作毒箭。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43734,
@@ -52764,7 +59524,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "亚克特尔鲶鱼",
+      "desc_zh": "栖息于加提卡海心中心的鲶鱼。非常粘人，辉鳞族中甚至还有人像养猫一样地喂养它们。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43735,
@@ -52803,7 +59568,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "脚尖鲶",
+      "desc_zh": "身体十分扁平的鲶鱼，即使是足尖小坑的浅滩，它也能潜藏其中。会主动接近进入天坑的人，用胡须挠对方的脚尖。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43736,
@@ -52842,7 +59612,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "格子丽鱼",
+      "desc_zh": "拥有黑白相间花纹的鱼。由于很像辉鳞族制作的手工作业的网笼，因此还获得了“鱼笼鱼”的别称。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43737,
@@ -52881,7 +59656,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "战地雀鳝",
+      "desc_zh": "为了换气有时会将头露出水面的鱼。由于当地居民都离开了献出的战地，它们似乎也是感到很寂寞。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43738,
@@ -52920,7 +59700,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "金红剑尾鱼",
+      "desc_zh": "拥有红色与金色的鲜艳体色的淡水鱼。这类颜色的鱼在乌托姆地平线很常见，所以有可能是被谁投放至此的。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43739,
@@ -52959,7 +59744,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "星粒鱼",
+      "desc_zh": "长有白色斑点的鲶鱼。根据尤卡巨人族的神秘传说，曾经生活在森林中的尤卡巨人族将夜空中的星星收集并封印了起来。之后这种鱼就出现了。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43740,
@@ -52998,7 +59788,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "完美的碟子",
+      "desc_zh": "无论测量哪个个体，都可以得到与正圆无限接近的数值。辉鳞族自古以来便将其用作仪式上的酒器。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43741,
@@ -53037,7 +59832,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "幻煌鱼",
+      "desc_zh": "由于受到陨石的特殊以太的影响，这种鱼能够发出淡淡的光芒，看起来仿佛梦幻中的生物。在玛穆克，人们会在婚礼上将这种鱼送给年轻的新人。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43742,
@@ -53076,7 +59876,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "细枝鲶",
+      "desc_zh": "细长的褐色鱼身是为了方便拟态成枯枝和树根而演化来的。它多少有些洁癖，会吞食青苔以保持生存环境的清洁。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43743,
@@ -53115,7 +59920,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "盲鼬鱼",
+      "desc_zh": "一种体色纯白的鱼，没有鱼鳞也没有视力。乍一看似乎并无自保之力，但其实它的以太器官很发达，能使用原始魔法来保全自身。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43744,
@@ -53154,7 +59964,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "亚克特尔鳄",
+      "desc_zh": "体型很大的鳄鱼，疑似通过与大海相连的地下水路游入。一旦被其巨大的身形拖入水中，就不知道会被带到哪里了。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43745,
@@ -53193,7 +60008,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "乌托姆提卡",
+      "desc_zh": "这种鱼的名字由两种语言组成，“乌托姆”为灵豹之民的语言，“提卡”则是辉鳞族的语言，其中包含了辉鳞族对上方森林的憧憬。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43746,
@@ -53232,7 +60052,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "鲨鱼鼻虾虎",
+      "desc_zh": "只看面容很像鲨鱼的小鱼。背部的蓝色直线花纹，还有头顶的金色纹样，更加凸显其孤傲的容貌。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43747,
@@ -53271,7 +60096,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "亚克特尔蟹",
+      "desc_zh": "主要栖息在与蓝色森林相通的洞窟内。被人们描述为引导灵豹之民走向冥界，引导辉鳞族走向天国的领路人。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43748,
@@ -53310,7 +60140,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "冥境睡鱼",
+      "desc_zh": "整体偏暗比较低调、但却拥有着鲜艳鱼鳞的美丽的鱼。游荡于外海中，但是会为了产卵而回到冥境天坑。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43749,
@@ -53349,7 +60184,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "网纹鲨",
+      "desc_zh": "原本是分布于苍茫洋西部的鲨鱼，后来一部分为了寻求猎物而游入了天坑，然后便定居于此。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 43750,
@@ -53388,7 +60228,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "骨尾查布鱼",
+      "desc_zh": "头部与身体都很结实，尾巴却柔软细长。有些个体的尾巴甚至是皮包骨的状态。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 43751,
@@ -53427,7 +60272,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "尼葵瑞皮鳟",
+      "desc_zh": "栖息于尼葵瑞皮河流域的内陆型鱼类。包括成长期和产卵期在内，会在一生当中移居多个湖泊。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 43752,
@@ -53466,7 +60316,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "帕利尤南丽鱼",
+      "desc_zh": "一种中型淡水鱼，会随着天气与水流而改变鱼鳞颜色。据说当其体色变为天空一样的蓝色时就代表雨水将至，变为泥土一样的褐色时就代表天空放晴。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 43753,
@@ -53505,7 +60360,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "夏劳尼鲑鱼",
+      "desc_zh": "一种会从外海向内陆洄游的鲑鱼。当出现在夏劳尼荒野附近区域时，身体会被染成鲜红色。自古便会被制成耐储存食品。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 43754,
@@ -53544,7 +60404,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "旅迹鳟",
+      "desc_zh": "栖息于特利湖的淡水鱼。崇灵之民会根据这种鱼的发育情况来观察季节的变化，从而决定迁徙的时期。",
+      "record_zh": "湖泊",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 43755,
@@ -53583,7 +60448,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "特利平鲶",
+      "desc_zh": "这种鱼能够通过三角形的巨大鱼鳍来支撑自己的巨大身形游动。因其游动方式非常平稳，所以迎曦之民的传统游泳法似乎将其作为了参考。",
+      "record_zh": "湖泊",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 43756,
@@ -53622,7 +60492,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "图拉尔鲟",
+      "desc_zh": "其黑色小粒的鱼卵是著名的美味佳肴。自古就被夏劳尼荒野人视为珍馐，其价格甚至要用黄金来衡量。",
+      "record_zh": "湖泊",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 43757,
@@ -53661,7 +60536,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "佐戈之核",
+      "desc_zh": "从大瀑布漂上来的核状生物。据说是积攒的环境以太造就了它，但真相未知。",
+      "record_zh": "云海",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 43758,
@@ -53700,7 +60580,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "云中缎带",
+      "desc_zh": "一种云海鱼，可以靠小小的翼膜敏锐地乘上大瀑布产生的上升气流四处游荡。从永结桥上看，就好像远处有蓝色缎带在舞动。",
+      "record_zh": "云海",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 43759,
@@ -53739,7 +60624,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "佐戈蝎",
+      "desc_zh": "浮游于佐戈海峡周围云海处的肉食性飞虾。有人曾看到过它们带着捕获的云海鱼，跃到桥上尽情享用的样子。",
+      "record_zh": "云海",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 43760,
@@ -53778,7 +60668,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "瀑布徨灵",
+      "desc_zh": "栖息于云海中的筒状半透明脊索动物。在共生菌和以太的影响下会发出微微的光，因此很容易被误认成亡灵。",
+      "record_zh": "云海",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 43761,
@@ -53817,7 +60712,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "佐戈秃鹰",
+      "desc_zh": "大型肉食性猛禽。主要以云海鱼为食，偶尔也会袭击过桥的人类。带着饭盒的时候尤其要小心它的身影。",
+      "record_zh": "云海",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 43762,
@@ -53856,7 +60756,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "云蜂",
+      "desc_zh": "依靠小小的翅膀在云海尽情飞翔的云海鱼。会在永结桥的桥脚筑巢，构建起以女王为顶点的社会结构，这一点和蜜蜂很相似。",
+      "record_zh": "云海",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 43763,
@@ -53895,7 +60800,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "飞天鱿鱼",
+      "desc_zh": "如跳舞般在云海跃动的鱿鱼。据说曾经有位旅行者为了弄清楚用它做出的鱿鱼干味道如何，拿着枪就从桥上跳了下去。",
+      "record_zh": "云海",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 43764,
@@ -53934,7 +60844,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "风暴鲨",
+      "desc_zh": "在那场超大的暴风雨之后，突然多了人报告在佐戈海峡的空中看到飞舞的鲨鱼。难道会有狂暴的龙卷风袭击永结桥吗？果然不能再多说什么了。",
+      "record_zh": "云海",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 43765,
@@ -53973,7 +60888,12 @@ const FISH_INFO = [
       "zone_ja": "ヘリテージファウンド",
       "zone_de": "Ewiges Erbe",
       "zone_fr": "L'Hoirie recouvrée",
-      "zone_ko": "헤리티지 파운드"
+      "zone_ko": "헤리티지 파운드",
+      "name_zh": "遗产鳅",
+      "desc_zh": "多年以来深受遗产之地居民喜爱的身形细长的鱼。对环境变化的耐受度极高，甚至熬过了雷之灾厄，得以继续繁殖。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "遗产之地"
     },
     {
       "id": 43766,
@@ -54012,7 +60932,12 @@ const FISH_INFO = [
       "zone_ja": "ヘリテージファウンド",
       "zone_de": "Ewiges Erbe",
       "zone_fr": "L'Hoirie recouvrée",
-      "zone_ko": "헤리티지 파운드"
+      "zone_ko": "헤리티지 파운드",
+      "name_zh": "边郊鼻鱼",
+      "desc_zh": "如同鼻子一样的细长部位其实是发达的嘴。轻易不会改变自身的生存方式，这一点和边郊镇的居民很像。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "遗产之地"
     },
     {
       "id": 43767,
@@ -54051,7 +60976,12 @@ const FISH_INFO = [
       "zone_ja": "ヘリテージファウンド",
       "zone_de": "Ewiges Erbe",
       "zone_fr": "L'Hoirie recouvrée",
-      "zone_ko": "헤리티지 파운드"
+      "zone_ko": "헤리티지 파운드",
+      "name_zh": "瓜仁太阳鱼",
+      "desc_zh": "繁殖力旺盛的鱼。在亚斯拉尼荒野的迎曦之民流传的神话中，它是从河川孕育的南瓜种子中诞生的。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "遗产之地"
     },
     {
       "id": 43768,
@@ -54090,7 +61020,12 @@ const FISH_INFO = [
       "zone_ja": "ヘリテージファウンド",
       "zone_de": "Ewiges Erbe",
       "zone_fr": "L'Hoirie recouvrée",
-      "zone_ko": "헤리티지 파운드"
+      "zone_ko": "헤리티지 파운드",
+      "name_zh": "虎纹大狗鱼",
+      "desc_zh": "来自亚历山德里亚的鱼和原产于亚斯拉尼荒野的鱼杂交所生。生命力很强，但却留不下后代。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "遗产之地"
     },
     {
       "id": 43769,
@@ -54129,7 +61064,12 @@ const FISH_INFO = [
       "zone_ja": "ヘリテージファウンド",
       "zone_de": "Ewiges Erbe",
       "zone_fr": "L'Hoirie recouvrée",
-      "zone_ko": "헤리티지 파운드"
+      "zone_ko": "헤리티지 파운드",
+      "name_zh": "黑莓鲈",
+      "desc_zh": "广泛分布于亚斯拉尼荒野，作为食用鱼深受大家喜爱。其白肉部分通过火烤之后会变得十分松软。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "遗产之地"
     },
     {
       "id": 43770,
@@ -54168,7 +61108,12 @@ const FISH_INFO = [
       "zone_ja": "ヘリテージファウンド",
       "zone_de": "Ewiges Erbe",
       "zone_fr": "L'Hoirie recouvrée",
-      "zone_ko": "헤리티지 파운드"
+      "zone_ko": "헤리티지 파운드",
+      "name_zh": "漂流鳟",
+      "desc_zh": "虽然终流地汇聚了各类废弃物，但并没有对这种鳟鱼的生活造成太大的影响。只可惜肉质已经受到污染，无法食用。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "遗产之地"
     },
     {
       "id": 43771,
@@ -54207,7 +61152,12 @@ const FISH_INFO = [
       "zone_ja": "ヘリテージファウンド",
       "zone_de": "Ewiges Erbe",
       "zone_fr": "L'Hoirie recouvrée",
-      "zone_ko": "헤리티지 파운드"
+      "zone_ko": "헤리티지 파운드",
+      "name_zh": "雷斗鱼",
+      "desc_zh": "散发着紫色的光游来游去的美丽的鱼。似乎是因为它刻意吞下了雷转质片，身体中积攒了雷力。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "遗产之地"
     },
     {
       "id": 43772,
@@ -54246,7 +61196,12 @@ const FISH_INFO = [
       "zone_ja": "ヘリテージファウンド",
       "zone_de": "Ewiges Erbe",
       "zone_fr": "L'Hoirie recouvrée",
-      "zone_ko": "헤리티지 파운드"
+      "zone_ko": "헤리티지 파운드",
+      "name_zh": "红腹雷锤",
+      "desc_zh": "通常是茶色的平淡无奇的鱼，一旦进入繁殖期就会变成鲜艳的婚姻色。其名字便是将鲜艳的体色比喻成了雷锤。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "遗产之地"
     },
     {
       "id": 43773,
@@ -54285,7 +61240,12 @@ const FISH_INFO = [
       "zone_ja": "ヘリテージファウンド",
       "zone_de": "Ewiges Erbe",
       "zone_fr": "L'Hoirie recouvrée",
-      "zone_ko": "헤리티지 파운드"
+      "zone_ko": "헤리티지 파운드",
+      "name_zh": "亚斯拉尼弓鳍鱼",
+      "desc_zh": "在穹顶出现之前便一直生活在亚斯拉尼荒野的鱼。茶褐色的外表能够适应荒野的环境，还可以潜入到带雷危险水域的深处。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "遗产之地"
     },
     {
       "id": 43774,
@@ -54324,7 +61284,12 @@ const FISH_INFO = [
       "zone_ja": "ヘリテージファウンド",
       "zone_de": "Ewiges Erbe",
       "zone_fr": "L'Hoirie recouvrée",
-      "zone_ko": "헤리티지 파운드"
+      "zone_ko": "헤리티지 파운드",
+      "name_zh": "雷鲽鱼",
+      "desc_zh": "能发出青绿色光的扁平的鱼。虽然有着不输宝石的美丽外形，但由于生息在十分危险的区域，很少与人接触。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "遗产之地"
     },
     {
       "id": 43775,
@@ -54363,7 +61328,12 @@ const FISH_INFO = [
       "zone_ja": "ヘリテージファウンド",
       "zone_de": "Ewiges Erbe",
       "zone_fr": "L'Hoirie recouvrée",
-      "zone_ko": "헤리티지 파운드"
+      "zone_ko": "헤리티지 파운드",
+      "name_zh": "黄金石斑鱼",
+      "desc_zh": "栖息于亚历山德里亚废墟的金色鱼。受到周围的雷属性力量的影响，金属质感的鱼鳞会像镀了金一样亮。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "遗产之地"
     },
     {
       "id": 43776,
@@ -54402,7 +61372,12 @@ const FISH_INFO = [
       "zone_ja": "ソリューション・ナイン",
       "zone_de": "Lösung Neun",
       "zone_fr": "Solution Neuf",
-      "zone_ko": "솔루션 나인"
+      "zone_ko": "솔루션 나인",
+      "name_zh": "永护螯虾",
+      "desc_zh": "栖息于永护塔各层水路中的螯虾。比较流行的一种吃法是煮熟后将肉剥下，搭配颜色鲜艳的素材不明的酱汁食用。",
+      "record_zh": "湖泊",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "九号解决方案"
     },
     {
       "id": 43777,
@@ -54441,7 +61416,12 @@ const FISH_INFO = [
       "zone_ja": "ソリューション・ナイン",
       "zone_de": "Lösung Neun",
       "zone_fr": "Solution Neuf",
-      "zone_ko": "솔루션 나인"
+      "zone_ko": "솔루션 나인",
+      "name_zh": "棘背鱼",
+      "desc_zh": "一种小型鱼，为了威吓敌人而发育出了棘刺状的背鳍。这种鱼好像也被喜欢刺激时尚的年轻人用来当作代表物了。",
+      "record_zh": "湖泊",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "九号解决方案"
     },
     {
       "id": 43778,
@@ -54480,7 +61460,12 @@ const FISH_INFO = [
       "zone_ja": "ソリューション・ナイン",
       "zone_de": "Lösung Neun",
       "zone_fr": "Solution Neuf",
-      "zone_ko": "솔루션 나인"
+      "zone_ko": "솔루션 나인",
+      "name_zh": "清洁方案",
+      "desc_zh": "一种杂食性的鱼，只要是入口的东西什么都会吃下去。人们为了改善水质而将它投放到了居住区域的人工池中。",
+      "record_zh": "湖泊",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "九号解决方案"
     },
     {
       "id": 43779,
@@ -54519,7 +61504,12 @@ const FISH_INFO = [
       "zone_ja": "ソリューション・ナイン",
       "zone_de": "Lösung Neun",
       "zone_fr": "Solution Neuf",
-      "zone_ko": "솔루션 나인"
+      "zone_ko": "솔루션 나인",
+      "name_zh": "锦砖鳅",
+      "desc_zh": "身上的花纹很复杂，就好像是将不同淡色的石头组合在一起一样。锦砖咖啡的工作人员也很喜欢。",
+      "record_zh": "湖泊",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "九号解决方案"
     },
     {
       "id": 43780,
@@ -54558,7 +61548,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "玫瑰蛙",
+      "desc_zh": "据传是从红玫瑰中诞生的青蛙。考虑到它喜欢花蜜的习性，真相应该也不难推测出来，不过毕竟沉默是金。",
+      "record_zh": "湖泊",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43781,
@@ -54597,7 +61592,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "骑士虾虎",
+      "desc_zh": "新生亚历山德里亚联合王国的国鱼。银色的鱼身看起来就像是身披甲胄的王国骑士，被视为忠义的象征。",
+      "record_zh": "湖泊",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43782,
@@ -54636,7 +61636,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "风途鳗鱼",
+      "desc_zh": "拥有如眼睛一般的斑纹的鳗鱼。在自然界中本该与泥土同色，但风途园圃的环境过于干净，令它发育成了透明色。",
+      "record_zh": "湖泊",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43783,
@@ -54675,7 +61680,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "滑稽鲶鱼",
+      "desc_zh": "色彩强烈的体色如同滑稽艺人的服装，同时也能起到警告捕食者自己有剧毒的作用。现在由自然史博物馆作为活体标本培育长大。",
+      "record_zh": "湖泊",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43784,
@@ -54714,7 +61724,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "克雷拉鲤",
+      "desc_zh": "原产于克雷拉地区的黑色鲤鱼。虽然它幸运地存活了下来，但同乡的很多其他品种都不幸随着故乡一起灭绝了。",
+      "record_zh": "湖泊",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43785,
@@ -54753,7 +61768,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "蛇头鳢",
+      "desc_zh": "长有原始的肺，可以呼吸空气。因在地上爬行的身姿与蛇很像而得名。",
+      "record_zh": "湖泊",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43786,
@@ -54792,7 +61812,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "粗纹松鲷",
+      "desc_zh": "斑纹造型的肉食鱼。在受到以太影响较为强烈的幼年时期，颜色明暗较为分明，但在成长的过程中会逐渐模糊。",
+      "record_zh": "湖泊",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43787,
@@ -54831,7 +61856,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "新骨舌鱼",
+      "desc_zh": "原产地为如今已经毁灭的土地。亚历山德里亚一直将它作为观赏鱼培育，因而得以留下子孙后代。",
+      "record_zh": "湖泊",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43788,
@@ -54870,7 +61900,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "运河鲷鱼",
+      "desc_zh": "在运河镇的港口区特别受欢迎的食材。眼睛非常大，据说有的厨师甚至会因为害怕那双眼睛而不敢动手处理。",
+      "record_zh": "近海",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43789,
@@ -54909,7 +61944,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "虹色隆头鱼",
+      "desc_zh": "拥有鲜艳体色的海水鱼，喜欢洄游到运河中。一大群鱼一起游动的样子就像被风吹拂的花田，在永久人当中很受欢迎。",
+      "record_zh": "近海",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43790,
@@ -54948,7 +61988,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "运河鼓",
+      "desc_zh": "身形圆圆的鱼。过去的运河镇十分盛行即兴演奏会，永久人就将这种鱼比作了大鼓。",
+      "record_zh": "近海",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43791,
@@ -54987,7 +62032,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "蝴蝶鳐",
+      "desc_zh": "就像正在休息的蝴蝶一般的鳐鱼。游动的身姿看起来也像是在挥舞翅膀一样，但考虑到体色，也有人认为它跟蛾子很像。",
+      "record_zh": "近海",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43792,
@@ -55026,7 +62076,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "水鲯鲭",
+      "desc_zh": "以温暖海域为原产地的海水鱼。曾经游走于全世界的各个海域，但如今它的活动领域缩小了不少。",
+      "record_zh": "近海",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43793,
@@ -55065,7 +62120,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "钟情蚌",
+      "desc_zh": "原本栖息于浅海区的双壳贝。曾经的亚历山德里亚王国百姓喜欢它那浓郁的味道，经常用来做家常菜。",
+      "record_zh": "近海",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43794,
@@ -55104,7 +62164,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "被遗忘的鱼",
+      "desc_zh": "原产地和生态信息均不详。中央终端里也没有关于它的投放记录，就连这种鱼为什么会存在都已经被人们遗忘了。",
+      "record_zh": "近海",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43795,
@@ -55143,7 +62208,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "红铜鲨",
+      "desc_zh": "栖息于温带当中的红色巨型鲨鱼。投放在活着的记忆中的似乎是比较温顺的品种，只会吃浮游生物。",
+      "record_zh": "近海",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43796,
@@ -55182,7 +62252,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "金色昨日",
+      "desc_zh": "一种金黄色的观赏鱼，能让人回忆起往昔的美好时光。为造访游乐园的人们带来了不少欢乐。",
+      "record_zh": "湖泊",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43797,
@@ -55221,7 +62296,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "星河镜银鲫",
+      "desc_zh": "被赋予了星河镜之名的星星色小型鱼。据说在夜里看不到星星光辉的人们，可以看着这种鱼游动的身姿自行制作出星座寻找乐趣。",
+      "record_zh": "湖泊",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43798,
@@ -55260,7 +62340,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "绯红女王",
+      "desc_zh": "通过品种改良创造出的美丽观赏鱼。是为纪念女王斯菲因以永久人的姿态重临世间而献给王室的礼物。",
+      "record_zh": "湖泊",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 43799,
@@ -55299,7 +62384,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "亚历山德里亚鲤鱼",
+      "desc_zh": "曾被投放到亚历山德里亚城护城河中的淡水鱼。随着原型亚历山德里亚的重现，幸存下来的个体也被放流到了这里。",
+      "record_zh": "湖泊",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 44339,
@@ -55338,7 +62428,12 @@ const FISH_INFO = [
       "zone_ja": "トライヨラ",
       "zone_de": "Tuliyollal",
       "zone_fr": "Tuliyollal",
-      "zone_ko": "툴라이욜라"
+      "zone_ko": "툴라이욜라",
+      "name_zh": "财神蛙",
+      "desc_zh": "财神蛙之所以被冠以财神之名，是因为人们认为它能引导自己进入黄金乡。然而实际上是它的皮肤分泌物对人有毒，进入眼睛后会导致人对光过度敏感，见什么都像看金子一样晃眼。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "图莱尤拉"
     },
     {
       "id": 44340,
@@ -55377,7 +62472,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "抓月虾",
+      "desc_zh": "挥舞着大钳子想要捞起水中月的甲壳类。在尤卡巨人族的传说中，这种虾抓到的星星越多就长得越大。",
+      "record_zh": "盐湖",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 44341,
@@ -55416,7 +62516,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "锅盖蟹",
+      "desc_zh": "蟹壳又宽又大的螃蟹。哈努族吃这种螃蟹的时候会把蟹壳单独剥下，蟹身放到锅里蒸，蟹壳扣在锅上当锅盖。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 44343,
@@ -55455,7 +62560,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "余痕丽鱼",
+      "desc_zh": "灵豹之民十分喜爱这种色彩艳丽的鱼。居住在湖边的余痕屋群的人更是将它视为神灵，禁止任何人在规定的日期之外捕捞它。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 44342,
@@ -55494,7 +62604,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "星尘睡鱼",
+      "desc_zh": "在图莱尤拉的近海星尘海中亦有发现的鱼类。因为盐分浓度和深度恰好符合它的生存需求，所以冥境天坑也是它的栖息地，不过它很少出现在冥境天坑的淡水层里。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 44345,
@@ -55533,7 +62648,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "灰达尤南丽鱼",
+      "desc_zh": "栖息在邻近区域的几种丽鱼中，在灰达尤南台地周边尤其常见的品种。对风向风速的变化十分敏感，时常聚集到崇灵之民的风葬地附近。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 44346,
@@ -55572,7 +62692,12 @@ const FISH_INFO = [
       "zone_ja": "ヘリテージファウンド",
       "zone_de": "Ewiges Erbe",
       "zone_fr": "L'Hoirie recouvrée",
-      "zone_ko": "헤리티지 파운드"
+      "zone_ko": "헤리티지 파운드",
+      "name_zh": "雷流鳟",
+      "desc_zh": "拥有健壮而发达的鱼鳍，无论怎样的角落都能穿行自如。见它在高速游动时左躲右闪避开漂流垃圾的样子就好像是一道闪电，人们便给它起了现在的名字。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "遗产之地"
     },
     {
       "id": 44344,
@@ -55611,7 +62736,12 @@ const FISH_INFO = [
       "zone_ja": "ソリューション・ナイン",
       "zone_de": "Lösung Neun",
       "zone_fr": "Solution Neuf",
-      "zone_ko": "솔루션 나인"
+      "zone_ko": "솔루션 나인",
+      "name_zh": "像素鳅",
+      "desc_zh": "身上长满了永护塔显示装置用的像素一样的花纹，若是水中有电流通过，体色甚至还会有不同变化。",
+      "record_zh": "湖泊",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "九号解决方案"
     },
     {
       "id": 44347,
@@ -55650,7 +62780,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "云旗鱼",
+      "desc_zh": "这种畅游于南北图拉尔间的云海中的大型鱼拥有风帆一般的背鳍和尖锐的吻部。当地人很喜欢它云朵一样柔软的鱼肉，是最受人喜爱的海鲜之一。",
+      "record_zh": "云海",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 44334,
@@ -55689,7 +62824,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "油带鱼",
+      "desc_zh": "体表覆有油脂丰富的黏膜，可以灵活适应水温变化。从它身上提取出的鱼油能够制成品质优良的润滑油，因而被工匠和技师们视若珍宝。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 44335,
@@ -55728,7 +62868,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "蓝咬鹃光核",
+      "desc_zh": "蓝咬鹃天坑湖中的莹润核状生物。它柔和的光犹如群星闪烁，是乌托姆地平线的人们珍贵的光源。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 44336,
@@ -55767,7 +62912,12 @@ const FISH_INFO = [
       "zone_ja": "トライヨラ",
       "zone_de": "Tuliyollal",
       "zone_fr": "Tuliyollal",
-      "zone_ko": "툴라이욜라"
+      "zone_ko": "툴라이욜라",
+      "name_zh": "墨章鱼",
+      "desc_zh": "与章鱼同源的生物，遇到危险就会喷出大量浓墨保护自己。它的墨汁可以制成防水墨水，是绘制航海图不可或缺的利器。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "图莱尤拉"
     },
     {
       "id": 44337,
@@ -55806,7 +62956,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "蜂巢海绵",
+      "desc_zh": "拥有复杂的海绵质网状纤维组织的生物，多栖息于淡水中。去除活体组织后的柔软骨骼可以制成发泡能力优越的清洁布。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 44338,
@@ -55845,7 +63000,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "天坑牡蛎",
+      "desc_zh": "栖息于海水天坑的厚壳牡蛎。将其外壳粉碎后可以制成一种疏水性优越的建筑材料，这种材料可以大大延长建筑物的寿命。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 47988,
@@ -55884,7 +63044,12 @@ const FISH_INFO = [
       "zone_ja": "トライヨラ",
       "zone_de": "Tuliyollal",
       "zone_fr": "Tuliyollal",
-      "zone_ko": "툴라이욜라"
+      "zone_ko": "툴라이욜라",
+      "name_zh": "屋底镰鳍鲳鲹",
+      "desc_zh": "行事比胆小的普通镰鳍鲳鲹更加大方自然，时常像是娴熟的旅馆仆人一样带着伙伴们在栈桥的客房下穿梭。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "图莱尤拉"
     },
     {
       "id": 47989,
@@ -55923,7 +63088,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "麻瘩玛塔蛇颈龟",
+      "desc_zh": "年纪很大的老龟。据说这个种类的龟会随着年龄不断长大，疙疙瘩瘩的龟壳最终会融入大地变成山川河流。不过这只龟还没有长到那个年纪。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 47990,
@@ -55962,7 +63132,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "长河牙签鱼",
+      "desc_zh": "离群独居的高傲牙签鱼。据说它曾独自狩猎了一只巨鳄，把巨鳄吃得连骨头渣子都没剩下。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 47991,
@@ -56001,7 +63176,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "海心枯叶",
+      "desc_zh": "其浅黄色的菱形鱼身，看起来就像是一片树叶。据说这种鱼原本是南方那片广阔青蓝色森林中的树叶，后来掉进蓄水池才变成了鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 47992,
@@ -56040,7 +63220,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "咬鹃杀手",
+      "desc_zh": "浑身包裹着黏液的大型古代爬虫类生物。据说树海里那些被称为天坑的泉水根本无法稀释它用来保护自己的有毒分泌物，一条这种生物就能彻底改变整个天坑的水质。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 47993,
@@ -56079,7 +63264,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "得卡特",
+      "desc_zh": "一种巨大的鲟，名字的意思是吞噬曙光者。它们的鱼卵外观上虽然和体型较小的同类一样是黑色，但相较起来更重，因而孵化前便会沉入湖底，这导致了当地人坚信它们是从特利湖湖底深渊中跑出来的怪鱼。",
+      "record_zh": "湖泊",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 47994,
@@ -56118,7 +63308,12 @@ const FISH_INFO = [
       "zone_ja": "ヘリテージファウンド",
       "zone_de": "Ewiges Erbe",
       "zone_fr": "L'Hoirie recouvrée",
-      "zone_ko": "헤리티지 파운드"
+      "zone_ko": "헤리티지 파운드",
+      "name_zh": "雷光鲽鱼",
+      "desc_zh": "一种体型扁平的鱼，美丽鳞片的反光经常被误认为是噼啪作响的闪电火花。每当附近有雷声炸响，鱼身折射的电光就会更加耀眼漂亮。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "遗产之地"
     },
     {
       "id": 47995,
@@ -56157,7 +63352,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "滑稽女王",
+      "desc_zh": "如同优雅的女王一般将众多同族纳入伞下，带领着它们优雅地游曳于池中。它还会像挥舞鞭子那样使用有剧毒的胡须捕杀猎物。",
+      "record_zh": "湖泊",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 46188,
@@ -56196,7 +63396,12 @@ const FISH_INFO = [
       "zone_ja": "ヘリテージファウンド",
       "zone_de": "Ewiges Erbe",
       "zone_fr": "L'Hoirie recouvrée",
-      "zone_ko": "헤리티지 파운드"
+      "zone_ko": "헤리티지 파운드",
+      "name_zh": "黄金鳗",
+      "desc_zh": "在带雷危险水域的电闪雷鸣锻打下长大的鳗鱼。鱼味略淡却很好吃，还会在舌尖留下一些仿佛触电了似的独特酥麻感。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "遗产之地"
     },
     {
       "id": 46249,
@@ -56235,7 +63440,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "紫舌尖",
+      "desc_zh": "据说当河水通过大舌头瀑布扎进水底就会变成这种全身都是紫色的鱼。这紫色也意味着它们的身上充满了蕴藏在水底深处的浓郁以太。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 46779,
@@ -56274,7 +63484,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "鳐鳐",
+      "desc_zh": "风吹往哪里，鳐就去哪里，这就是鳐鱼在云海中畅游时展现出的随遇而安。能恰好被鱼竿钓起来也是缘分的指引，要不今后就跟着这位捕鱼人走吧。",
+      "record_zh": "云海",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 46189,
@@ -56313,7 +63528,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "深奥的代言人",
+      "desc_zh": "生活在卡瓦胡湖中的这种古代鱼寿命甚至可能超过尤卡巨人族。它体表苔藓的浓淡将会为你讲述它活过了怎样漫长的时光。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 46190,
@@ -56352,7 +63572,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "船路矛丽鱼",
+      "desc_zh": "统治了活船水域上游沿岸的鱼王。它舒展的优雅鱼鳍正是它战胜了无数同族并且毫发无损的力据。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 46191,
@@ -56391,7 +63616,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "铁黑骨舌鱼",
+      "desc_zh": "拥有黝黑坚硬鳞片的古代鱼。据说这种鱼的近亲中有鳞片能拿去加工做护甲的品种，其实它的鳞片强度还要更胜一筹，不用加工就能当大棒打人了。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 46192,
@@ -56430,7 +63660,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "王亲钝口螈",
+      "desc_zh": "人们见到这种钝口螈金灿灿的身躯，便认为它们是从阳光中诞生的。堪比黄金的价格吸引了人们争相饲养，以期把它们当成宝物献给贵人们。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 46193,
@@ -56469,7 +63704,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "苍天鱿鱼",
+      "desc_zh": "仿佛就要冲破云海的水面飞上高空肆意遨游的飞天鱿鱼。某位旅行者持枪袭来时，它曾在敌人的枪尖前后辗转腾挪，与那人大战了三百回合，为旁观者们献上了一场精彩绝伦的空战。",
+      "record_zh": "云海",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 46194,
@@ -56508,7 +63748,12 @@ const FISH_INFO = [
       "zone_ja": "ヘリテージファウンド",
       "zone_de": "Ewiges Erbe",
       "zone_fr": "L'Hoirie recouvrée",
-      "zone_ko": "헤리티지 파운드"
+      "zone_ko": "헤리티지 파운드",
+      "name_zh": "南瓜芽太阳鱼",
+      "desc_zh": "南瓜芽即南瓜的嫩芽，鱼如其名，它们斑点纹样的鳞片上圆形的部分会有微微的凸起。捕猎时这种看似植物果实的错觉能帮助它引来小鱼美餐一顿。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "遗产之地"
     },
     {
       "id": 46195,
@@ -56547,7 +63792,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "巨蛇头鳢",
+      "desc_zh": "因为身躯庞大，所以肺活量也大的惊人。据说有人见过有一只巨蛇头鳢在地面上吸了一口气后，过了一周左右才再次浮出水面。",
+      "record_zh": "湖泊",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 46196,
@@ -56586,7 +63836,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "凤尾鲯鲭",
+      "desc_zh": "悠然畅游于运河镇水路中的海水鱼。就像是鱼王要视察领地似的，它每天都会带着小体型的同类在同一条路线上巡逻。",
+      "record_zh": "近海",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 49794,
@@ -56625,7 +63880,12 @@ const FISH_INFO = [
       "zone_ja": "トライヨラ",
       "zone_de": "Tuliyollal",
       "zone_fr": "Tuliyollal",
-      "zone_ko": "툴라이욜라"
+      "zone_ko": "툴라이욜라",
+      "name_zh": "富裕钱包",
+      "desc_zh": "这种鱼小的时候人们说它像装满零钱的钱包，这只长大了的，自然就更像是被金币塞得满满当当的钱包了。据说真的曾有人把它闪着金光的鳞片当成了钱，并为此跳进了海里。",
+      "record_zh": "海岸",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "图莱尤拉"
     },
     {
       "id": 49795,
@@ -56664,7 +63924,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "海牛灾星",
+      "desc_zh": "擅长袭击陆上猎物的食肉鱼。广为人知的传闻是它会袭击小个子的佩鲁佩鲁族，最近在岸边往来的海牛增加之后，又有传说它会勇敢地对体型巨大的海牛发动攻击。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 49796,
@@ -56703,7 +63968,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "玉米荚鲦鱼",
+      "desc_zh": "它那又大又长的尾巴和鱼鳍随着水流飘舞的时候，就像是被厚实的果皮包裹住了的大玉米。它在水面上尽情沐浴阳光的样子难道不像是一颗长在水里的大玉米吗？",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 49797,
@@ -56742,7 +64012,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "小腿鲶",
+      "desc_zh": "一种身体格外扁平的鲶鱼，足以生活在足尖小坑有限的水深中。如果有人踏进了坑底的淤泥中，它就会用自己的胡须去挠小腿的痒痒。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 49798,
@@ -56781,7 +64056,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "战地巨雀鳝",
+      "desc_zh": "大型鱼，游在战地天坑的时候，总让人觉得这座湖是不是独属于这一条鱼的。虽然以前会和村里的居民玩耍，但现在已经习惯了孤独。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 49799,
@@ -56820,7 +64100,12 @@ const FISH_INFO = [
       "zone_ja": "ヘリテージファウンド",
       "zone_de": "Ewiges Erbe",
       "zone_fr": "L'Hoirie recouvrée",
-      "zone_ko": "헤리티지 파운드"
+      "zone_ko": "헤리티지 파운드",
+      "name_zh": "遗产石斑鱼",
+      "desc_zh": "栖息在淹水旧市街深处，一身金色的鱼。城市遗迹中遗留的金属残骸吸引了大量雷属性附着，为它的鳞片附上了又一层浓重的光辉。",
+      "record_zh": "河川",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "遗产之地"
     },
     {
       "id": 49800,
@@ -56859,7 +64144,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "迎风粗纹松鲷",
+      "desc_zh": "这种大型鱼黑白条纹的厚重鳞片上带着彩色的绚光。它在水中的每一次游动，都像是有微风拂过它的身体，绚烂的体色摇曳生姿，格外美丽。",
+      "record_zh": "湖泊",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 49801,
@@ -56898,7 +64188,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "希望鲤鱼",
+      "desc_zh": "曾生活在往日王城护城河里的鱼留下来的后裔。其中体型较大、生命力较强的个体被寄予了厚望，人们出于对它们能在这里生息繁衍、扩大种群的期待，将“希望”这个词直接加进了它们的名字里。",
+      "record_zh": "湖泊",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 51999,
@@ -56937,7 +64232,12 @@ const FISH_INFO = [
       "zone_ja": "オルコ・パチャ",
       "zone_de": "Urqopacha",
       "zone_fr": "Urqopacha",
-      "zone_ko": "오르코 파차"
+      "zone_ko": "오르코 파차",
+      "name_zh": "奥雷奥雷奥雷",
+      "desc_zh": "一种古代鱼，名字在当地语言中的意思是“左”，但它实际上只会向右游。因为名字念起来和一首著名歌曲的节奏很相似，所以当地的舞者都很喜欢这种鱼。",
+      "record_zh": "盐湖",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "奥阔帕恰山"
     },
     {
       "id": 52000,
@@ -56976,7 +64276,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "黑尖陶乐鲶",
+      "desc_zh": "体色更深、体型更大的尖陶乐鲶。过去，在克扎玛乌卡湿地往来的尤卡巨人真的会把这种沉甸甸有分量的鱼当武器，拿起来当大棒子抡。",
+      "record_zh": "河川",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 52001,
@@ -57015,7 +64320,12 @@ const FISH_INFO = [
       "zone_ja": "コザマル・カ",
       "zone_de": "Kozama'uka",
       "zone_fr": "Kozama'uka",
-      "zone_ko": "코자말루 카"
+      "zone_ko": "코자말루 카",
+      "name_zh": "锹鼻鲶",
+      "desc_zh": "这种大型淡水鱼与它的下位种相比，尖尖的吻部变得更加发达，但也更加扁平，出于这个原因，人们为它起了一种区别于下位种的称呼。它会像是铁锹一样插进河底，一口气掀起泥沙，捕猎躲藏在其中的猎物。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "克扎玛乌卡湿地"
     },
     {
       "id": 52002,
@@ -57054,7 +64364,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "不完美的碟子",
+      "desc_zh": "这种圆形的鱼会随着月亮的阴晴圆缺改变自己的身体。在无法看见月亮的加提卡海心中，辉鳞族会根据这种鱼的变化来定立历法。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 52003,
@@ -57093,7 +64408,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "细枝王",
+      "desc_zh": "这种鱼因为其保持水体清洁创造优良生活环境的习性而在某种意义上被视为统治者。在玛穆克，当地人会在为新生儿举办的百日宴中食用这种鱼讨个口彩。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 52004,
@@ -57132,7 +64452,12 @@ const FISH_INFO = [
       "zone_ja": "ヤクテル樹海",
       "zone_de": "Yak T'el",
       "zone_fr": "Yak T'el",
-      "zone_ko": "야크텔 밀림"
+      "zone_ko": "야크텔 밀림",
+      "name_zh": "涩水凯门鳄",
+      "desc_zh": "这种鳄鱼喝了太多夹杂了海水的浑浊盐水，因此整个身体也带上了咸味。猎人们会不顾危险挑战它。",
+      "record_zh": "湖泊",
+      "region_zh": "尤卡图拉尔",
+      "zone_zh": "亚克特尔树海"
     },
     {
       "id": 52005,
@@ -57171,7 +64496,12 @@ const FISH_INFO = [
       "zone_ja": "シャーローニ荒野",
       "zone_de": "Shaaloani",
       "zone_fr": "Shaaloani",
-      "zone_ko": "샬로니 황야"
+      "zone_ko": "샬로니 황야",
+      "name_zh": "深坑徨灵",
+      "desc_zh": "这种脊索动物看起来就像一个蓝色大筒。它一般会随着佐戈海峡的复杂气流现身。人们因为其对深坑之底的了解而十分畏惧它。",
+      "record_zh": "云海",
+      "region_zh": "萨卡图拉尔",
+      "zone_zh": "夏劳尼荒野"
     },
     {
       "id": 52006,
@@ -57210,7 +64540,12 @@ const FISH_INFO = [
       "zone_ja": "リビング・メモリー",
       "zone_de": "Lebende Erinnerung",
       "zone_fr": "La Mémoire vivante",
-      "zone_ko": "리빙 메모리"
+      "zone_ko": "리빙 메모리",
+      "name_zh": "明亮红铜鲨",
+      "desc_zh": "这种鲨鱼引以为傲的鱼身就像是崭新的铜板。在一些传闻中，人们会把这种亮光视为一种证据，认为这代表它吃了构成永久人的以太。",
+      "record_zh": "近海",
+      "region_zh": "无失世界",
+      "zone_zh": "活着的记忆"
     },
     {
       "id": 51209,
@@ -57249,7 +64584,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "船头的粗指",
+      "desc_zh": "绿色的虾蛄。鲁加族的海员每次捞上这种鱼都要互相检查，看看是不是有人的手指头掉了。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51210,
@@ -57288,7 +64628,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "妖影鱼",
+      "desc_zh": "中型鱼，体色近乎透明。有些海员说，这种鱼是人遭遇海难之后徘徊不去的凶魂，因此看到它们聚集在一起，就觉得要倒大霉了。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51211,
@@ -57327,7 +64672,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "罗塔诺镰鳍鲳鲹",
+      "desc_zh": "分布范围极广的镰鳍鲳鲹，从艾欧泽亚近海到图拉尔大陆沿岸均能发现它们的踪迹。据说它们会随着季节性的洋流巡游。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51212,
@@ -57366,7 +64716,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "罗塔诺大丽花",
+      "desc_zh": "一种刺孢动物，栖息在罗塔诺海附近的浅滩上。触手尖的毒性极强，被刺中的目标会整个变成纯绿色。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51213,
@@ -57405,7 +64760,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "领航员的笔",
+      "desc_zh": "有些人会因为这种鱼细长的鱼身说它们长得像笔。甚至真的有弄丢了羽毛笔的领航员把它们拿来当笔用。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51214,
@@ -57444,7 +64804,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "罗塔诺雄鸡",
+      "desc_zh": "这种鱼会在萨维奈岛近海和艾欧泽亚周边巡游。据说这是因为它们的性格争强好胜，会一路追着海盗船踏上旅途。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51215,
@@ -57483,7 +64848,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "罗塔诺龙",
+      "desc_zh": "基拉巴尼亚内陆地区的沧龙的亚种。没有被大陆隔离，因此是海洋生物，在凶残方面和沧龙别无二致。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51216,
@@ -57522,7 +64892,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "女王的使者",
+      "desc_zh": "据说有一位使者从横跨大洋东西的使节船上跌落大海，溺水而死之后转化成了这种鱼。它艳丽的体色，正是使者身上那件漂亮和服留下的痕迹。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51217,
@@ -57561,7 +64936,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幻光海星",
+      "desc_zh": "受到高浓度以太的影响，体表半结晶化的海星。像是指引着幻海流一样，会游在幻海流的最前面。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51218,
@@ -57600,7 +64980,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "海鱼小员",
+      "desc_zh": "有着鲜艳条纹的热带鱼。无人岛的魔法人偶们在海边发现了正在附近游泳的它，于是给它起了个和大家一样的名字。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51219,
@@ -57639,7 +65024,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "大船头的粗指",
+      "desc_zh": "在时常被人比喻成鲁加族粗壮手指的同族里，体型尤其大的个体。要是膘肥体壮的大船头的话，说不定真的会有这么粗的手指吧。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51220,
@@ -57678,7 +65068,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "深红珊瑚",
+      "desc_zh": "拉诺西亚周边海域中极为稀有的红色珊瑚。受到幻海流的影响后，颜色变得更为浓郁，会被当做宝石高价售卖。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51221,
@@ -57717,7 +65112,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "女王的大使",
+      "desc_zh": "使节团的落水者化成的热带鱼。从未有一刻愧对周身气节，此时此刻也仍在遵循主君的命令，游弋在幻海流之中。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51222,
@@ -57756,7 +65156,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "海盗钱包",
+      "desc_zh": "这种耀眼的鱼身上长满了金中带绿的鳞片。因为它看起来极像是海盗们装满了金币的小口袋，所以被视为财运的象征。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51223,
@@ -57795,7 +65200,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "船长的笔",
+      "desc_zh": "据说可以当笔的那种鱼中的大型个体。这么气派的笔，领航员是不配用了，船长用起来应该正合适吧。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51224,
@@ -57834,7 +65244,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "海王龙",
+      "desc_zh": "有着圆柱形的长吻，又称“瘤龙”的古代爬虫类。因为其巨大的体型而闻名，有时也会被误认为鲸鱼。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51225,
@@ -57873,7 +65288,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "谢尔达莱雄鸡",
+      "desc_zh": "作为这个会大范围洄游的种群的一员，这种鱼主要出现在谢尔达莱群岛周边的幻海流中。它的背鳍在水中摇曳，使它游泳的动作看起来像是在跳舞。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51226,
@@ -57912,7 +65332,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "暗影罗塔诺龙",
+      "desc_zh": "凶猛且体型庞大的甲鳞纲魔物，以巨大黑色阴影的形象统治幻海流。它似乎已经战胜并压制了同族。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51227,
@@ -57951,7 +65376,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "红菱鲷",
+      "desc_zh": "在幻海流中游弋的菱形鱼。鲜红的鱼身看起来就像是枪尖，那些擅长刺鱼的男女捕鱼人认为它的出现意味着丰收。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51228,
@@ -57990,7 +65420,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "世界龟",
+      "desc_zh": "巨大的海龟，在漫长岁月中一直将龟壳浮在海面之上，因此背上长出了茂密的植物，形成了独特的生态系统。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51229,
@@ -58029,7 +65464,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "红虾蛄",
+      "desc_zh": "主要特征是红色外壳的小型甲壳类生物，经常被误认为是虾。看起来像是钳子的部分其实是镰刀状的前腿。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51230,
@@ -58068,7 +65508,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "甜玫瑰蟹",
+      "desc_zh": "美味玫瑰蟹的名字源自萨维奈岛的古语。这种螃蟹虽然有毒，但用热水煮过之后就能去除毒性，大快朵颐享受美味了。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51231,
@@ -58107,7 +65552,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "阿迦玛白须",
+      "desc_zh": "据说这种鱼是圣仙阿迦玛白胡子脱落后活了过来变成的。有些僧侣会把这种鱼做成鱼干带在身上当护身符。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51232,
@@ -58146,7 +65596,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "波洛伽小刀",
+      "desc_zh": "这种鱼的主要特征是其笔直的银色背鳍。在萨维奈岛，人们会说它们长得像是寺庙守护者用的刀。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51233,
@@ -58185,7 +65640,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "雨云隆头鱼",
+      "desc_zh": "被称为雨云的鱼，名字源于其习性，人们因为它们会在暴风雨到来之前行动而取了这个名字。实际上它们这样做是为了躲避暴风雨。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51234,
@@ -58224,7 +65684,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "扁鼻强龙",
+      "desc_zh": "这种凶猛的甲鳞纲魔物的名字实际上是“长了扁鼻子的强盗”的意思。它强壮的上颚让它能咬断任何猎物，它便是因此得到了统治整片海域的资格。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51235,
@@ -58263,7 +65728,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "萨维奈龙",
+      "desc_zh": "栖息在萨维奈岛附近的大型古代爬虫类生物。性格温厚，自古以来就在附近村落的民间传说中多有登场，与岛民的关系十分亲密。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51237,
@@ -58302,7 +65772,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "幻光石斑鱼",
+      "desc_zh": "受到高浓度以太的影响，体表半结晶化的石斑鱼。像是指引着幻海流一样，会游在幻海流的最前面。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51238,
@@ -58341,7 +65816,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "丰渔绢纱",
+      "desc_zh": "一种被萨维奈岛渔村村民视为幸运象征的鱼的亚种。醒目的斑纹从船上望过去都清晰可见，人们会把它的到来视作海流带来丰富渔获的象征。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51239,
@@ -58380,7 +65860,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "大红虾蛄",
+      "desc_zh": "外壳颜色更加浓郁的红虾蛄。加盐水煮过就会非常美味，加热过后外壳的颜色反而会变成晦暗的深灰色。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51240,
@@ -58419,7 +65904,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "美味玫瑰蟹",
+      "desc_zh": "受到幻海流影响变得更加好吃了的甜玫瑰蟹。名字源于当地语言的“更加甜美好吃”，当地人抓到这种螃蟹之后会上供给总督的宫殿。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51241,
@@ -58458,7 +65948,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "镜子鱼",
+      "desc_zh": "这种鱼拥有扁平的银色鱼体，看起来就好像海兽的一只眼睛一样。一旦被这只假眼睛盯上，再大的鱼都会忍不住落荒而逃。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51242,
@@ -58497,7 +65992,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "银镖鱼",
+      "desc_zh": "这种鱼的主要特征是其形状尖锐的鱼身。萨维奈的商人中，有人会靠朝地图扔这种鱼的鱼干来决定旅途的目的地。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51243,
@@ -58536,7 +66036,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "拉札罕龙",
+      "desc_zh": "受到幻海流影响的古生物。萨雷安魔法大学的以太系出于研究世界各地水脉循环的需要正在关注这种生物的生存环境。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51244,
@@ -58575,7 +66080,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "虎虾蛄",
+      "desc_zh": "在虾蛄中属于体型较大的一类，虽然从外观看会让人想到老虎，但性格却十分胆小。总是栖息在海底深处，除非被卷入幻海流，轻易不会移动。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51245,
@@ -58614,7 +66124,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "悠游麻希鲯鳅",
+      "desc_zh": "游泳动作格外悠闲的麻希鲯鳅。萨维奈岛有个故事讲的就是闲着没事的钓鱼人尝试怎么才能让这种鱼游得更快。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51687,
@@ -58653,7 +66168,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "小甚平",
+      "desc_zh": "鲨鱼的幼体，喜欢在萨维奈岛沿岸的海流中游泳嬉闹。远东之国的人之所以会给它起这样的名字，是因为它背部的斑点条纹有些像当地的同名服装。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51246,
@@ -58692,7 +66212,12 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "上龙",
+      "desc_zh": "这种古代甲鳞纲生物拥有锯子般的牙齿和强韧的下颚，并以此捕获猎物大口吞食。它对海船上的钓鱼人们来说，也是必须警惕的危险。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     },
     {
       "id": 51247,
@@ -58731,6 +66256,11 @@ const FISH_INFO = [
       "zone_ja": "エンデバー号",
       "zone_de": "Die Endeavor",
       "zone_fr": "L'Ambition",
-      "zone_ko": "성취호"
+      "zone_ko": "성취호",
+      "name_zh": "摩那苏婆帝",
+      "desc_zh": "摩那苏婆帝意为“大刀”，这个名字源于它标志性的两颗大长牙。近东地区流传的故事中，有个传说讲的就是它驱魔赶走恶鬼。",
+      "record_zh": "近海",
+      "region_zh": "出海垂钓",
+      "zone_zh": "努力号"
     }
   ];
