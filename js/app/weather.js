@@ -1,8 +1,9 @@
 function weatherForArea(area, target) {
-  if (area in DATA.WEATHER_RATES){
-    var rate = _(DATA.WEATHER_RATES[area].weather_rates).find((r) => { return target < r[1]; });
-    if (rate) return rate[0];
-    else return DATA.WEATHER_RATES[area].weather_rates[DATA.WEATHER_RATES[area].weather_rates.length- 1][0];
+  if (area in DATA.WEATHER_RATES) {
+    const total = DATA.WEATHER_RATES[area].weather_rates.at(-1)[1]
+    const t = target % total
+    var rate = _(DATA.WEATHER_RATES[area].weather_rates).find((r) => { return t < r[1]; });
+    return rate[0];
   }else{
     return 0;
   }
@@ -97,7 +98,7 @@ class WeatherService {
     var step1 = ((calcBase << 11) ^ calcBase) >>> 0;
     var step2 = ((step1 >>> 8) ^ step1) >>> 0;
 
-    return step2 % 100;
+    return step2;
   }
 
   *findWeatherPattern(date, area, previousWeatherSet, currentWeatherSet, limit = 10000) {
